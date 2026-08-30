@@ -11,14 +11,24 @@
     max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
     line-height: 1.65; color: #1a1a1a; background: #fff;
   }
+  /* Uygulama icinde acildiginda tema ?tema=koyu|acik ile bildiriliyor;
+     tarayicida acildiginda o parametre yok ve sistem tercihi gecerli. */
   @media (prefers-color-scheme: dark) {
-    body { color: #e8e8e8; background: #161616; }
-    .box { background: #222 !important; border-color: #3a3a3a !important; }
-    code { background: #2a2a2a !important; }
-    th { background: #222 !important; }
-    td, th { border-color: #3a3a3a !important; }
-    a { color: #6cb4ff; }
+    html:not([data-tema="acik"]) body { color: #e8e8e8; background: #161616; }
+    html:not([data-tema="acik"]) .box { background: #222 !important; border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) code { background: #2a2a2a !important; }
+    html:not([data-tema="acik"]) th { background: #222 !important; }
+    html:not([data-tema="acik"]) td,
+    html:not([data-tema="acik"]) th { border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) a { color: #6cb4ff; }
   }
+  html[data-tema="koyu"] body { color: #e8e8e8; background: #161616; }
+  html[data-tema="koyu"] .box { background: #222 !important; border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] code { background: #2a2a2a !important; }
+  html[data-tema="koyu"] th { background: #222 !important; }
+  html[data-tema="koyu"] td,
+  html[data-tema="koyu"] th { border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] a { color: #6cb4ff; }
   h1 { font-size: 1.6rem; margin-bottom: .25rem; }
   h2 { font-size: 1.15rem; margin-top: 2.2rem; }
   .sub { color: #666; margin-top: 0; }
@@ -32,6 +42,14 @@
   th, td { border: 1px solid #e3e5e8; padding: 9px 11px; text-align: left; vertical-align: top; }
   th { background: #f6f7f9; }
 </style>
+<script>
+  // Uygulama sayfayi ?tema=koyu ya da ?tema=acik ile aciyor. Tarayicida
+  // acildiginda parametre yok, yukaridaki medya sorgusu is basinda.
+  (function () {
+    var t = new URLSearchParams(location.search).get("tema");
+    if (t === "koyu" || t === "acik") document.documentElement.dataset.tema = t;
+  })();
+</script>
 </head>
 <body>
 
