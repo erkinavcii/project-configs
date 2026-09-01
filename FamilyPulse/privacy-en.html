@@ -62,6 +62,15 @@
   <tr><td>Location</td><td>Whenever location sharing is on, including while the app is closed</td><td>Letting your family see you on the map, safe-zone notifications</td></tr>
   <tr><td>Battery level, ringer mode</td><td>Together with location updates</td><td>Letting your family see your reachability, remote audio unmute</td></tr>
   <tr><td>Heart rate (health data)</td><td><strong>Not collected.</strong> Health tracking is disabled in this version.</td><td>—</td></tr>
+  <tr>
+    <td>In-app event logs</td>
+    <td>Every time the app is opened; battery level at most once an hour; on entering or leaving a safe zone; when an SOS is sent</td>
+    <td>
+      Producing the weekly safety summary, and checking that safe-zone and battery alerts are
+      actually firing. These logs are kept <strong>on your device only</strong>, in the app's
+      private folder, and are not sent to any server.
+    </td>
+  </tr>
 </table>
 
 <h2>3. Who We Share Data With</h2>
@@ -82,9 +91,24 @@
     sub-processors needed to deliver the service; those listed above are the complete set.
   </li>
   <li>
-    <strong>Advertising:</strong> the current version displays no advertising and shares no data
-    for advertising purposes. Should an ad-supported, sponsored, or differently tiered model be
-    introduced in future, this policy will be updated and the change announced to users in advance.
+    <strong>Anonymised and aggregate statistics:</strong> we may derive <strong>anonymised,
+    aggregated</strong> statistics from the data above — in particular from the in-app event logs —
+    in a form that cannot be linked back to your identity, and use them to improve the service,
+    find bugs, and understand usage trends (for example, "X% of safe-zone notifications arrived
+    more than five minutes late"). The anonymisation is irreversible: the resulting data cannot be
+    traced back to individual users and is no longer personal data in that form. <strong>These
+    statistics are not sold to third parties either.</strong> Deleting your account does not
+    retract statistics already derived — once anonymised, there is no way to tell which rows were
+    yours.
+  </li>
+  <li>
+    <strong>Advertising and commercial model:</strong> the current version displays no advertising
+    and shares no data for advertising purposes. The Provider reserves the right to introduce
+    advertising or sponsored content and to change the pricing model in future (see
+    <a href="./terms-of-service-en.html">Terms of Service</a>, Section 7). Should that happen, this
+    policy will be updated and the change announced before it takes effect. <strong>Your location,
+    your family group information, and your in-app event logs will not be used for ad targeting or
+    shared with ad networks unless you give separate, explicit consent.</strong>
   </li>
   <li>
     <strong>Analytics and crash reporting:</strong> the current version contains no analytics or
@@ -128,6 +152,15 @@
   <li><strong>Live location:</strong> only the latest value is kept; each update replaces the previous one.</li>
   <li><strong>Weekly reports and alerts:</strong> retained until your account is deleted.</li>
   <li><strong>Account information:</strong> retained until your account is deleted.</li>
+  <li>
+    <strong>In-app event logs (on device):</strong> entries older than 14 days are deleted
+    automatically. The whole file is deleted from the device when you sign out or delete your
+    account.
+  </li>
+  <li>
+    <strong>Anonymised statistics:</strong> may be retained without a time limit, as they are no
+    longer personal data (see Section 3).
+  </li>
 </ul>
 
 <h2>6. Your Rights</h2>
