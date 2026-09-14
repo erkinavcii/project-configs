@@ -70,12 +70,23 @@
       diğer uygulamalara kapalı klasöründe tutulur ve sunucuya gönderilmez.
     </td>
   </tr>
+  <tr>
+    <td>Çökme raporları</td>
+    <td>Uygulama çöktüğünde veya beklenmeyen bir hata oluştuğunda</td>
+    <td>
+      Hataları bulup düzeltmek. Rapor; hatanın teknik izini (stack trace), cihaz modelini,
+      işletim sistemi ve uygulama sürümünü, boş bellek/disk bilgisini, hatanın zamanını ve
+      rastgele üretilmiş kurulum kimliklerini içerir. Uygulama bu raporlara adınızı, e-posta
+      adresinizi veya konum kayıtlarınızı eklemez; hata metinleri yalnızca teknik kimlikler
+      (örneğin hesap kimliği) içerebilir.
+    </td>
+  </tr>
 </table>
 
 <h2>3. Verilerin paylaşıldığı taraflar</h2>
 <ul>
   <li><strong>Aile grubunuzdaki üyeler:</strong> konumunuz, pil ve zil durumunuz, oluşan uyarılar.</li>
-  <li><strong>Google (Firebase):</strong> veriler Google Firebase altyapısında saklanır ve işlenir (kimlik doğrulama, veritabanı).</li>
+  <li><strong>Google (Firebase):</strong> veriler Google Firebase altyapısında saklanır ve işlenir (kimlik doğrulama, veritabanı, Firebase Crashlytics ile çökme raporlama).</li>
   <li>
     <strong>OpenStreetMap (harita görüntüleri):</strong> Haritalar OpenStreetMap Foundation'ın
     sunucularından çekilir. Harita açıldığında, görüntülenen bölgenin karo (tile) koordinatları ile
@@ -111,9 +122,11 @@
     ağlarıyla paylaşılmayacaktır.</strong>
   </li>
   <li>
-    <strong>Analiz ve çökme raporlama:</strong> Mevcut sürümde uygulamada herhangi bir analiz
-    (analytics) veya çökme raporlama (crash reporting) SDK'sı bulunmamaktadır; bu amaçla veri
-    toplanmamaktadır. Bu durum değişirse politika güncellenecektir.
+    <strong>Analiz ve çökme raporlama:</strong> Uygulama, çökme raporları için Google'ın
+    Firebase Crashlytics hizmetini kullanır (bkz. Madde 2). Bu raporlar yalnızca hataları bulup
+    düzeltmek için kullanılır; reklam veya profil çıkarma amacıyla kullanılmaz ve satılmaz.
+    Mevcut sürümde uygulamada kullanım analizi (analytics) SDK'sı bulunmamaktadır; bu durum
+    değişirse politika güncellenecektir.
   </li>
 </ul>
 
@@ -122,7 +135,7 @@
   Hizmetin çalışabilmesi için aşağıdaki veriler Türkiye dışındaki sunuculara aktarılmaktadır:
 </p>
 <ul>
-  <li><strong>Google Firebase'e:</strong> hesap bilgileriniz, konum verileriniz, cihaz durumu (pil/zil), uyarılar ve haftalık raporlar.</li>
+  <li><strong>Google Firebase'e:</strong> hesap bilgileriniz, konum verileriniz, cihaz durumu (pil/zil), uyarılar, haftalık raporlar ve çökme raporları.</li>
   <li><strong>OpenStreetMap'e:</strong> harita görüntüleri istenirken cihazınızın IP adresi ve görüntülenen bölgenin karo koordinatları (bkz. Madde 3).</li>
 </ul>
 <div class="box draft">
@@ -159,6 +172,10 @@
   <li>
     <strong>Anonim istatistikler:</strong> Kişisel veri niteliği taşımadıkları için süre sınırı
     olmadan saklanabilir (bkz. Madde 3).
+  </li>
+  <li>
+    <strong>Çökme raporları:</strong> Firebase Crashlytics tarafından 90 gün saklanır; bu sürenin
+    sonunda Google sistemlerinden silinme süreci başlar.
   </li>
 </ul>
 

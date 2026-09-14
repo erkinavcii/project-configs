@@ -71,12 +71,23 @@
       private folder, and are not sent to any server.
     </td>
   </tr>
+  <tr>
+    <td>Crash reports</td>
+    <td>When the app crashes or hits an unexpected error</td>
+    <td>
+      Finding and fixing bugs. A report contains the technical trace of the error (stack trace),
+      the device model, the operating system and app version, free memory and disk space, the
+      time of the error, and randomly generated installation identifiers. The app does not add
+      your name, email address, or location records to these reports; error messages may contain
+      technical identifiers only (for example, an account ID).
+    </td>
+  </tr>
 </table>
 
 <h2>3. Who We Share Data With</h2>
 <ul>
   <li><strong>Members of your family group:</strong> your location, battery and ringer status, and any alerts generated.</li>
-  <li><strong>Google (Firebase):</strong> data is stored and processed on Google Firebase infrastructure (authentication, database).</li>
+  <li><strong>Google (Firebase):</strong> data is stored and processed on Google Firebase infrastructure (authentication, database, and crash reporting through Firebase Crashlytics).</li>
   <li>
     <strong>OpenStreetMap (map imagery):</strong> maps are fetched from the OpenStreetMap
     Foundation's servers. When a map is displayed, the tile coordinates of the area being viewed
@@ -111,16 +122,17 @@
     shared with ad networks unless you give separate, explicit consent.</strong>
   </li>
   <li>
-    <strong>Analytics and crash reporting:</strong> the current version contains no analytics or
-    crash-reporting SDK, and collects no data for those purposes. This policy will be updated if
-    that changes.
+    <strong>Analytics and crash reporting:</strong> the app uses Google's Firebase Crashlytics
+    for crash reports (see Section 2). These reports are used only to find and fix bugs; they are
+    not used for advertising or profiling, and they are not sold. The current version contains no
+    usage-analytics SDK; this policy will be updated if that changes.
   </li>
 </ul>
 
 <h2>4. International Data Transfers</h2>
 <p>For the service to function, the following data is transferred to servers outside Türkiye:</p>
 <ul>
-  <li><strong>To Google Firebase:</strong> your account details, location data, device status (battery/ringer), alerts, and weekly reports.</li>
+  <li><strong>To Google Firebase:</strong> your account details, location data, device status (battery/ringer), alerts, weekly reports, and crash reports.</li>
   <li><strong>To OpenStreetMap:</strong> your device's IP address and the tile coordinates of the area being viewed, whenever map imagery is requested (see Section 3).</li>
 </ul>
 <div class="box draft">
@@ -160,6 +172,10 @@
   <li>
     <strong>Anonymised statistics:</strong> may be retained without a time limit, as they are no
     longer personal data (see Section 3).
+  </li>
+  <li>
+    <strong>Crash reports:</strong> kept by Firebase Crashlytics for 90 days, after which Google
+    begins removing them from its systems.
   </li>
 </ul>
 
