@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atama Radarı — Delete My Data</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
+    line-height: 1.65; color: #1a1a1a; background: #fff;
+  }
+  /* Uygulama icinde acildiginda tema ?tema=koyu|acik ile bildiriliyor;
+     tarayicida acildiginda o parametre yok ve sistem tercihi gecerli. */
+  @media (prefers-color-scheme: dark) {
+    html:not([data-tema="acik"]) body { color: #e8e8e8; background: #161616; }
+    html:not([data-tema="acik"]) .box { background: #222 !important; border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+    html:not([data-tema="acik"]) code { background: #2a2a2a !important; }
+    html:not([data-tema="acik"]) th { background: #222 !important; }
+    html:not([data-tema="acik"]) td,
+    html:not([data-tema="acik"]) th { border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) a { color: #6cb4ff; }
+    html:not([data-tema="acik"]) .sub { color: #9a9a9a; }
+  }
+  html[data-tema="koyu"] body { color: #e8e8e8; background: #161616; }
+  html[data-tema="koyu"] .box { background: #222 !important; border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+  html[data-tema="koyu"] code { background: #2a2a2a !important; }
+  html[data-tema="koyu"] th { background: #222 !important; }
+  html[data-tema="koyu"] td,
+  html[data-tema="koyu"] th { border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] a { color: #6cb4ff; }
+  html[data-tema="koyu"] .sub { color: #9a9a9a; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  .sub { color: #666; margin-top: 0; }
+  .nav-links { font-size: .9rem; margin-top: 10px; }
+  .box { background: #f6f7f9; border: 1px solid #e3e5e8; border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+  .draft { background: #fff4d6; border: 1px solid #e0b943; color: #6b4e00; }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  code { background: #f0f0f0; padding: 2px 6px; border-radius: 4px; font-size: .9em; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e3e5e8; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f9; }
+  .tablo { overflow-x: auto; }
+</style>
+<script>
+  // Uygulama sayfayi ?tema=koyu ya da ?tema=acik ile aciyor. Tarayicida
+  // acildiginda parametre yok, yukaridaki medya sorgusu is basinda.
+  (function () {
+    var t = new URLSearchParams(location.search).get("tema");
+    if (t === "koyu" || t === "acik") document.documentElement.dataset.tema = t;
+  })();
+</script>
+</head>
+<body>
+
+<h1>Atama Radarı — Delete My Data</h1>
+<p class="sub">Last updated: 2 December 2026</p>
+<p class="nav-links"><a href="./privacy-en.html">Privacy Policy</a> · <a href="./delete-data.html" hreflang="tr">Türkçe</a></p>
+
+<div class="box draft">
+  <strong>⚠️ DRAFT — NOT READY FOR PUBLICATION</strong><br>
+  Bracketed fields (<code>[DATA CONTROLLER]</code>, <code>[CONTACT EMAIL]</code>, <code>[ADDRESS]</code>, <code>[CITY]</code>) are not
+  filled in and the text has not been legally reviewed. Complete before submitting to Google Play / App Store.
+</div>
+
+<div class="box">
+  Atama Radarı has <strong>no accounts</strong>. Our server only stores a random device ID, a push token and your
+  job-matching preferences. You can delete them in any of the following ways.
+</div>
+
+<h2>1. In the app (immediate)</h2>
+<ol>
+  <li>Go to <strong>Settings → Privacy → Delete My Data</strong>.</li>
+  <li>Confirm. Your server-side record (device ID, push token, preferences) is deleted <strong>immediately and permanently</strong>.</li>
+  <li>Preferences and saved listings on your device are also cleared and the app returns to its first-launch state.</li>
+</ol>
+
+<h2>2. By uninstalling the app</h2>
+<p>
+  Uninstalling removes the data on your device. Because the push token becomes invalid, your server-side record is
+  deleted automatically, within 90 days at the latest.
+</p>
+
+<h2>3. By email</h2>
+<p>
+  If you cannot access the app, write to <code>[CONTACT EMAIL]</code> with the device ID shown under
+  <em>Settings → About</em>. Your record will be deleted within 30 days.
+</p>
+
+<h2>Data that is not deleted</h2>
+<ul>
+  <li><strong>Short-link click records</strong> are not linked to a person or device, so they cannot be deleted individually; they are deleted automatically after 180 days.</li>
+  <li><strong>Advertising data</strong> is processed by Google. You can reset or delete your advertising ID in your phone's settings.</li>
+  <li><strong>Subscription records</strong> (when offered) are kept by Google Play / App Store for legal retention requirements.</li>
+</ul>
+
+</body>
+</html>

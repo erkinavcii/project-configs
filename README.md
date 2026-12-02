@@ -66,5 +66,24 @@ yapılandırma metinleri.
   kendine yeter (ortak `style.css` yok)" kuralı kaynakta da aynen uygulanıyor,
   böylece kopyalama birebir; arada dönüştürme adımı yok.
 
+- `AtamaRadari/` — Atama Radarı (kamu personeli ve akademik kadro ilanlarını
+  bölüme/şehre göre bildiren uygulama) için Google Play / App Store'un yayın
+  öncesi zorunlu tuttuğu yasal metinler. Kaynak kod private repoda olduğu için
+  burada. Türkçe + İngilizce, karşılıklı dil geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
+  - `delete-data.html` / `delete-data-en.html` — Veri Silme. Uygulamada üyelik
+    olmadığı için "hesap silme" yerine bu ad kullanıldı; Play Console'daki
+    veri silme URL'si alanına bu sayfa verilir.
+  - `index.html` — bu klasörün belge listesi
+
+  ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSU]`,
+  `[İLETİŞİM E-POSTASI]`, `[ADRES]`, `[ŞEHİR]` alanları doldurulmadı ve hukuki
+  inceleme yapılmadı. Metin, uygulamanın planlanan veri akışını anlatır
+  (rastgele cihaz kimliği + bildirim jetonu + eşleştirme tercihleri sunucuda,
+  hassas tercihler yalnızca cihazda, AdMob + UMP izni, Cloudflare'de IP'siz
+  tıklama sayımı). Uygulama farklı veri toplarsa metin de güncellenmeli.
+  Bu metinlerin tek kaynağı bu klasördür; AtamaRadari reposunda kopyası yok.
+
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.
