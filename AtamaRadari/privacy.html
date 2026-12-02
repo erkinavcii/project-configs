@@ -85,9 +85,10 @@
 <h2>2. Kısaca</h2>
 <ul>
   <li><strong>Üyelik yoktur.</strong> Adınızı, e-postanızı, telefon numaranızı veya T.C. kimlik numaranızı istemeyiz.</li>
-  <li>Bildirim gönderebilmek için sunucumuzda yalnızca <strong>rastgele üretilmiş bir cihaz kimliği</strong>,
-      <strong>bildirim jetonu</strong> ve <strong>ilan eşleştirme tercihleriniz</strong> tutulur.</li>
-  <li>Engellilik durumu gibi hassas tercihler ve kaydettiğiniz ilanlar <strong>yalnızca cihazınızda</strong> kalır.</li>
+  <li><strong>Sunucumuzda sizinle ilgili bir kayıt tutulmaz.</strong> Bildirim için, seçtiğiniz meslek grubu ve illere karşılık
+      gelen bildirim konularına (Firebase "topic") abone olursunuz; abonelik listesini Google tutar, biz göremeyiz.</li>
+  <li>Eğitim düzeyi, KPSS puanı, doğum yılı, ehliyet gibi uygunluk bilgileri ve kaydettiğiniz ilanlar
+      <strong>yalnızca cihazınızda</strong> kalır; ilan şartlarıyla karşılaştırma telefonunuzda yapılır.</li>
   <li>Verilerinizi uygulama içinden tek dokunuşla silebilirsiniz (<a href="./delete-data.html">nasıl?</a>).</li>
 </ul>
 
@@ -96,19 +97,25 @@
   <tr><th>Veri</th><th>Nerede</th><th>Amaç</th></tr>
   <tr>
     <td><strong>Rastgele cihaz kimliği</strong> (uygulama ilk açıldığında üretilir; telefonun donanım kimliği değildir)</td>
-    <td>Sunucumuz (Türkiye)</td>
-    <td>Tercihlerinizi ve bildirim jetonunuzu bir arada tutmak; silme talebinizi yerine getirmek.</td>
+    <td><strong>Yalnızca cihazınız</strong></td>
+    <td>Destek ve silme taleplerinde cihazınızı ayırt etmek. Sunucuya gönderilmez.</td>
   </tr>
   <tr>
     <td><strong>Bildirim jetonu</strong> (Firebase Cloud Messaging / Apple Push Notification service)</td>
-    <td>Sunucumuz (Türkiye); bildirim gönderimi sırasında Google / Apple</td>
-    <td>Kriterlerinize uyan yeni ilanları bildirmek.</td>
+    <td>Google (Firebase) / Apple. Sunucumuzda tutulmaz.</td>
+    <td>Abone olduğunuz konulardaki yeni ilanları cihazınıza ulaştırmak.</td>
   </tr>
   <tr>
-    <td><strong>İlan eşleştirme tercihleri:</strong> eğitim düzeyi, bölüm/meslek grupları, tercih edilen iller,
-        isteğe bağlı olarak KPSS puan türü ve puanı, yabancı dil (YDS) durumu, doğum yılı, sessiz saatler ve günlük bildirim sınırı</td>
-    <td>Sunucumuz (Türkiye)</td>
-    <td>Hangi ilanın size uygun olduğunu belirlemek (ör. yaş sınırı uyarısı için doğum yılı). Doğum tarihinizin tamamı istenmez.</td>
+    <td><strong>Meslek grubu ve il tercihleri</strong></td>
+    <td>Cihazınız; bunlara karşılık gelen bildirim konusu abonelikleri (ör. "sağlık + Ankara") Google Firebase'de</td>
+    <td>Size yalnızca seçtiğiniz meslek ve illerdeki ilanların bildirilmesi.</td>
+  </tr>
+  <tr>
+    <td><strong>Uygunluk bilgileri</strong> (isteğe bağlı): eğitim düzeyi, KPSS puan türü ve puanı, doğum yılı, ehliyet sınıfı,
+        sessiz saatler ve günlük bildirim sınırı</td>
+    <td><strong>Yalnızca cihazınız</strong></td>
+    <td>İlanın şartlarıyla telefonunuzda karşılaştırıp "Başvurabilirsin / 1 şart eksik" göstermek. Sunucuya gönderilmez.
+        Doğum tarihinizin tamamı istenmez.</td>
   </tr>
   <tr>
     <td><strong>Hassas tercihler</strong> (ör. engelli kadro ilanları tercihi), kaydedilen ve "başvurdum" olarak işaretlenen ilanlar, reklam sayacı</td>
@@ -124,6 +131,14 @@
     <td><strong>Kısa link tıklamaları:</strong> zaman, ilan kodu, kanal etiketi (ör. Telegram kanalı), cihaz türü (mobil/masaüstü)</td>
     <td>Cloudflare (web sayfalarımızın barındırıldığı altyapı)</td>
     <td>Hangi kanalın işe yaradığını toplu olarak ölçmek. <strong>IP adresi, çerez veya kişi kimliği kaydetmeyiz.</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Anonim kullanım sayaçları:</strong> gün, olay adı ve sayı (ör. "uygulama açıldı", "İŞKUR ilanı açıldı",
+        "ilan paylaşıldı", hangi ilan kaynaklarının kapatıldığı)</td>
+    <td>Cloudflare; yalnızca günlük toplam sayılar olarak</td>
+    <td>Uygulamanın hangi özelliklerinin kullanıldığını toplu olarak görmek. Cihaz kimliği, profil bilgisi (eğitim, il,
+        KPSS), arama metni veya sizi ayırt edecek bir kimlik <strong>gönderilmez</strong>; tek bir kullanıcının ne yaptığı
+        görülemez. <em>Ayarlar → Gizlilik → Anonim kullanım istatistikleri</em> ile kapatabilirsiniz.</td>
   </tr>
   <tr>
     <td><strong>Abonelik / satın alma</strong> (sunulduğunda)</td>
@@ -148,8 +163,8 @@
 
 <h2>4. Hukuki Sebepler (KVKK m. 5)</h2>
 <ul>
-  <li><strong>Sözleşmenin kurulması ve ifası (m. 5/2-c):</strong> cihaz kimliği, bildirim jetonu ve eşleştirme tercihlerinin işlenmesi; istediğiniz bildirim hizmetini sunabilmemiz için gereklidir.</li>
-  <li><strong>Meşru menfaat (m. 5/2-f):</strong> kişi kimliği içermeyen toplu tıklama istatistikleri, hizmet güvenliği ve hata ayıklama.</li>
+  <li><strong>Sözleşmenin kurulması ve ifası (m. 5/2-c):</strong> bildirim jetonunun ve konu aboneliklerinin (meslek grubu, il) Google Firebase tarafından işlenmesi; istediğiniz bildirim hizmetini sunabilmemiz için gereklidir.</li>
+  <li><strong>Meşru menfaat (m. 5/2-f):</strong> kişi kimliği içermeyen toplu tıklama istatistikleri ve anonim kullanım sayaçları (uygulama içinden kapatılabilir), hizmet güvenliği ve hata ayıklama.</li>
   <li><strong>Açık rıza (m. 5/1):</strong> kişiselleştirilmiş reklam ve bu kapsamda yurt dışına aktarım. Rızanızı uygulama içindeki izin ekranından istediğiniz an geri çekebilirsiniz.</li>
 </ul>
 
@@ -157,14 +172,15 @@
 <p>
   Bildirim (Google Firebase Cloud Messaging, Apple Push Notification service), reklam (Google AdMob) ve web
   altyapısı (Cloudflare) sağlayıcılarının sunucuları yurt dışında bulunabilir. Bu aktarımlar, KVKK m. 9 kapsamında
-  sağlayıcılarla imzalanan standart sözleşmelere ya da açık rızanıza dayanır. Eşleştirme tercihlerinizin tutulduğu
-  ana sunucu Türkiye'dedir.
+  sağlayıcılarla imzalanan standart sözleşmelere ya da açık rızanıza dayanır. Uygunluk bilgileriniz (KPSS, doğum yılı vb.)
+  cihazınızdan çıkmadığı için aktarılmaz.
 </p>
 
 <h2>6. Saklama Süreleri</h2>
 <ul>
-  <li><strong>Sunucudaki cihaz kaydı</strong> (cihaz kimliği, jeton, tercihler): siz silene kadar; bildirim jetonu geçersiz hâle gelirse (ör. uygulama kaldırıldığında) ya da 90 gün boyunca uygulama hiç açılmazsa otomatik silinir.</li>
+  <li><strong>Bildirim jetonu ve konu abonelikleri</strong> (Google Firebase): tercihlerinizi değiştirdiğinizde ya da "Verilerimi sil" dediğinizde abonelikler kaldırılır; uygulama kaldırıldığında jeton geçersiz olur ve Google tarafından silinir.</li>
   <li><strong>Kısa link tıklama kayıtları:</strong> 180 gün, ardından otomatik silinir.</li>
+  <li><strong>Anonim kullanım sayaçları</strong> (günlük toplamlar): 2 yıl, ardından otomatik silinir.</li>
   <li><strong>Cihazınızdaki veriler:</strong> uygulamayı kaldırdığınızda ya da uygulama verilerini temizlediğinizde silinir.</li>
   <li><strong>Reklam verileri:</strong> Google'ın kendi saklama sürelerine tabidir.</li>
 </ul>
@@ -177,8 +193,8 @@
   çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini talep etme haklarına sahipsiniz.
 </p>
 <p>
-  Talepleriniz için <code>[İLETİŞİM E-POSTASI]</code> adresine, uygulamanın <em>Ayarlar → Hakkında</em> ekranında
-  görünen cihaz kimliğinizi ekleyerek yazabilirsiniz. Cihaz kimliği olmadan sizi tanıyamayız; çünkü başka bir
+  Talepleriniz için <code>[İLETİŞİM E-POSTASI]</code> adresine, uygulamanın <em>Ayarlar</em> ekranının en altındaki
+  açıklama metnine uzun basarak kopyalayabileceğiniz cihaz kimliğinizi ekleyerek yazabilirsiniz. Cihaz kimliği olmadan sizi tanıyamayız; çünkü başka bir
   kimlik bilginizi tutmuyoruz. Talepler en geç 30 gün içinde yanıtlanır.
 </p>
 

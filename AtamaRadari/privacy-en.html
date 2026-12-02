@@ -86,9 +86,10 @@
 <h2>2. In Short</h2>
 <ul>
   <li><strong>There are no accounts.</strong> We never ask for your name, email, phone number or national ID number.</li>
-  <li>To send notifications, our server stores only a <strong>randomly generated device ID</strong>, a
-      <strong>push token</strong> and your <strong>job-matching preferences</strong>.</li>
-  <li>Sensitive preferences (such as disability-quota listings) and saved listings stay <strong>on your device only</strong>.</li>
+  <li><strong>Our server keeps no record about you.</strong> For notifications, your device subscribes to notification topics
+      (Firebase "topics") matching the occupation groups and provinces you chose; Google keeps the subscription list and we cannot see it.</li>
+  <li>Eligibility details such as education level, KPSS score, birth year and driving licence, as well as saved listings, stay
+      <strong>on your device only</strong>; listings are compared with them on your phone.</li>
   <li>You can delete your data from inside the app with one tap (<a href="./delete-data-en.html">how?</a>).</li>
 </ul>
 
@@ -97,19 +98,25 @@
   <tr><th>Data</th><th>Where</th><th>Purpose</th></tr>
   <tr>
     <td><strong>Random device ID</strong> (generated at first launch; not a hardware identifier)</td>
-    <td>Our server (Türkiye)</td>
-    <td>Linking your preferences and push token; handling your deletion request.</td>
+    <td><strong>Your device only</strong></td>
+    <td>Identifying your device in support and deletion requests. Never sent to our server.</td>
   </tr>
   <tr>
     <td><strong>Push token</strong> (Firebase Cloud Messaging / Apple Push Notification service)</td>
-    <td>Our server (Türkiye); Google / Apple when a notification is sent</td>
-    <td>Notifying you about new listings that match your criteria.</td>
+    <td>Google (Firebase) / Apple. Not stored on our server.</td>
+    <td>Delivering new listings in the topics you subscribed to.</td>
   </tr>
   <tr>
-    <td><strong>Matching preferences:</strong> education level, fields/occupation groups, preferred provinces and,
-        optionally, KPSS score type and score, foreign-language (YDS) status, birth year, quiet hours and daily notification limit</td>
-    <td>Our server (Türkiye)</td>
-    <td>Deciding which listings fit you (e.g. birth year for age-limit warnings). We never ask for your full date of birth.</td>
+    <td><strong>Occupation group and province preferences</strong></td>
+    <td>Your device; the matching notification-topic subscriptions (e.g. "health + Ankara") at Google Firebase</td>
+    <td>Notifying you only about listings in the occupations and provinces you chose.</td>
+  </tr>
+  <tr>
+    <td><strong>Eligibility details</strong> (optional): education level, KPSS score type and score, birth year, driving licence class,
+        quiet hours and daily notification limit</td>
+    <td><strong>Your device only</strong></td>
+    <td>Comparing listing requirements on your phone to show "You can apply / 1 requirement missing". Never sent to our server.
+        We never ask for your full date of birth.</td>
   </tr>
   <tr>
     <td><strong>Sensitive preferences</strong>, saved and "applied" listings, ad counter</td>
@@ -125,6 +132,14 @@
     <td><strong>Short-link clicks:</strong> time, listing code, channel label (e.g. a Telegram channel), device type (mobile/desktop)</td>
     <td>Cloudflare (hosting for our web pages)</td>
     <td>Measuring which channels work, in aggregate. <strong>We do not store IP addresses, cookies or personal identifiers.</strong></td>
+  </tr>
+  <tr>
+    <td><strong>Anonymous usage counters:</strong> day, event name and count (e.g. "app opened", "İŞKUR listing opened",
+        "listing shared", which listing sources were turned off)</td>
+    <td>Cloudflare; stored only as daily totals</td>
+    <td>Seeing, in aggregate, which features are used. No device ID, profile data (education, province, KPSS),
+        search text or any identifier that could single you out is <strong>sent</strong>; no individual user's activity
+        can be seen. You can turn this off under <em>Settings → Privacy → Anonymous usage statistics</em>.</td>
   </tr>
   <tr>
     <td><strong>Subscriptions / purchases</strong> (when offered)</td>
@@ -149,8 +164,8 @@
 
 <h2>4. Legal Bases (KVKK Art. 5)</h2>
 <ul>
-  <li><strong>Performance of a contract (Art. 5/2-c):</strong> processing the device ID, push token and matching preferences, which is necessary to provide the notification service you request.</li>
-  <li><strong>Legitimate interest (Art. 5/2-f):</strong> aggregate, non-identifying click statistics, service security and debugging.</li>
+  <li><strong>Performance of a contract (Art. 5/2-c):</strong> processing of the push token and topic subscriptions (occupation group, province) by Google Firebase, which is necessary to provide the notification service you request.</li>
+  <li><strong>Legitimate interest (Art. 5/2-f):</strong> aggregate, non-identifying click statistics and anonymous usage counters (can be turned off in the app), service security and debugging.</li>
   <li><strong>Explicit consent (Art. 5/1):</strong> personalised advertising and related cross-border transfers. You can withdraw consent at any time from the in-app consent screen.</li>
 </ul>
 
@@ -158,14 +173,15 @@
 <p>
   Servers of our notification (Google Firebase Cloud Messaging, Apple Push Notification service), advertising
   (Google AdMob) and web infrastructure (Cloudflare) providers may be located outside Türkiye. These transfers rely on
-  standard contracts signed with the providers under KVKK Art. 9 or on your explicit consent. The main server holding
-  your matching preferences is located in Türkiye.
+  standard contracts signed with the providers under KVKK Art. 9 or on your explicit consent. Your eligibility details
+  (KPSS, birth year, etc.) never leave your device, so they are not transferred.
 </p>
 
 <h2>6. Retention</h2>
 <ul>
-  <li><strong>Server-side device record</strong> (device ID, token, preferences): until you delete it; deleted automatically when the push token becomes invalid (e.g. the app is uninstalled) or the app is not opened for 90 days.</li>
+  <li><strong>Push token and topic subscriptions</strong> (Google Firebase): subscriptions are removed when you change your preferences or tap "Delete my data"; when the app is uninstalled the token becomes invalid and is deleted by Google.</li>
   <li><strong>Short-link click records:</strong> 180 days, then deleted automatically.</li>
+  <li><strong>Anonymous usage counters</strong> (daily totals): 2 years, then deleted automatically.</li>
   <li><strong>Data on your device:</strong> deleted when you uninstall the app or clear its data.</li>
   <li><strong>Advertising data:</strong> subject to Google's own retention periods.</li>
 </ul>
@@ -178,8 +194,8 @@
   claim compensation for unlawful processing.
 </p>
 <p>
-  Send requests to <code>[CONTACT EMAIL]</code> and include the device ID shown under <em>Settings → About</em> in
-  the app. We cannot identify you without it, since we hold no other identifier. Requests are answered within 30 days.
+  Send requests to <code>[CONTACT EMAIL]</code> and include your device ID, which you can copy by long-pressing the
+  disclaimer text at the bottom of the app's <em>Settings</em> screen. We cannot identify you without it, since we hold no other identifier. Requests are answered within 30 days.
 </p>
 
 <h2>8. Children</h2>
