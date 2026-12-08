@@ -59,7 +59,7 @@
 <body>
 
 <h1>Atama Radarı — Privacy Policy</h1>
-<p class="sub">Last updated: 6 December 2026</p>
+<p class="sub">Last updated: 8 December 2026</p>
 <p class="nav-links"><a href="./terms-of-service-en.html">Terms of Service</a> · <a href="./delete-data-en.html">Delete My Data</a> · <a href="./privacy.html" hreflang="tr">Türkçe</a></p>
 
 <div class="box draft">
@@ -86,8 +86,10 @@
 <h2>2. In Short</h2>
 <ul>
   <li><strong>There are no accounts.</strong> We never ask for your name, email, phone number or national ID number.</li>
-  <li><strong>Our server keeps no record about you.</strong> For notifications, your device subscribes to notification topics
-      (Firebase "topics") matching the occupation groups and provinces you chose; Google keeps the subscription list and we cannot see it.</li>
+  <li><strong>Our server keeps no record about you.</strong> For new-listing notifications your device subscribes to a single
+      general notification topic (Firebase "topic") shared by all users. Once a day only the codes of new listings are sent to it;
+      <strong>your phone</strong> decides which of them suit you. Your occupation, province and eligibility preferences are sent
+      neither to Google nor to us.</li>
   <li>Eligibility details such as education level, KPSS score, birth year and driving licence, as well as saved listings, stay
       <strong>on your device only</strong>; listings are compared with them on your phone.</li>
   <li>You can delete your data from inside the app with one tap (<a href="./delete-data-en.html">how?</a>).</li>
@@ -104,16 +106,16 @@
   <tr>
     <td><strong>Push token</strong> (Firebase Cloud Messaging / Apple Push Notification service)</td>
     <td>Google (Firebase) / Apple. Not stored on our server.</td>
-    <td>Delivering new listings in the topics you subscribed to.</td>
+    <td>Delivering new listing codes to your device. You can turn this off with "New listing notifications" in Settings.</td>
   </tr>
   <tr>
     <td><strong>Occupation group and province preferences</strong></td>
-    <td>Your device; the matching notification-topic subscriptions (e.g. "health + Ankara") at Google Firebase</td>
-    <td>Notifying you only about listings in the occupations and provinces you chose.</td>
+    <td><strong>Your device only</strong></td>
+    <td>Filtering the list and new-listing notifications on your phone. Never sent to our server or to Google.</td>
   </tr>
   <tr>
     <td><strong>Eligibility details</strong> (optional): education level, KPSS score type and score, birth year, driving licence class,
-        quiet hours and daily notification limit</td>
+        field of study</td>
     <td><strong>Your device only</strong></td>
     <td>Comparing listing requirements on your phone to show "You can apply / 1 requirement missing". Never sent to our server.
         We never ask for your full date of birth.</td>
@@ -168,7 +170,7 @@
 
 <h2>4. Legal Bases (KVKK Art. 5)</h2>
 <ul>
-  <li><strong>Performance of a contract (Art. 5/2-c):</strong> processing of the push token and topic subscriptions (occupation group, province) by Google Firebase, which is necessary to provide the notification service you request.</li>
+  <li><strong>Performance of a contract (Art. 5/2-c):</strong> processing of the push token and the single general topic subscription by Google Firebase, which is necessary to provide the notification service you request.</li>
   <li><strong>Legitimate interest (Art. 5/2-f):</strong> aggregate, non-identifying click statistics and anonymous usage counters (can be turned off in the app), service security and debugging.</li>
   <li><strong>Explicit consent (Art. 5/1):</strong> personalised advertising and related cross-border transfers. You can withdraw consent at any time from the in-app consent screen.</li>
 </ul>
@@ -183,7 +185,7 @@
 
 <h2>6. Retention</h2>
 <ul>
-  <li><strong>Push token and topic subscriptions</strong> (Google Firebase): subscriptions are removed when you change your preferences or tap "Delete my data"; when the app is uninstalled the token becomes invalid and is deleted by Google.</li>
+  <li><strong>Push token and topic subscription</strong> (Google Firebase): the subscription is removed when you turn off "New listing notifications", and the subscription and token are removed when you tap "Delete my data"; when the app is uninstalled the token becomes invalid and is deleted by Google.</li>
   <li><strong>Short-link click records:</strong> 180 days, then deleted automatically.</li>
   <li><strong>Anonymous usage counters</strong> (daily totals): 2 years, then deleted automatically.</li>
   <li><strong>Data on your device:</strong> deleted when you uninstall the app or clear its data.</li>

@@ -59,7 +59,7 @@
 <body>
 
 <h1>Atama Radarı — Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="sub">Son güncelleme: 6 Aralık 2026</p>
+<p class="sub">Son güncelleme: 8 Aralık 2026</p>
 <p class="nav-links"><a href="./terms-of-service.html">Kullanım Şartları</a> · <a href="./delete-data.html">Verilerimi Silme</a> · <a href="./privacy-en.html" hreflang="en">English</a></p>
 
 <div class="box draft">
@@ -85,8 +85,10 @@
 <h2>2. Kısaca</h2>
 <ul>
   <li><strong>Üyelik yoktur.</strong> Adınızı, e-postanızı, telefon numaranızı veya T.C. kimlik numaranızı istemeyiz.</li>
-  <li><strong>Sunucumuzda sizinle ilgili bir kayıt tutulmaz.</strong> Bildirim için, seçtiğiniz meslek grubu ve illere karşılık
-      gelen bildirim konularına (Firebase "topic") abone olursunuz; abonelik listesini Google tutar, biz göremeyiz.</li>
+  <li><strong>Sunucumuzda sizinle ilgili bir kayıt tutulmaz.</strong> Yeni ilan bildirimi için cihazınız tüm kullanıcılarla
+      ortak, tek bir genel bildirim konusuna (Firebase "topic") abone olur. Bu konuya günde bir kez yalnızca yeni ilanların
+      kodları gönderilir; hangi ilanın size uygun olduğuna <strong>telefonunuz</strong> karar verir. Meslek, il ve uygunluk
+      tercihleriniz Google'a da bize de gönderilmez.</li>
   <li>Eğitim düzeyi, KPSS puanı, doğum yılı, ehliyet gibi uygunluk bilgileri ve kaydettiğiniz ilanlar
       <strong>yalnızca cihazınızda</strong> kalır; ilan şartlarıyla karşılaştırma telefonunuzda yapılır.</li>
   <li>Verilerinizi uygulama içinden tek dokunuşla silebilirsiniz (<a href="./delete-data.html">nasıl?</a>).</li>
@@ -103,16 +105,16 @@
   <tr>
     <td><strong>Bildirim jetonu</strong> (Firebase Cloud Messaging / Apple Push Notification service)</td>
     <td>Google (Firebase) / Apple. Sunucumuzda tutulmaz.</td>
-    <td>Abone olduğunuz konulardaki yeni ilanları cihazınıza ulaştırmak.</td>
+    <td>Yeni ilan kodlarının cihazınıza ulaştırılması. Ayarlar'daki "Yeni ilan bildirimleri" anahtarıyla kapatabilirsiniz.</td>
   </tr>
   <tr>
     <td><strong>Meslek grubu ve il tercihleri</strong></td>
-    <td>Cihazınız; bunlara karşılık gelen bildirim konusu abonelikleri (ör. "sağlık + Ankara") Google Firebase'de</td>
-    <td>Size yalnızca seçtiğiniz meslek ve illerdeki ilanların bildirilmesi.</td>
+    <td><strong>Yalnızca cihazınız</strong></td>
+    <td>Listeyi ve yeni ilan bildirimlerini telefonunuzda süzmek. Sunucuya ya da Google'a gönderilmez.</td>
   </tr>
   <tr>
     <td><strong>Uygunluk bilgileri</strong> (isteğe bağlı): eğitim düzeyi, KPSS puan türü ve puanı, doğum yılı, ehliyet sınıfı,
-        sessiz saatler ve günlük bildirim sınırı</td>
+        bölüm / branş</td>
     <td><strong>Yalnızca cihazınız</strong></td>
     <td>İlanın şartlarıyla telefonunuzda karşılaştırıp "Başvurabilirsin / 1 şart eksik" göstermek. Sunucuya gönderilmez.
         Doğum tarihinizin tamamı istenmez.</td>
@@ -167,7 +169,7 @@
 
 <h2>4. Hukuki Sebepler (KVKK m. 5)</h2>
 <ul>
-  <li><strong>Sözleşmenin kurulması ve ifası (m. 5/2-c):</strong> bildirim jetonunun ve konu aboneliklerinin (meslek grubu, il) Google Firebase tarafından işlenmesi; istediğiniz bildirim hizmetini sunabilmemiz için gereklidir.</li>
+  <li><strong>Sözleşmenin kurulması ve ifası (m. 5/2-c):</strong> bildirim jetonunun ve tek genel konu aboneliğinin Google Firebase tarafından işlenmesi; istediğiniz bildirim hizmetini sunabilmemiz için gereklidir.</li>
   <li><strong>Meşru menfaat (m. 5/2-f):</strong> kişi kimliği içermeyen toplu tıklama istatistikleri ve anonim kullanım sayaçları (uygulama içinden kapatılabilir), hizmet güvenliği ve hata ayıklama.</li>
   <li><strong>Açık rıza (m. 5/1):</strong> kişiselleştirilmiş reklam ve bu kapsamda yurt dışına aktarım. Rızanızı uygulama içindeki izin ekranından istediğiniz an geri çekebilirsiniz.</li>
 </ul>
@@ -182,7 +184,7 @@
 
 <h2>6. Saklama Süreleri</h2>
 <ul>
-  <li><strong>Bildirim jetonu ve konu abonelikleri</strong> (Google Firebase): tercihlerinizi değiştirdiğinizde ya da "Verilerimi sil" dediğinizde abonelikler kaldırılır; uygulama kaldırıldığında jeton geçersiz olur ve Google tarafından silinir.</li>
+  <li><strong>Bildirim jetonu ve konu aboneliği</strong> (Google Firebase): "Yeni ilan bildirimleri"ni kapattığınızda abonelik, "Verilerimi sil" dediğinizde abonelik ve jeton kaldırılır; uygulama kaldırıldığında jeton geçersiz olur ve Google tarafından silinir.</li>
   <li><strong>Kısa link tıklama kayıtları:</strong> 180 gün, ardından otomatik silinir.</li>
   <li><strong>Anonim kullanım sayaçları</strong> (günlük toplamlar): 2 yıl, ardından otomatik silinir.</li>
   <li><strong>Cihazınızdaki veriler:</strong> uygulamayı kaldırdığınızda ya da uygulama verilerini temizlediğinizde silinir.</li>
