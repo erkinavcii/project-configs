@@ -85,5 +85,29 @@ yapılandırma metinleri.
   tıklama sayımı). Uygulama farklı veri toplarsa metin de güncellenmeli.
   Bu metinlerin tek kaynağı bu klasördür; AtamaRadari reposunda kopyası yok.
 
+- `SalatStreak/` — [Salat_streak](https://github.com/erkinavcii/Salat_streak)
+  (namaz takip ve seri uygulaması, geliştirici: **Archintech**) için Google Play /
+  App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni.
+    Uygulamanın istediği tüm izinler (konum, bildirim, tam zamanlı alarm, açılışta
+    başlatma, hareket/pusula) ve neden istendikleri tablo hâlinde burada.
+  - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
+    (vakit hesabı / kıble uyarısı, sosyal özellik kuralları, ücretlendirme)
+  - `delete-account.html` — Hesap ve Veri Silme (tek dosyada iki dilli)
+  - `index.html` — bu klasörün belge listesi
+
+  Uygulama içinden açılan adresler:
+  `https://erkinavcii.github.io/project-configs/SalatStreak/privacy.html`,
+  `.../terms-of-service.html`, `.../delete-account.html` (İngilizce/Urduca
+  arayüzde `-en` sürümleri).
+
+  ⚠️ **Taslak.** `[YASAL UNVAN]`, `[ADRES]`, `[İLETİŞİM E-POSTASI]`, `[ŞEHİR]`
+  ve `[FIRESTORE BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
+  Metin şu veri akışını anlatır: ibadet kayıtları ve özel profil yalnızca sahibine
+  açık, diğer kullanıcılar yalnızca `public_profiles` özetini görür, "Yakındakiler"
+  isteğe bağlı ve ~1 km'ye yuvarlanmış, reklam/analitik yok, Crashlytics var.
+  Uygulamaya reklam, ücretli özellik veya yeni izin eklenirse metin de güncellenmeli.
+  Bu metinlerin tek kaynağı bu klasördür; Salat_streak reposunda kopyası yok.
+
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.
