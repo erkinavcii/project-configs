@@ -58,6 +58,11 @@ yapılandırma metinleri.
   - `delete-account.html` — Hesap ve Veri Silme (tek dosyada iki dilli)
   - `index.html` — bu klasörün belge listesi
 
+  **Kaynak burası (2026-12-15'ten beri).** Açık rıza, gizlilik ve veri metinleri
+  önce burada güncellenir; uygulama reposundaki `docs/site/` yalnızca kopya.
+  Gizlilik metni, uygulamadaki sağlık verisi açık rıza akışını (kayıtta ayrı kutu,
+  ilk girişte onay penceresi, Profil'den geri çekme) anlatıyor.
+
   ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSUNUN
   YASAL UNVANI]`, `[ADRES]`, `[ŞEHİR]` alanları doldurulmadı ve hukuki inceleme
   yapılmadı. Play Console'a girilmeden önce tamamlanmalı. Kaynak, güncellenirken
@@ -95,6 +100,11 @@ yapılandırma metinleri.
     (vakit hesabı / kıble uyarısı, sosyal özellik kuralları, ücretlendirme)
   - `delete-account.html` — Hesap ve Veri Silme (tek dosyada iki dilli)
   - `index.html` — bu klasörün belge listesi
+
+  **Kaynak burası (2026-12-15'ten beri).** Açık rıza, gizlilik ve veri metinleri
+  önce burada güncellenir; uygulama reposundaki `docs/site/` yalnızca kopya.
+  Gizlilik metni, uygulamadaki sağlık verisi açık rıza akışını (kayıtta ayrı kutu,
+  ilk girişte onay penceresi, Profil'den geri çekme) anlatıyor.
 
   Uygulama içinden açılan adresler:
   `https://erkinavcii.github.io/project-configs/SalatStreak/privacy.html`,
