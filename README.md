@@ -119,9 +119,6 @@ yapılandırma metinleri.
   metin de güncellenmeli.
   Bu metinlerin tek kaynağı bu klasördür; Salat_streak reposunda kopyası yok.
 
-İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
-projenin okuduğu dosyalar.
-
 - `Halfsies/` — [halfsies](https://github.com/erkinavcii/halfsies) (iki kişinin
   ayrı cihazlardan sırayla fotoğraf çekip tek kartpostal oluşturduğu web sitesi)
   için açık rıza, gizlilik ve veri metinleri. Türkçe + İngilizce, karşılıklı dil
@@ -145,3 +142,6 @@ projenin okuduğu dosyalar.
 
   ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[İLETİŞİM E-POSTASI]`, `[ŞEHİR]` ve
   `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
+
+İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
+projenin okuduğu dosyalar.
