@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">SalatStreak · Archintech</p>
   <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-  <p class="meta">Son güncelleme: <strong>9 Aralık 2026</strong> · Yürürlük: <strong>9 Aralık 2026</strong></p>
+  <p class="meta">Son güncelleme: <strong>15 Aralık 2026</strong> · Yürürlük: <strong>15 Aralık 2026</strong></p>
   <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
 </header>
 
@@ -185,8 +185,10 @@ iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
 
 <h2>1. İşlenen kişisel veriler</h2>
 
-<p>Uygulamada <strong>reklam, reklam kimliği veya kullanım analizi (analytics) SDK'sı bulunmuyor</strong>.
-Yalnızca Uygulamanın çalışması için gereken verileri işliyoruz.</p>
+<p>Uygulamada <strong>kullanım analizi (analytics) SDK'sı bulunmuyor</strong>. Yalnızca Uygulamanın
+çalışması için gereken verileri işliyoruz. Seri kurtarma için isteğe bağlı <strong>ödüllü reklam</strong>
+ve <strong>uygulama içi satın alma</strong> sunan sürümlerde bunlara ek olarak Google AdMob ve
+Google Play / App Store ödeme altyapısı kullanılır (aşağıdaki son iki satır ve Bölüm 4).</p>
 
 <table>
   <tr><th>Veri kategorisi</th><th>İşlenen veriler</th><th>İşlenme amacı</th></tr>
@@ -241,6 +243,22 @@ Yalnızca Uygulamanın çalışması için gereken verileri işliyoruz.</p>
     <td>Tema seçimi, tanıtım ekranı durumu, son bilinen konum, planlanmış bildirimler</td>
     <td>Cihazınızda saklanır, tarafımıza <strong>aktarılmaz</strong></td>
   </tr>
+  <tr>
+    <td>Reklam (yalnızca reklam izlemeyi seçerseniz)</td>
+    <td>Reklam kimliği (Android Advertising ID; iOS'ta reklam kimliği istenmez), IP adresi, cihaz ve
+        uygulama bilgisi, reklam etkileşimi, reklam onay tercihiniz. Bu verileri <strong>Google AdMob
+        doğrudan cihazınızdan</strong> toplar; biz görmeyiz.</td>
+    <td>Seri kurtarma ekranında sizin başlattığınız ödüllü reklamın gösterilmesi, reklam sahtekârlığının
+        önlenmesi, onay verdiyseniz reklamın kişiselleştirilmesi</td>
+  </tr>
+  <tr>
+    <td>Satın alma</td>
+    <td>Satın aldığınız ürün, mağazanın verdiği satın alma/işlem kimliği, abonelik bitiş tarihi ve
+        durumu. Kart veya ödeme bilgileriniz Google Play / App Store'da kalır, tarafımıza
+        <strong>gelmez</strong>.</td>
+    <td>Satın alımın mağazayla doğrulanıp hesabınıza tanımlanması, aynı satın alımın iki kez
+        kullanılmasının önlenmesi, Pro aboneliğinin süresinin takibi</td>
+  </tr>
 </table>
 
 <div class="callout">
@@ -253,7 +271,10 @@ Yalnızca Uygulamanın çalışması için gereken verileri işliyoruz.</p>
   silerek her zaman geri çekebilirsiniz.</p>
 </div>
 
-<p>Şunları <strong>toplamıyoruz</strong>: reklam kimlikleri, rehber/kişiler, fotoğraflar, kamera veya
+<p><strong>İbadet kayıtlarınız, dini inancınıza dair hiçbir veri ve e-posta adresiniz reklam
+ağlarıyla paylaşılmaz</strong>; reklam isteğine bu bilgiler eklenmez.</p>
+
+<p>Şunları <strong>toplamıyoruz</strong>: rehber/kişiler, fotoğraflar, kamera veya
 mikrofon kaydı, arka planda konum, Uygulama dışındaki gezinme geçmişiniz.</p>
 
 <h2>2. İşlemenin hukuki sebebi</h2>
@@ -265,6 +286,11 @@ mikrofon kaydı, arka planda konum, Uygulama dışındaki gezinme geçmişiniz.<
       gelen tüm veriler; isteğe bağlı "Yakındakiler" konumu.</li>
   <li><strong>Meşru menfaat</strong> (KVKK m.5/2-f, GDPR m.6/1-f) — hizmetin güvenliği, kötüye
       kullanımın önlenmesi ve çökme raporları.</li>
+  <li><strong>Açık rıza / onay</strong> (GDPR m.6/1-a, KVKK m.5/1) — Avrupa Ekonomik Alanı, Birleşik
+      Krallık ve İsviçre'de reklamdan önce gösterilen Google onay formundaki tercihiniz; kişiselleştirilmiş
+      reklam yalnızca onay verirseniz gösterilir. Tercihinizi Uygulama içinden değiştirebilirsiniz.</li>
+  <li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — satın alımların doğrulanması ve
+      hesabınıza tanımlanması.</li>
   <li><strong>Hukuki yükümlülük</strong> (KVKK m.5/2-ç) — mevzuat gereği saklanması gereken kayıtlar.</li>
 </ul>
 
@@ -277,6 +303,8 @@ mikrofon kaydı, arka planda konum, Uygulama dışındaki gezinme geçmişiniz.<
   <tr><td><code>POST_NOTIFICATIONS</code></td><td>Ezan, ön hatırlatma, kaza, Cuma, sahur/iftar ve seri tehlike bildirimleri</td><td>Hayır</td></tr>
   <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Bildirimlerin vakit girdiği dakikada gelmesi</td><td>Hayır — reddederseniz bildirimler birkaç dakika gecikebilir</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Cihaz yeniden başladıktan sonra planlı bildirimlerin geri yüklenmesi</td><td>Hayır</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un ödüllü reklam için reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilir veya sıfırlayabilirsiniz</td></tr>
+  <tr><td><code>com.android.vending.BILLING</code></td><td>Google Play üzerinden uygulama içi satın alma</td><td>Hayır — yalnızca satın alma yaparken kullanılır</td></tr>
   <tr><td>Hareket ve pusula sensörleri (iOS: <em>Hareket ve Fitness</em>)</td><td>Kıble pusulasının yönü göstermesi. Sensör verisi cihazdan çıkmaz.</td><td>Hayır — yalnızca Kıble ekranında kullanılır</td></tr>
 </table>
 
@@ -284,8 +312,8 @@ mikrofon kaydı, arka planda konum, Uygulama dışındaki gezinme geçmişiniz.<
 
 <h2>4. Kimlerle paylaşılıyor?</h2>
 
-<p>Kişisel verilerinizi satmıyoruz ve reklam amacıyla paylaşmıyoruz. Veriler yalnızca aşağıdaki
-alıcılarla ve yalnızca gereken ölçüde paylaşılır:</p>
+<p>Kişisel verilerinizi satmıyoruz. Veriler yalnızca aşağıdaki alıcılarla ve yalnızca gereken ölçüde
+paylaşılır:</p>
 
 <table>
   <tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
@@ -310,6 +338,24 @@ alıcılarla ve yalnızca gereken ölçüde paylaşılır:</p>
     <td>Koordinatın şehir adına çevrilmesi. Bu istek doğrudan cihazınızdan ilgili sağlayıcıya gider
         ve o sağlayıcının gizlilik politikasına tabidir.</td>
     <td>Sağlayıcı altyapısı</td>
+  </tr>
+</table>
+
+<table>
+  <tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
+  <tr>
+    <td><strong>Google AdMob</strong> — Google Ireland Ltd. / Google LLC (yalnızca reklam izlemeyi
+        seçerseniz)</td>
+    <td>Ödüllü reklamın gösterilmesi ve ölçülmesi; onayınıza göre kişiselleştirme. Google bu verileri
+        kendi politikası kapsamında işler: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+    <td>Google altyapısı (ABD dahil)</td>
+  </tr>
+  <tr>
+    <td><strong>Google Play</strong> (Google Commerce Ltd.) / <strong>App Store</strong> (Apple
+        Distribution International Ltd.)</td>
+    <td>Ödemenin alınması; satın alımın sunucumuz tarafından mağazaya sorularak doğrulanması (Google Play
+        Developer API / App Store Server API)</td>
+    <td>Google / Apple altyapısı</td>
   </tr>
 </table>
 

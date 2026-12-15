@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">SalatStreak · Archintech</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <strong>9 December 2026</strong> · Effective: <strong>9 December 2026</strong></p>
+  <p class="meta">Last updated: <strong>15 December 2026</strong> · Effective: <strong>15 December 2026</strong></p>
   <p class="langbar"><span>Language:</span> <a href="privacy.html">Türkçe</a> · English</p>
 </header>
 
@@ -185,8 +185,10 @@ contact: <strong>[CONTACT E-MAIL]</strong>.</p>
 
 <h2>1. Personal data we process</h2>
 
-<p>The App contains <strong>no advertising, no advertising identifiers and no usage-analytics SDK</strong>.
-We process only the data the App needs to work.</p>
+<p>The App contains <strong>no usage-analytics SDK</strong>. We process only the data the App needs to
+work. Versions that offer optional <strong>rewarded ads</strong> for streak recovery and
+<strong>in-app purchases</strong> also use Google AdMob and Google Play / App Store billing (last two
+rows below and Section 4).</p>
 
 <table>
   <tr><th>Category</th><th>Data</th><th>Purpose</th></tr>
@@ -238,6 +240,22 @@ We process only the data the App needs to work.</p>
     <td>Theme choice, onboarding state, last known location, scheduled notifications</td>
     <td>Stored on your device and <strong>not transferred</strong> to us</td>
   </tr>
+  <tr>
+    <td>Advertising (only if you choose to watch an ad)</td>
+    <td>Advertising ID (Android Advertising ID; on iOS the advertising identifier is not requested), IP
+        address, device and app information, ad interactions, your ad consent choice. <strong>Google
+        AdMob collects these directly from your device</strong>; we do not see them.</td>
+    <td>Showing the rewarded ad you start on the streak recovery screen, preventing ad fraud and, if you
+        consent, personalising ads</td>
+  </tr>
+  <tr>
+    <td>Purchases</td>
+    <td>The product you bought, the purchase/transaction ID from the store, subscription status and
+        expiry date. Card and payment details stay with Google Play / the App Store and
+        <strong>never reach us</strong>.</td>
+    <td>Verifying a purchase with the store and crediting it to your account, preventing one purchase
+        from being used twice, tracking your Pro subscription period</td>
+  </tr>
 </table>
 
 <div class="callout">
@@ -249,7 +267,10 @@ We process only the data the App needs to work.</p>
   listed in Section 4. You can withdraw consent at any time by deleting your account.</p>
 </div>
 
-<p>We do <strong>not</strong> collect: advertising IDs, contacts, photos, camera or microphone
+<p><strong>Your worship records, anything revealing your religious belief and your e-mail address are
+never shared with ad networks</strong> and are never added to ad requests.</p>
+
+<p>We do <strong>not</strong> collect: contacts, photos, camera or microphone
 recordings, background location, or your browsing history outside the App.</p>
 
 <h2>2. Legal bases</h2>
@@ -261,6 +282,11 @@ recordings, background location, or your browsing history outside the App.</p>
       religious belief; the optional "Nearby" location.</li>
   <li><strong>Legitimate interests</strong> (GDPR Art. 6(1)(f)) — security, abuse prevention and
       crash reports.</li>
+  <li><strong>Consent</strong> (GDPR Art. 6(1)(a)) — your choice in Google's consent form, shown before
+      ads in the EEA, the UK and Switzerland; personalised ads are shown only if you consent. You can
+      change your choice in the App.</li>
+  <li><strong>Performance of a contract</strong> (GDPR Art. 6(1)(b)) — verifying purchases and crediting
+      them to your account.</li>
   <li><strong>Legal obligation</strong> (GDPR Art. 6(1)(c)) — records we must keep by law.</li>
 </ul>
 
@@ -273,6 +299,8 @@ recordings, background location, or your browsing history outside the App.</p>
   <tr><td><code>POST_NOTIFICATIONS</code></td><td>Adhan, pre-adhan, qada, Friday, suhoor/iftar and streak-danger reminders</td><td>No</td></tr>
   <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Delivering reminders at the exact prayer minute</td><td>No — if denied, reminders may arrive a few minutes late</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restoring scheduled reminders after the device restarts</td><td>No</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Letting Google AdMob read the advertising ID for rewarded ads</td><td>No — you can delete or reset the advertising ID in Android settings</td></tr>
+  <tr><td><code>com.android.vending.BILLING</code></td><td>In-app purchases through Google Play</td><td>No — used only when you buy something</td></tr>
   <tr><td>Motion and compass sensors (iOS: <em>Motion &amp; Fitness</em>)</td><td>Pointing the Qibla compass. Sensor data never leaves the device.</td><td>No — used only on the Qibla screen</td></tr>
 </table>
 
@@ -281,8 +309,8 @@ access.</p>
 
 <h2>4. Who we share data with</h2>
 
-<p>We do not sell your personal data or share it for advertising. Data is shared only with the
-recipients below and only as far as necessary:</p>
+<p>We do not sell your personal data. Data is shared only with the recipients below and only as far as
+necessary:</p>
 
 <table>
   <tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr>
@@ -307,6 +335,25 @@ recipients below and only as far as necessary:</p>
     <td>Turning a coordinate into a city name. This request goes directly from your device to that
         provider and is subject to its privacy policy.</td>
     <td>Provider infrastructure</td>
+  </tr>
+</table>
+
+<table>
+  <tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr>
+  <tr>
+    <td><strong>Google AdMob</strong> — Google Ireland Ltd. / Google LLC (only if you choose to watch an
+        ad)</td>
+    <td>Serving and measuring the rewarded ad; personalisation according to your consent. Google
+        processes this data under its own policy:
+        <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+    <td>Google infrastructure (incl. USA)</td>
+  </tr>
+  <tr>
+    <td><strong>Google Play</strong> (Google Commerce Ltd.) / <strong>App Store</strong> (Apple
+        Distribution International Ltd.)</td>
+    <td>Taking payment; our server asks the store to verify each purchase (Google Play Developer API /
+        App Store Server API)</td>
+    <td>Google / Apple infrastructure</td>
   </tr>
 </table>
 
