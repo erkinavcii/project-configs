@@ -190,7 +190,9 @@ stored <strong>only on your device</strong>; we have no server and never see the
 <li>The free version <strong>shows ads</strong> (Google AdMob) and its analysis screens need an internet connection.
 Google collects ad data directly from your device.</li>
 <li>The Pro subscription is bought <strong>through Google Play or the App Store</strong>; your payment details never reach us.</li>
-<li>There is no usage analytics or crash reporting SDK.</li>
+<li>To improve the App we may measure <strong>which screens are used and for how long</strong>, with Google Analytics
+for Firebase. Your name, your games and what you type are not part of it, and you can turn it off in Settings.
+There is no crash reporting SDK.</li>
 </ul>
 
 <h2>2. Data processed</h2>
@@ -226,6 +228,14 @@ device and OS details, app details, ad interactions (impressions, clicks), your 
 <td>Showing and measuring ads, preventing ad fraud, personalising ads if you consented</td>
 </tr>
 <tr>
+<td>Usage statistics: the name of the screen opened (such as "puzzles"), time spent on it, app starts; a random
+installation number that belongs to this App only, device model, operating system, app version, language and an
+approximate country/city derived from the IP address</td>
+<td>Collected from your device by Google Analytics for Firebase. We see summary reports. Your name, usernames, games and
+advertising ID are <strong>not added</strong> to it.</td>
+<td>Understanding which screens are used and improving the App</td>
+</tr>
+<tr>
 <td>Purchase data: subscription status, order number, country and price</td>
 <td>At Google Play or the Apple App Store. The App keeps only whether Pro is active, on the device.</td>
 <td>Selling, renewing and restoring the subscription</td>
@@ -246,7 +256,8 @@ the App, or your Lichess or Chess.com password (we never ask for it).</p>
 <ul>
 <li>After the Analyse button, a full-screen video ad (interstitial) may show on <strong>every second opening</strong>.
 It shows at a natural break before the analysis screen opens, never while the App is starting.</li>
-<li>On openings without a video, the analysis, puzzle and bot screens have a <strong>banner ad row</strong> at the top.</li>
+<li>The puzzle and bot screens, and the analysis while it runs and on its summary, have a <strong>banner ad row</strong>
+at the top. The analysis board has it only on openings without a video.</li>
 <li>In the free version, the analysis, puzzle and bot screens <strong>need an internet connection</strong>; the
 analysis itself still runs on your phone and your game is not sent anywhere.</li>
 <li>In the European Economic Area, the UK and Switzerland, <strong>Google's consent form</strong> appears before ads.
@@ -261,10 +272,10 @@ Settings → Privacy.</li>
 <ul>
 <li><strong>Performance of a contract</strong> (KVKK Art. 5/2-c, GDPR Art. 6/1-b) — running the App, on-device
 records, fetching the game you ask for from Lichess/Chess.com, running the Pro subscription.</li>
-<li><strong>Consent</strong> (KVKK Art. 5/1, GDPR Art. 6/1-a) — personalised ads and device access for ads in the
-EEA, UK and Switzerland; tracking permission on iOS.</li>
+<li><strong>Consent</strong> (KVKK Art. 5/1, GDPR Art. 6/1-a) — personalised ads, device access for ads, and usage
+statistics (off unless you turn them on in Settings) in the EEA, UK and Switzerland; tracking permission on iOS.</li>
 <li><strong>Legitimate interest</strong> (KVKK Art. 5/2-f, GDPR Art. 6/1-f) — non-personalised ads, ad fraud
-prevention and ad measurement.</li>
+prevention and ad measurement; usage statistics outside the regions above (you can turn them off in Settings at any time).</li>
 </ul>
 
 <h2>5. Permissions</h2>
@@ -280,7 +291,7 @@ prevention and ad measurement.</li>
 
 <h2>6. Who data is shared with</h2>
 
-<p>We don't sell personal data, and none reaches us. Data goes only to these services, directly from your device:</p>
+<p>We don't sell personal data. We only see summary usage reports that don't identify you. Data goes only to these services, directly from your device:</p>
 
 <table>
 <tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr>
@@ -289,6 +300,12 @@ prevention and ad measurement.</li>
 Google LLC</td>
 <td>Showing and measuring ads and managing consent, under Google's policy:
 <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+<td>Google infrastructure (including the US)</td>
+</tr>
+<tr>
+<td><strong>Google Analytics for Firebase</strong> — Google Ireland Ltd. / Google LLC</td>
+<td>Usage statistics. Details:
+<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td>
 <td>Google infrastructure (including the US)</td>
 </tr>
 <tr>
@@ -322,6 +339,8 @@ outside the EU.</p>
 or choosing "Clear data" in Android settings removes them completely. We keep no copy. There is no account, so there
 is no separate account deletion step.</li>
 <li><strong>Ad data</strong> — subject to Google's retention periods. Resetting your advertising ID breaks the link.</li>
+<li><strong>Usage statistics</strong> — kept in Google Analytics for at most 14 months. Turning them off in Settings stops
+the measuring and deletes the random installation number on the device.</li>
 <li><strong>Purchase records</strong> — kept by Google Play or Apple for their own periods, including legal record-keeping.</li>
 </ul>
 

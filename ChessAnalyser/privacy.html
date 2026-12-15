@@ -190,7 +190,9 @@ ayarlarınız <strong>yalnızca cihazınızda</strong> saklanır; bizim sunucumu
 <li>Ücretsiz sürümde <strong>reklam vardır</strong> (Google AdMob) ve analiz ekranları internet bağlantısı ister.
 Reklam verilerini Google doğrudan cihazınızdan toplar.</li>
 <li>Pro aboneliği <strong>Google Play veya App Store üzerinden</strong> alınır; ödeme bilgileriniz bize gelmez.</li>
-<li>Kullanım analizi (analytics) veya çökme raporlama SDK'sı yoktur.</li>
+<li>Uygulamayı geliştirmek için <strong>hangi ekranda ne kadar kalındığını</strong> Google Analytics for Firebase ile
+ölçebiliriz. Bu ölçüme adınız, maçlarınız veya yazdıklarınız girmez; Ayarlar'dan kapatabilirsiniz.
+Çökme raporlama SDK'sı yoktur.</li>
 </ul>
 
 <h2>2. İşlenen veriler</h2>
@@ -227,6 +229,14 @@ cihaz ve işletim sistemi bilgisi, uygulama bilgisi, reklam etkileşimleri (gös
 kişiselleştirilmesi</td>
 </tr>
 <tr>
+<td>Kullanım istatistikleri: açılan ekranın adı (ör. "puzzles"), ekranda geçen süre, uygulama açılışları; uygulamaya
+özel rastgele bir kurulum numarası, cihaz modeli, işletim sistemi, uygulama sürümü, dil ve IP adresinden çıkarılan
+yaklaşık ülke/şehir</td>
+<td>Google Analytics for Firebase cihazınızdan toplar. Biz toplu raporları görürüz. Adınız, kullanıcı adlarınız,
+maçlarınız ve reklam kimliğiniz bu ölçüme <strong>eklenmez</strong>.</td>
+<td>Hangi ekranların kullanıldığını anlamak ve uygulamayı geliştirmek</td>
+</tr>
+<tr>
 <td>Satın alma bilgisi: abonelik durumu, sipariş numarası, ülke ve fiyat</td>
 <td>Google Play veya Apple App Store'da. Uygulama yalnızca "Pro etkin mi" bilgisini cihazda tutar.</td>
 <td>Aboneliğin alınması, yenilenmesi, geri yüklenmesi</td>
@@ -247,7 +257,8 @@ uygulama dışındaki gezinme geçmişiniz, Lichess veya Chess.com şifreniz (hi
 <ul>
 <li>Analiz düğmesinden sonra <strong>iki açılışta bir</strong> tam ekran video reklam (geçiş reklamı) gösterilebilir.
 Reklam, analiz ekranı açılmadan önce, doğal bir geçiş anında çıkar; uygulama açılırken çıkmaz.</li>
-<li>Video gösterilmeyen açılışlarda analiz, bulmaca ve bot ekranlarının üstünde bir <strong>banner reklam satırı</strong> bulunur.</li>
+<li>Bulmaca ve bot ekranlarında, maç analiz edilirken ve analiz özetinde üstte bir <strong>banner reklam satırı</strong>
+bulunur. Analiz tahtasında bu satır yalnızca video gösterilmeyen açılışlarda çıkar.</li>
 <li>Ücretsiz sürümde analiz, bulmaca ve bot ekranları <strong>internet bağlantısı ister</strong>; analiz yine
 telefonunuzda yapılır, maçınız internete gönderilmez.</li>
 <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamdan önce <strong>Google'ın onay penceresi</strong>
@@ -263,9 +274,11 @@ Ayarlar → Gizlilik bölümünden kapatabilirsiniz.</li>
 <li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — uygulamanın çalışması, cihazdaki kayıtlar,
 istediğiniz maçın Lichess/Chess.com'dan getirilmesi, Pro aboneliğinin yürütülmesi.</li>
 <li><strong>Açık rıza / onay</strong> (KVKK m.5/1, GDPR m.6/1-a) — AEA, Birleşik Krallık ve İsviçre'de
-kişiselleştirilmiş reklam ve reklam amaçlı cihaz erişimi; iOS'ta izleme izni.</li>
+kişiselleştirilmiş reklam, reklam amaçlı cihaz erişimi ve kullanım istatistikleri (siz Ayarlar'dan açmadıkça
+kapalıdır); iOS'ta izleme izni.</li>
 <li><strong>Meşru menfaat</strong> (KVKK m.5/2-f, GDPR m.6/1-f) — kişiselleştirilmemiş reklam gösterimi,
-reklam sahtekârlığının önlenmesi ve reklam ölçümü.</li>
+reklam sahtekârlığının önlenmesi ve reklam ölçümü; yukarıdaki bölgeler dışında kullanım istatistikleri
+(Ayarlar'dan istediğiniz an kapatabilirsiniz).</li>
 </ul>
 
 <h2>5. Uygulamanın istediği izinler</h2>
@@ -281,7 +294,7 @@ reklam sahtekârlığının önlenmesi ve reklam ölçümü.</li>
 
 <h2>6. Kimlerle paylaşılıyor?</h2>
 
-<p>Kişisel verilerinizi satmıyoruz. Bizim elimize zaten kişisel veri geçmez. Veriler yalnızca aşağıdaki hizmetlere,
+<p>Kişisel verilerinizi satmıyoruz. Biz yalnızca kimliğinizi göstermeyen toplu kullanım raporlarını görürüz. Veriler yalnızca aşağıdaki hizmetlere,
 doğrudan cihazınızdan gider:</p>
 
 <table>
@@ -291,6 +304,12 @@ doğrudan cihazınızdan gider:</p>
 Google LLC</td>
 <td>Reklam gösterimi, ölçümü ve onay yönetimi. Google bu verileri kendi politikası kapsamında işler:
 <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+<td>Google altyapısı (ABD dahil)</td>
+</tr>
+<tr>
+<td><strong>Google Analytics for Firebase</strong> — Google Ireland Ltd. / Google LLC</td>
+<td>Kullanım istatistikleri. Ayrıntı:
+<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td>
 <td>Google altyapısı (ABD dahil)</td>
 </tr>
 <tr>
@@ -330,6 +349,8 @@ kaldırdığınızda ya da Android ayarlarından "Verileri temizle" dediğinizde
 Hesap olmadığı için ayrıca hesap silme adımı yoktur.</li>
 <li><strong>Reklam verileri</strong> — Google'ın saklama sürelerine tabidir. Reklam kimliğinizi sıfırlayarak
 ilişkiyi kesebilirsiniz.</li>
+<li><strong>Kullanım istatistikleri</strong> — Google Analytics'te en fazla 14 ay saklanır. Ayarlar'dan kapattığınızda
+ölçüm durur ve cihazdaki rastgele kurulum numarası silinir.</li>
 <li><strong>Satın alma kayıtları</strong> — Google Play veya Apple'ın, yasal saklama yükümlülükleri dahil kendi
 sürelerine tabidir.</li>
 </ul>
