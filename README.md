@@ -121,3 +121,27 @@ yapılandırma metinleri.
 
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.
+
+- `Halfsies/` — [halfsies](https://github.com/erkinavcii/halfsies) (iki kişinin
+  ayrı cihazlardan sırayla fotoğraf çekip tek kartpostal oluşturduğu web sitesi)
+  için açık rıza, gizlilik ve veri metinleri. Türkçe + İngilizce, karşılıklı dil
+  geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `consent.html` / `consent-en.html` — Açık Rıza Metni (sitede çekimden önceki
+    onay kutusu buraya bağlanır)
+  - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
+  - `delete-data.html` / `delete-data-en.html` — Verilerimi Silme
+  - `index.html` — bu klasörün belge listesi
+
+  Sitenin bağlandığı adresler:
+  `https://erkinavcii.github.io/project-configs/Halfsies/consent.html` ve
+  `.../privacy.html` (İngilizce arayüzde `-en` sürümleri).
+
+  Metin şu veri akışını anlatır: kamera görüntüsü tarayıcıda kalır; yalnızca çekilen
+  filtreli kareler ve yazılan kısa yazılar Vercel Blob'da özel erişimle 7 gün tutulur,
+  linki olan herkes görebilir, süre dolunca otomatik silinir; çerez, reklam ve analiz
+  yok. Site farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu
+  klasördür; halfsies reposunda kopyası yok.
+
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[İLETİŞİM E-POSTASI]`, `[ŞEHİR]` ve
+  `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.

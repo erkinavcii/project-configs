@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halfsies — Kullanım Şartları</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
+    line-height: 1.65; color: #1a1a1a; background: #fff;
+  }
+  /* Uygulama icinde acildiginda tema ?tema=koyu|acik ile bildiriliyor;
+     tarayicida acildiginda o parametre yok ve sistem tercihi gecerli. */
+  @media (prefers-color-scheme: dark) {
+    html:not([data-tema="acik"]) body { color: #e8e8e8; background: #161616; }
+    html:not([data-tema="acik"]) .box { background: #222 !important; border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+    html:not([data-tema="acik"]) code { background: #2a2a2a !important; }
+    html:not([data-tema="acik"]) th { background: #222 !important; }
+    html:not([data-tema="acik"]) td,
+    html:not([data-tema="acik"]) th { border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) a { color: #6cb4ff; }
+    html:not([data-tema="acik"]) .sub { color: #9a9a9a; }
+  }
+  html[data-tema="koyu"] body { color: #e8e8e8; background: #161616; }
+  html[data-tema="koyu"] .box { background: #222 !important; border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+  html[data-tema="koyu"] code { background: #2a2a2a !important; }
+  html[data-tema="koyu"] th { background: #222 !important; }
+  html[data-tema="koyu"] td,
+  html[data-tema="koyu"] th { border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] a { color: #6cb4ff; }
+  html[data-tema="koyu"] .sub { color: #9a9a9a; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  .sub { color: #666; margin-top: 0; }
+  .nav-links { font-size: .9rem; margin-top: 10px; }
+  .box { background: #f6f7f9; border: 1px solid #e3e5e8; border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+  .draft { background: #fff4d6; border: 1px solid #e0b943; color: #6b4e00; }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  code { background: #f0f0f0; padding: 2px 6px; border-radius: 4px; font-size: .9em; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e3e5e8; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f9; }
+  .tablo { overflow-x: auto; }
+</style>
+<script>
+  // Uygulama sayfayi ?tema=koyu ya da ?tema=acik ile aciyor. Tarayicida
+  // acildiginda parametre yok, yukaridaki medya sorgusu is basinda.
+  (function () {
+    var t = new URLSearchParams(location.search).get("tema");
+    if (t === "koyu" || t === "acik") document.documentElement.dataset.tema = t;
+  })();
+</script>
+</head>
+<body>
+
+<h1>Halfsies — Kullanım Şartları</h1>
+<p class="sub">Son güncelleme: 15 Aralık 2026</p>
+<p class="nav-links"><a href="./privacy.html">Gizlilik</a> · <a href="./consent.html">Açık Rıza Metni</a> · <a href="./delete-data.html">Verilerimi Silme</a> · <a href="./terms-of-service-en.html" hreflang="en">English</a></p>
+
+<div class="box draft">
+  <strong>⚠️ TASLAK — YAYINA HAZIR DEĞİL</strong><br>
+  Köşeli parantezli alanlar (<code>[VERİ SORUMLUSU]</code>, <code>[ADRES]</code>, <code>[İLETİŞİM E-POSTASI]</code>, <code>[ŞEHİR]</code>,
+  <code>[DEPOLAMA BÖLGESİ]</code>) doldurulmadı ve metin hukuki incelemeden geçmedi. Site herkese açılmadan önce tamamlanmalıdır.
+</div>
+
+<h2>1. Hizmet</h2>
+<p>
+  Halfsies, iki kişinin ayrı cihazlardan sırayla fotoğraf çekip tek bir kartpostal oluşturduğu ücretsiz bir web
+  sitesidir. Hizmeti kullanarak bu şartları ve <a href="./privacy.html">Gizlilik Politikası</a>'nı kabul etmiş olursunuz.
+</p>
+
+<h2>2. Kurallar</h2>
+<ul>
+  <li>Başka birini, onun bilgisi ve izni olmadan fotoğraflamayın; linki rızası olmayan birine göndermeyin.</li>
+  <li>Yasa dışı, müstehcen, nefret içeren, taciz edici ya da başkasının haklarını ihlal eden içerik yüklemeyin veya yazmayın.</li>
+  <li>18 yaşından küçükseniz Hizmeti kullanmayın.</li>
+  <li>Hizmeti otomatik araçlarla yormaya, kayıtları tahmin etmeye ya da güvenliğini aşmaya çalışmayın.</li>
+</ul>
+
+<h2>3. Linkler ve paylaşım</h2>
+<p>
+  Linki olan herkes o şeridin fotoğraflarını ve yazılarını görebilir. Linki kime gönderdiğiniz sizin
+  sorumluluğunuzdadır. Kayıtlar 7 gün sonra silinir; kartpostalı saklamak istiyorsanız PNG olarak indirin.
+</p>
+
+<h2>4. İçerik ve haklar</h2>
+<p>
+  Çektiğiniz fotoğraflar ve yazdığınız yazılar size aittir. Bunları yalnızca Hizmeti sunmak için, 7 gün süreyle
+  saklarız. Tema çizimleri, yazılar ve tasarım Halfsies'e aittir; indirdiğiniz kartpostalı kişisel amaçla
+  paylaşabilirsiniz.
+</p>
+<p>
+  Kurallara aykırı olduğu bildirilen içeriği süre dolmadan silebiliriz. Bildirim için: <code>[İLETİŞİM E-POSTASI]</code>.
+</p>
+
+<h2>5. Sorumluluk</h2>
+<p>
+  Hizmet "olduğu gibi" sunulur. Kesintisiz çalışacağını, her cihaz ve tarayıcıda kameranın açılacağını ya da
+  kayıtların 7 gün boyunca mutlaka erişilebilir olacağını garanti etmeyiz. Yasaların izin verdiği ölçüde, Hizmetin
+  kullanımından doğan dolaylı zararlardan sorumlu değiliz.
+</p>
+
+<h2>6. Uygulanacak hukuk</h2>
+<p>
+  Bu şartlara Türkiye Cumhuriyeti hukuku uygulanır. Uyuşmazlıklarda [ŞEHİR] mahkemeleri ve icra daireleri yetkilidir;
+  tüketicilerin kanundan doğan hakları saklıdır.
+</p>
+
+<h2>7. Değişiklikler</h2>
+<p>
+  Şartlar güncellendiğinde "Son güncelleme" tarihi değişir.
+</p>
+
+</body>
+</html>

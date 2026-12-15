@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halfsies — Gizlilik Politikası ve KVKK Aydınlatma Metni</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
+    line-height: 1.65; color: #1a1a1a; background: #fff;
+  }
+  /* Uygulama icinde acildiginda tema ?tema=koyu|acik ile bildiriliyor;
+     tarayicida acildiginda o parametre yok ve sistem tercihi gecerli. */
+  @media (prefers-color-scheme: dark) {
+    html:not([data-tema="acik"]) body { color: #e8e8e8; background: #161616; }
+    html:not([data-tema="acik"]) .box { background: #222 !important; border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+    html:not([data-tema="acik"]) code { background: #2a2a2a !important; }
+    html:not([data-tema="acik"]) th { background: #222 !important; }
+    html:not([data-tema="acik"]) td,
+    html:not([data-tema="acik"]) th { border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) a { color: #6cb4ff; }
+    html:not([data-tema="acik"]) .sub { color: #9a9a9a; }
+  }
+  html[data-tema="koyu"] body { color: #e8e8e8; background: #161616; }
+  html[data-tema="koyu"] .box { background: #222 !important; border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+  html[data-tema="koyu"] code { background: #2a2a2a !important; }
+  html[data-tema="koyu"] th { background: #222 !important; }
+  html[data-tema="koyu"] td,
+  html[data-tema="koyu"] th { border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] a { color: #6cb4ff; }
+  html[data-tema="koyu"] .sub { color: #9a9a9a; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  .sub { color: #666; margin-top: 0; }
+  .nav-links { font-size: .9rem; margin-top: 10px; }
+  .box { background: #f6f7f9; border: 1px solid #e3e5e8; border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+  .draft { background: #fff4d6; border: 1px solid #e0b943; color: #6b4e00; }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  code { background: #f0f0f0; padding: 2px 6px; border-radius: 4px; font-size: .9em; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e3e5e8; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f9; }
+  .tablo { overflow-x: auto; }
+</style>
+<script>
+  // Uygulama sayfayi ?tema=koyu ya da ?tema=acik ile aciyor. Tarayicida
+  // acildiginda parametre yok, yukaridaki medya sorgusu is basinda.
+  (function () {
+    var t = new URLSearchParams(location.search).get("tema");
+    if (t === "koyu" || t === "acik") document.documentElement.dataset.tema = t;
+  })();
+</script>
+</head>
+<body>
+
+<h1>Halfsies — Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+<p class="sub">Son güncelleme: 15 Aralık 2026</p>
+<p class="nav-links"><a href="./consent.html">Açık Rıza Metni</a> · <a href="./terms-of-service.html">Kullanım Şartları</a> · <a href="./delete-data.html">Verilerimi Silme</a> · <a href="./privacy-en.html" hreflang="en">English</a></p>
+
+<div class="box draft">
+  <strong>⚠️ TASLAK — YAYINA HAZIR DEĞİL</strong><br>
+  Köşeli parantezli alanlar (<code>[VERİ SORUMLUSU]</code>, <code>[ADRES]</code>, <code>[İLETİŞİM E-POSTASI]</code>, <code>[ŞEHİR]</code>,
+  <code>[DEPOLAMA BÖLGESİ]</code>) doldurulmadı ve metin hukuki incelemeden geçmedi. Site herkese açılmadan önce tamamlanmalıdır.
+</div>
+
+<h2>1. Veri Sorumlusu</h2>
+<p>
+  Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") madde 10 uyarınca, iki kişinin ayrı ayrı
+  fotoğraf çekip tek bir kartpostal oluşturduğu <strong>Halfsies</strong> web sitesi ("Hizmet") için hazırlanmıştır.
+  <br>Veri sorumlusu: <strong>[VERİ SORUMLUSU]</strong>, [ADRES]
+  <br>İletişim: <code>[İLETİŞİM E-POSTASI]</code>
+</p>
+
+<h2>2. Kısaca</h2>
+<ul>
+  <li><strong>Üyelik yoktur.</strong> Adınızı, e-postanızı ya da telefon numaranızı istemeyiz.</li>
+  <li>Kamera görüntüsü <strong>tarayıcınızda</strong> işlenir. Sunucuya yalnızca çekimi bitirdiğinizde seçilen
+      karelerin filtrelenmiş hâli (şerit temalarında 4, sahne temalarında 1 fotoğraf) ve yazdığınız kısa yazılar gider.</li>
+  <li>Fotoğraflarınızı <strong>linki olan herkes</strong> görebilir. Linki yalnızca güvendiğiniz kişiyle paylaşın.</li>
+  <li>Her şey oluşturulduktan <strong>7 gün sonra otomatik silinir</strong>; link de çalışmaz olur.</li>
+  <li>Çerez, reklam, analiz ya da takip aracı <strong>kullanmayız</strong>.</li>
+</ul>
+
+<h2>3. Hangi Verileri, Nerede, Neden İşliyoruz?</h2>
+<div class="tablo"><table>
+  <tr><th>Veri</th><th>Nerede</th><th>Amaç</th></tr>
+  <tr>
+    <td><strong>Canlı kamera görüntüsü</strong></td>
+    <td><strong>Yalnızca tarayıcınız</strong></td>
+    <td>Önizleme ve geri sayım. Sunucuya gönderilmez, kaydedilmez.</td>
+  </tr>
+  <tr>
+    <td><strong>Çektiğiniz fotoğraflar</strong> (kare kesilmiş, siyah beyaz / sıcak / renkli filtreli, sıkıştırılmış;
+        her biri yaklaşık 50 KB)</td>
+    <td>Vercel Blob (özel erişimli depolama, [DEPOLAMA BÖLGESİ])</td>
+    <td>Linki gönderdiğiniz kişinin şeridin diğer yarısını çekebilmesi ve ikinizin aynı kartpostalı görmesi.</td>
+  </tr>
+  <tr>
+    <td><strong>Yazdığınız yazılar</strong> (isteğe bağlı; poz satırları, roller ve alt yazı, her biri en çok 48 karakter),
+        seçtiğiniz tema, dil ve oluşturulma zamanı</td>
+    <td>Vercel Blob, fotoğraflarla aynı kayıtta</td>
+    <td>Kartpostalın iki tarafta da aynı görünmesi.</td>
+  </tr>
+  <tr>
+    <td><strong>Rastgele link kimliği</strong> (ör. <code>?b=Ab12Cd34Ef</code>)</td>
+    <td>Vercel Blob; ayrıca oluşturduğunuz son 20 linkin kimliği <strong>yalnızca cihazınızda</strong> (tarayıcı yerel depolaması)</td>
+    <td>Kaydı bulmak ve kendi linkinizi açtığınızda paylaşma ekranını göstermek. Sizi tanımlamaz.</td>
+  </tr>
+  <tr>
+    <td><strong>Bitmiş kartpostal</strong> (PNG)</td>
+    <td><strong>Yalnızca tarayıcınız</strong>; indirirseniz cihazınız</td>
+    <td>İndirmeniz için tarayıcıda oluşturulur. Sunucuya yüklenmez.</td>
+  </tr>
+  <tr>
+    <td><strong>Erişim kayıtları:</strong> IP adresi, tarayıcı bilgisi, istek zamanı ve adresi</td>
+    <td>Vercel (barındırma altyapısı)</td>
+    <td>Sitenin çalışması, güvenliği ve kötüye kullanımın önlenmesi.</td>
+  </tr>
+</table></div>
+<p>
+  Fotoğraflar yüz tanıma ya da kimlik doğrulama için <strong>işlenmez</strong>; biyometrik veri olarak kullanılmaz.
+  Veriler satılmaz, reklam için kullanılmaz ve linki paylaştığınız kişi dışında kimseye aktarılmaz.
+</p>
+<p>
+  Başkasını fotoğraflayacaksanız ya da linki birine göndereceksiniz, o kişinin de bu metni bilmesini sağlamak sizin
+  sorumluluğunuzdadır. Linki açıp çekime başlayan ikinci kişi de aynı onayı kendi adına verir.
+</p>
+
+<h2>4. Hukuki Sebepler (KVKK m. 5)</h2>
+<ul>
+  <li><strong>Açık rıza (m. 5/1):</strong> fotoğraflarınızın ve yazılarınızın 7 gün saklanması, linki olan kişiyle
+      paylaşılması ve bu kapsamda yurt dışına aktarılması. Rıza, çekime başlamadan önceki onay kutusuyla alınır
+      (<a href="./consent.html">Açık Rıza Metni</a>). Onay vermezseniz çekim başlamaz.</li>
+  <li><strong>Meşru menfaat (m. 5/2-f):</strong> erişim kayıtlarının site güvenliği ve hata ayıklama için tutulması.</li>
+</ul>
+
+<h2>5. Yurt Dışına Aktarım (KVKK m. 9)</h2>
+<p>
+  Barındırma ve depolama sağlayıcısı Vercel Inc.'in sunucuları yurt dışında ([DEPOLAMA BÖLGESİ]) bulunabilir.
+  Bu aktarım, KVKK m. 9 kapsamında sağlayıcıyla yapılan standart sözleşmeye ya da açık rızanıza dayanır.
+</p>
+
+<h2>6. Saklama Süreleri</h2>
+<ul>
+  <li><strong>Fotoğraflar, yazılar ve link kaydı:</strong> oluşturulduktan 7 gün sonra otomatik silinir. Süre dolunca link
+      "bulunamadı" sayfasına düşer.</li>
+  <li><strong>Cihazınızdaki link listesi:</strong> tarayıcı verilerini temizlediğinizde silinir.</li>
+  <li><strong>Erişim kayıtları:</strong> Vercel'in kendi saklama sürelerine tabidir.</li>
+  <li>Daha erken silinmesini istiyorsanız: <a href="./delete-data.html">Verilerimi Silme</a>.</li>
+</ul>
+
+<h2>7. Haklarınız (KVKK m. 11)</h2>
+<p>
+  Kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işleme amacını öğrenme, aktarıldığı
+  üçüncü kişileri bilme, eksik/yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu
+  işlemlerin aktarıldığı kişilere bildirilmesini isteme, otomatik sistemlerle analiz sonucu aleyhinize bir sonuç
+  çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini talep etme haklarına sahipsiniz.
+</p>
+<p>
+  Talepleriniz için <code>[İLETİŞİM E-POSTASI]</code> adresine ilgili linki ekleyerek yazabilirsiniz. Başka bir kimlik
+  bilginizi tutmadığımız için kaydı ancak linkle bulabiliriz. Talepler en geç 30 gün içinde yanıtlanır; kayıtlar
+  zaten 7 gün içinde kendiliğinden silinir.
+</p>
+
+<h2>8. Çocukların Gizliliği</h2>
+<p>
+  Hizmet 18 yaşından küçükler için tasarlanmamıştır ve bilerek çocuklara ait veri toplanmaz.
+</p>
+
+<h2>9. Değişiklikler</h2>
+<p>
+  Bu metin güncellendiğinde "Son güncelleme" tarihi değişir. Önemli değişiklikler sitede duyurulur.
+</p>
+
+</body>
+</html>

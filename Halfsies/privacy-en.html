@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halfsies — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
+    line-height: 1.65; color: #1a1a1a; background: #fff;
+  }
+  /* Uygulama icinde acildiginda tema ?tema=koyu|acik ile bildiriliyor;
+     tarayicida acildiginda o parametre yok ve sistem tercihi gecerli. */
+  @media (prefers-color-scheme: dark) {
+    html:not([data-tema="acik"]) body { color: #e8e8e8; background: #161616; }
+    html:not([data-tema="acik"]) .box { background: #222 !important; border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+    html:not([data-tema="acik"]) code { background: #2a2a2a !important; }
+    html:not([data-tema="acik"]) th { background: #222 !important; }
+    html:not([data-tema="acik"]) td,
+    html:not([data-tema="acik"]) th { border-color: #3a3a3a !important; }
+    html:not([data-tema="acik"]) a { color: #6cb4ff; }
+    html:not([data-tema="acik"]) .sub { color: #9a9a9a; }
+  }
+  html[data-tema="koyu"] body { color: #e8e8e8; background: #161616; }
+  html[data-tema="koyu"] .box { background: #222 !important; border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] .draft { background: #3a2f10 !important; border-color: #7a6320 !important; color: #f3dc9b !important; }
+  html[data-tema="koyu"] code { background: #2a2a2a !important; }
+  html[data-tema="koyu"] th { background: #222 !important; }
+  html[data-tema="koyu"] td,
+  html[data-tema="koyu"] th { border-color: #3a3a3a !important; }
+  html[data-tema="koyu"] a { color: #6cb4ff; }
+  html[data-tema="koyu"] .sub { color: #9a9a9a; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  .sub { color: #666; margin-top: 0; }
+  .nav-links { font-size: .9rem; margin-top: 10px; }
+  .box { background: #f6f7f9; border: 1px solid #e3e5e8; border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+  .draft { background: #fff4d6; border: 1px solid #e0b943; color: #6b4e00; }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  code { background: #f0f0f0; padding: 2px 6px; border-radius: 4px; font-size: .9em; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e3e5e8; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #f6f7f9; }
+  .tablo { overflow-x: auto; }
+</style>
+<script>
+  // Uygulama sayfayi ?tema=koyu ya da ?tema=acik ile aciyor. Tarayicida
+  // acildiginda parametre yok, yukaridaki medya sorgusu is basinda.
+  (function () {
+    var t = new URLSearchParams(location.search).get("tema");
+    if (t === "koyu" || t === "acik") document.documentElement.dataset.tema = t;
+  })();
+</script>
+</head>
+<body>
+
+<h1>Halfsies — Privacy Policy</h1>
+<p class="sub">Last updated: 15 December 2026</p>
+<p class="nav-links"><a href="./consent-en.html">Consent Notice</a> · <a href="./terms-of-service-en.html">Terms of Service</a> · <a href="./delete-data-en.html">Delete My Data</a> · <a href="./privacy.html" hreflang="tr">Türkçe</a></p>
+
+<div class="box draft">
+  <strong>⚠️ DRAFT — NOT READY FOR RELEASE</strong><br>
+  Bracketed fields (<code>[DATA CONTROLLER]</code>, <code>[ADDRESS]</code>, <code>[CONTACT EMAIL]</code>, <code>[CITY]</code>,
+  <code>[STORAGE REGION]</code>) are not filled in and the text has not had a legal review. Complete it before the site goes public.
+</div>
+
+<h2>1. Data Controller</h2>
+<p>
+  This notice covers <strong>Halfsies</strong> ("the Service"), a website where two people each take their own photos
+  and end up with one shared postcard. It is prepared under Turkish data protection law (KVKK, Law No. 6698, Article 10).
+  <br>Data controller: <strong>[DATA CONTROLLER]</strong>, [ADDRESS]
+  <br>Contact: <code>[CONTACT EMAIL]</code>
+</p>
+
+<h2>2. In Short</h2>
+<ul>
+  <li><strong>No account.</strong> We don't ask for your name, email or phone number.</li>
+  <li>The camera feed is processed <strong>in your browser</strong>. Only the filtered frames you shoot (4 photos for strip
+      themes, 1 for scene themes) and the short texts you type are uploaded, once you finish shooting.</li>
+  <li><strong>Anyone with the link</strong> can see your photos. Share it only with someone you trust.</li>
+  <li>Everything is <strong>deleted automatically 7 days</strong> after it was created, and the link stops working.</li>
+  <li>We use <strong>no cookies, ads, analytics or trackers</strong>.</li>
+</ul>
+
+<h2>3. What We Process, Where and Why</h2>
+<div class="tablo"><table>
+  <tr><th>Data</th><th>Where</th><th>Purpose</th></tr>
+  <tr>
+    <td><strong>Live camera feed</strong></td>
+    <td><strong>Your browser only</strong></td>
+    <td>Preview and countdown. Never uploaded or stored.</td>
+  </tr>
+  <tr>
+    <td><strong>Photos you take</strong> (square-cropped, black-and-white / warm / colour filtered, compressed;
+        about 50 KB each)</td>
+    <td>Vercel Blob (private storage, [STORAGE REGION])</td>
+    <td>So the person you send the link to can shoot the other half and you both see the same postcard.</td>
+  </tr>
+  <tr>
+    <td><strong>Texts you type</strong> (optional; pose lines, roles and caption, up to 48 characters each),
+        the theme, language and creation time</td>
+    <td>Vercel Blob, in the same record as the photos</td>
+    <td>So the postcard looks the same on both sides.</td>
+  </tr>
+  <tr>
+    <td><strong>Random link id</strong> (e.g. <code>?b=Ab12Cd34Ef</code>)</td>
+    <td>Vercel Blob; the ids of the last 20 links you created are also kept <strong>on your device only</strong> (browser local storage)</td>
+    <td>To find the record, and to show the share screen when you reopen your own link. It does not identify you.</td>
+  </tr>
+  <tr>
+    <td><strong>Finished postcard</strong> (PNG)</td>
+    <td><strong>Your browser only</strong>; your device if you download it</td>
+    <td>Built in the browser for you to download. Never uploaded.</td>
+  </tr>
+  <tr>
+    <td><strong>Access logs:</strong> IP address, browser details, time and address of the request</td>
+    <td>Vercel (hosting)</td>
+    <td>Running and securing the site and preventing abuse.</td>
+  </tr>
+</table></div>
+<p>
+  Photos are <strong>not</strong> used for face recognition or identity checks and are not processed as biometric data.
+  Data is never sold, never used for advertising and never shared with anyone other than the people who have the link.
+</p>
+<p>
+  If you photograph someone else or send the link to someone, it is your responsibility to make sure they know about this
+  notice. The second person who opens the link and starts shooting gives the same consent for themselves.
+</p>
+
+<h2>4. Legal Bases (KVKK Art. 5)</h2>
+<ul>
+  <li><strong>Explicit consent (Art. 5/1):</strong> storing your photos and texts for 7 days, sharing them with whoever
+      has the link, and the transfer abroad this involves. Consent is given with the checkbox before shooting
+      (<a href="./consent-en.html">Consent Notice</a>). Without it, shooting does not start.</li>
+  <li><strong>Legitimate interest (Art. 5/2-f):</strong> keeping access logs for site security and debugging.</li>
+</ul>
+
+<h2>5. Transfers Abroad (KVKK Art. 9)</h2>
+<p>
+  The hosting and storage provider, Vercel Inc., may keep servers outside Türkiye ([STORAGE REGION]). This transfer
+  relies on standard contractual terms with the provider under KVKK Art. 9, or on your explicit consent.
+</p>
+
+<h2>6. Retention</h2>
+<ul>
+  <li><strong>Photos, texts and the link record:</strong> deleted automatically 7 days after creation. After that the link
+      shows a "not found" page.</li>
+  <li><strong>The link list on your device:</strong> removed when you clear your browser data.</li>
+  <li><strong>Access logs:</strong> subject to Vercel's own retention periods.</li>
+  <li>Want it gone sooner? See <a href="./delete-data-en.html">Delete My Data</a>.</li>
+</ul>
+
+<h2>7. Your Rights (KVKK Art. 11)</h2>
+<p>
+  You have the right to learn whether your personal data is processed, to request information about it and its purpose,
+  to know who it is shared with, to have it corrected, deleted or destroyed, to have those actions passed on to the
+  recipients, to object to a decision against you made solely by automated processing, and to claim compensation for
+  damage caused by unlawful processing.
+</p>
+<p>
+  Write to <code>[CONTACT EMAIL]</code> and include the link. We keep no other identifier, so the link is the only way
+  we can find the record. We answer within 30 days at the latest; records delete themselves within 7 days anyway.
+</p>
+
+<h2>8. Children</h2>
+<p>
+  The Service is not designed for people under 18, and we do not knowingly collect children's data.
+</p>
+
+<h2>9. Changes</h2>
+<p>
+  When this notice changes, the "Last updated" date changes. Significant changes are announced on the site.
+</p>
+
+</body>
+</html>
