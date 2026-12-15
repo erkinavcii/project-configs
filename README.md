@@ -95,16 +95,13 @@ yapılandırma metinleri.
   App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce:
   - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni.
     Uygulamanın istediği tüm izinler (konum, bildirim, tam zamanlı alarm, açılışta
-    başlatma, hareket/pusula) ve neden istendikleri tablo hâlinde burada.
+    başlatma, hareket/pusula, reklam kimliği, Google Play ödeme) ve neden
+    istendikleri tablo hâlinde burada.
   - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
-    (vakit hesabı / kıble uyarısı, sosyal özellik kuralları, ücretlendirme)
+    (vakit hesabı / kıble uyarısı, sosyal özellik kuralları; ücretlendirmede
+    paketler, otomatik yenilenen Pro aboneliği ve ödüllü reklam)
   - `delete-account.html` — Hesap ve Veri Silme (tek dosyada iki dilli)
   - `index.html` — bu klasörün belge listesi
-
-  **Kaynak burası (2026-12-15'ten beri).** Açık rıza, gizlilik ve veri metinleri
-  önce burada güncellenir; uygulama reposundaki `docs/site/` yalnızca kopya.
-  Gizlilik metni, uygulamadaki sağlık verisi açık rıza akışını (kayıtta ayrı kutu,
-  ilk girişte onay penceresi, Profil'den geri çekme) anlatıyor.
 
   Uygulama içinden açılan adresler:
   `https://erkinavcii.github.io/project-configs/SalatStreak/privacy.html`,
@@ -115,8 +112,11 @@ yapılandırma metinleri.
   ve `[FIRESTORE BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
   Metin şu veri akışını anlatır: ibadet kayıtları ve özel profil yalnızca sahibine
   açık, diğer kullanıcılar yalnızca `public_profiles` özetini görür, "Yakındakiler"
-  isteğe bağlı ve ~1 km'ye yuvarlanmış, reklam/analitik yok, Crashlytics var.
-  Uygulamaya reklam, ücretli özellik veya yeni izin eklenirse metin de güncellenmeli.
+  isteğe bağlı ve ~1 km'ye yuvarlanmış, analitik yok, Crashlytics var. Mağaza
+  özellikleri açık sürümlerde yalnızca kullanıcının seçtiği ödüllü AdMob reklamı
+  (AEA/UK/CH'de UMP onayıyla, ibadet verisi reklama gitmez) ve sunucuda mağazayla
+  doğrulanan satın almalar var (2026-12-15). Yeni izin veya veri akışı eklenirse
+  metin de güncellenmeli.
   Bu metinlerin tek kaynağı bu klasördür; Salat_streak reposunda kopyası yok.
 
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
