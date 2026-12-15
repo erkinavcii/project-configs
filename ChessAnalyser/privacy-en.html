@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Chess Analyser</title>
+<style>
+/* Chess Analyser — hukuki sayfalar
+   Bagimlilik yok: harici font/CDN cagrilmaz, tek dosya. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #2456a6;
+  --card: #f7f7f7;
+  --warn-bg: #fff6e5;
+  --warn-line: #e6a23c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #a3a3a3;
+    --line: #2e2e2e;
+    --accent: #f0c24b;
+    --card: #1c1c1c;
+    --warn-bg: #2a2115;
+    --warn-line: #b9822f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 18px;
+  margin-bottom: 32px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 38px 0 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.langbar { margin: 14px 0 0; font-size: 14px; }
+.langbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.langbar a:hover { text-decoration: underline; }
+.langbar span { color: var(--muted); }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+}
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--card); font-weight: 600; white-space: nowrap; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+code {
+  background: var(--card);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 90%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.callout {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 0 6px 6px 0;
+}
+.callout p { margin: 0; }
+.callout strong { display: block; margin-bottom: 4px; }
+
+.todo {
+  background: var(--card);
+  border: 1px dashed var(--accent);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.draft {
+  background: #fff4d6;
+  border: 1px solid #e0b943;
+  color: #6b4e00;
+  padding: 14px 16px;
+  margin: 18px 0 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  .draft { background: #3a2f10; border-color: #7d6320; color: #f0dda6; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="brand">Chess Analyser</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: <strong>December 15, 2026</strong> · Effective: <strong>December 15, 2026</strong></p>
+<p class="langbar"><span>Language:</span> <a href="privacy.html">Türkçe</a> · English</p>
+</header>
+
+<div class="draft">
+<strong>⚠️ DRAFT — NOT READY FOR PUBLICATION</strong><br>
+This text is not final. The developer's legal name, address and contact details are not filled in and
+the text has not been legally reviewed. The app is not released yet; this page is public for
+information only.
+</div>
+
+<div class="todo">
+<strong>To fill in before publishing:</strong> <code>[DATA CONTROLLER]</code> (legal name including
+company type), <code>[ADDRESS]</code>, <code>[CITY]</code>, <code>[CONTACT EMAIL]</code>.
+Google's consent message (UMP) must be published once the AdMob account exists.
+</div>
+
+<p>This policy explains what personal data the <strong>Chess Analyser</strong> mobile app ("App") processes, why,
+who it is shared with, and your rights under Turkey's Personal Data Protection Law No. 6698 ("KVKK") and the EU
+General Data Protection Regulation ("GDPR").</p>
+
+<p>Data controller: <strong>[DATA CONTROLLER]</strong>, [ADDRESS], [CITY],
+contact: <strong>[CONTACT EMAIL]</strong>.</p>
+
+<h2>1. In short</h2>
+
+<ul>
+<li>The App has <strong>no account, sign-up or login</strong>. We don't ask for your name, email or phone number.</li>
+<li>Games are analysed by a chess engine running on your phone. Your games, analyses, statistics and settings are
+stored <strong>only on your device</strong>; we have no server and never see them.</li>
+<li>The free version <strong>shows ads</strong> (Google AdMob) and its analysis screens need an internet connection.
+Google collects ad data directly from your device.</li>
+<li>The Pro subscription is bought <strong>through Google Play or the App Store</strong>; your payment details never reach us.</li>
+<li>There is no usage analytics or crash reporting SDK.</li>
+</ul>
+
+<h2>2. Data processed</h2>
+
+<table>
+<tr><th>Data</th><th>Where</th><th>Purpose</th></tr>
+<tr>
+<td>Games you analyse (moves, player names, result, date, time control), engine evaluations, move labels,
+puzzles, statistics and the player report</td>
+<td>Only on your device. <strong>Not sent</strong> to us.</td>
+<td>Showing the analysis, building statistics and the report from past games</td>
+</tr>
+<tr>
+<td>Settings: board colours, piece set, your own player names, your Lichess and Chess.com usernames,
+launch and analysis counters (for how often ads show), the on-device record of Pro</td>
+<td>Only on your device.</td>
+<td>Remembering your choices, showing your games from your side</td>
+</tr>
+<tr>
+<td>Your Lichess or Chess.com username and a game link (only when you ask to fetch a game)</td>
+<td>Sent directly from your device to <strong>lichess.org</strong> or <strong>api.chess.com</strong>. Never to us.</td>
+<td>Getting your game's notation (PGN) from those sites' public interfaces</td>
+</tr>
+<tr>
+<td>Text, links or .pgn files you send to the App from the share menu</td>
+<td>Read only on your device.</td>
+<td>Analysing the game you shared</td>
+</tr>
+<tr>
+<td>Ad data: advertising ID (Android Advertising ID; on iOS the IDFA only if you allow tracking), IP address,
+device and OS details, app details, ad interactions (impressions, clicks), your ad consent choice</td>
+<td>Google AdMob collects these <strong>directly from your device</strong>; we don't see them.</td>
+<td>Showing and measuring ads, preventing ad fraud, personalising ads if you consented</td>
+</tr>
+<tr>
+<td>Purchase data: subscription status, order number, country and price</td>
+<td>At Google Play or the Apple App Store. The App keeps only whether Pro is active, on the device.</td>
+<td>Selling, renewing and restoring the subscription</td>
+</tr>
+<tr>
+<td>Your IP address during the connection check and file download</td>
+<td>Google (<code>www.gstatic.com</code>) and Apple (<code>captive.apple.com</code>) see the connection check;
+GitHub's servers see the one-time download of the engine's network file. No personal data is added to these requests.</td>
+<td>Confirming the internet requirement of the analysis screens; downloading the engine's evaluation file once</td>
+</tr>
+</table>
+
+<p>We do <strong>not</strong> collect: location, contacts, photos, camera or microphone recordings, browsing outside
+the App, or your Lichess or Chess.com password (we never ask for it).</p>
+
+<h2>3. Ads (free version)</h2>
+
+<ul>
+<li>After the Analyse button, a full-screen video ad (interstitial) may show on <strong>every second opening</strong>.
+It shows at a natural break before the analysis screen opens, never while the App is starting.</li>
+<li>On openings without a video, the analysis, puzzle and bot screens have a <strong>banner ad row</strong> at the top.</li>
+<li>In the free version, the analysis, puzzle and bot screens <strong>need an internet connection</strong>; the
+analysis itself still runs on your phone and your game is not sent anywhere.</li>
+<li>In the European Economic Area, the UK and Switzerland, <strong>Google's consent form</strong> appears before ads.
+Personalised ads are shown only if you consent.</li>
+<li>You can delete or reset your advertising ID in Android settings; on iOS you can turn tracking off in
+Settings → Privacy.</li>
+<li>With Pro there are no ads and no internet requirement.</li>
+</ul>
+
+<h2>4. Legal basis</h2>
+
+<ul>
+<li><strong>Performance of a contract</strong> (KVKK Art. 5/2-c, GDPR Art. 6/1-b) — running the App, on-device
+records, fetching the game you ask for from Lichess/Chess.com, running the Pro subscription.</li>
+<li><strong>Consent</strong> (KVKK Art. 5/1, GDPR Art. 6/1-a) — personalised ads and device access for ads in the
+EEA, UK and Switzerland; tracking permission on iOS.</li>
+<li><strong>Legitimate interest</strong> (KVKK Art. 5/2-f, GDPR Art. 6/1-f) — non-personalised ads, ad fraud
+prevention and ad measurement.</li>
+</ul>
+
+<h2>5. Permissions</h2>
+
+<table>
+<tr><th>Permission</th><th>Why</th><th>Required?</th></tr>
+<tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Ads, connection check, fetching games, downloading the engine file</td><td>Yes</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Lets Google AdMob read the advertising ID</td><td>No — you can delete the advertising ID in Android settings</td></tr>
+<tr><td><code>com.android.vending.BILLING</code></td><td>Buying Pro through Google Play</td><td>Used only if you subscribe</td></tr>
+</table>
+
+<p>The home screen widget only shows your on-device statistics and needs no extra permission.</p>
+
+<h2>6. Who data is shared with</h2>
+
+<p>We don't sell personal data, and none reaches us. Data goes only to these services, directly from your device:</p>
+
+<table>
+<tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr>
+<tr>
+<td><strong>Google AdMob</strong> and Google's consent tool (User Messaging Platform) — Google Ireland Ltd. /
+Google LLC</td>
+<td>Showing and measuring ads and managing consent, under Google's policy:
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+<td>Google infrastructure (including the US)</td>
+</tr>
+<tr>
+<td><strong>Google Play</strong> (Google Commerce Ltd.) and the <strong>Apple App Store</strong> (Apple Distribution International)</td>
+<td>Payment, renewal and cancellation of Pro. Your card details stay with the store and never reach us.</td>
+<td>Google and Apple infrastructure</td>
+</tr>
+<tr>
+<td><strong>Lichess</strong> (lichess.org) and <strong>Chess.com</strong> (api.chess.com)</td>
+<td>Only when you ask to fetch a game or your latest games: the username and game link you entered are sent.
+These sites handle the request under their own privacy policies.</td>
+<td>Those services' infrastructure</td>
+</tr>
+<tr>
+<td><strong>GitHub</strong> (GitHub, Inc.)</td>
+<td>Downloading the chess engine's evaluation file (no data beyond the IP address)</td>
+<td>United States</td>
+</tr>
+</table>
+
+<h2>7. International transfers</h2>
+
+<p>Google, Apple, GitHub and the game-fetching services may process data on infrastructure outside Turkey (including
+the US and the EU). Google and Apple apply the European Commission's Standard Contractual Clauses for processing
+outside the EU.</p>
+
+<h2>8. Retention and deletion</h2>
+
+<ul>
+<li><strong>Games, analyses and settings on your device</strong> — stay until you delete them. Uninstalling the App
+or choosing "Clear data" in Android settings removes them completely. We keep no copy. There is no account, so there
+is no separate account deletion step.</li>
+<li><strong>Ad data</strong> — subject to Google's retention periods. Resetting your advertising ID breaks the link.</li>
+<li><strong>Purchase records</strong> — kept by Google Play or Apple for their own periods, including legal record-keeping.</li>
+</ul>
+
+<h2>9. Your rights (KVKK Art. 11 and GDPR)</h2>
+
+<ul>
+<li>To learn whether your personal data is processed and request information about it,</li>
+<li>To learn the purpose of processing and whether it is used accordingly,</li>
+<li>To know the third parties it is transferred to,</li>
+<li>To request correction or deletion, and notification of this to third parties,</li>
+<li>To object to an outcome against you produced solely by automated analysis,</li>
+<li>To claim compensation for damage,</li>
+<li>(GDPR) To withdraw consent and to complain to a supervisory authority.</li>
+</ul>
+
+<p>Write to <strong>[CONTACT EMAIL]</strong>; we reply within <strong>30 days</strong>. For data held by Google,
+Apple, Lichess or Chess.com you can also contact those services.</p>
+
+<h2>10. Children</h2>
+
+<p>The App is not directed at children under 13 and we do not knowingly collect their data. In the EEA and the UK,
+users under 16 need a parent's or guardian's consent.</p>
+
+<h2>11. Changes</h2>
+
+<p>We may update this policy. The "last updated" date at the top shows the version in force. If a new data flow is
+added (for example accounts or cloud backup), this text is updated beforehand.</p>
+
+<h2>12. Contact</h2>
+
+<p><strong>[DATA CONTROLLER]</strong><br>
+[ADDRESS], [CITY]<br>
+Email: <strong>[CONTACT EMAIL]</strong></p>
+
+<footer>
+<p><a href="index.html">← All documents</a> · <a href="terms-of-service-en.html">Terms of Service</a> ·
+<a href="privacy.html">Türkçe</a></p>
+</footer>
+</div>
+</body>
+</html>

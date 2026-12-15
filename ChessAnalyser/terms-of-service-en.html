@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — Chess Analyser</title>
+<style>
+/* Chess Analyser — hukuki sayfalar
+   Bagimlilik yok: harici font/CDN cagrilmaz, tek dosya. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #2456a6;
+  --card: #f7f7f7;
+  --warn-bg: #fff6e5;
+  --warn-line: #e6a23c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #a3a3a3;
+    --line: #2e2e2e;
+    --accent: #f0c24b;
+    --card: #1c1c1c;
+    --warn-bg: #2a2115;
+    --warn-line: #b9822f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 18px;
+  margin-bottom: 32px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 38px 0 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.langbar { margin: 14px 0 0; font-size: 14px; }
+.langbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.langbar a:hover { text-decoration: underline; }
+.langbar span { color: var(--muted); }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+}
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--card); font-weight: 600; white-space: nowrap; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+code {
+  background: var(--card);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 90%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.callout {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 0 6px 6px 0;
+}
+.callout p { margin: 0; }
+.callout strong { display: block; margin-bottom: 4px; }
+
+.todo {
+  background: var(--card);
+  border: 1px dashed var(--accent);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.draft {
+  background: #fff4d6;
+  border: 1px solid #e0b943;
+  color: #6b4e00;
+  padding: 14px 16px;
+  margin: 18px 0 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  .draft { background: #3a2f10; border-color: #7d6320; color: #f0dda6; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="brand">Chess Analyser</p>
+<h1>Terms of Service</h1>
+<p class="meta">Last updated: <strong>December 15, 2026</strong> · Effective: <strong>December 15, 2026</strong></p>
+<p class="langbar"><span>Language:</span> <a href="terms-of-service.html">Türkçe</a> · English</p>
+</header>
+
+<div class="draft">
+<strong>⚠️ DRAFT — NOT READY FOR PUBLICATION</strong><br>
+This text is not final. The developer's legal name, address and contact details are not filled in and
+the text has not been legally reviewed. The app is not released yet; this page is public for
+information only.
+</div>
+
+<div class="todo">
+<strong>To fill in before publishing:</strong> <code>[DATA CONTROLLER]</code> (legal name including
+company type), <code>[ADDRESS]</code>, <code>[CITY]</code>, <code>[CONTACT EMAIL]</code>.
+Google's consent message (UMP) must be published once the AdMob account exists.
+</div>
+
+<p>These terms govern your use of the <strong>Chess Analyser</strong> app ("App") developed by
+<strong>[DATA CONTROLLER]</strong> ("we"). By downloading or using the App you accept these terms.</p>
+
+<h2>1. The App and licence</h2>
+
+<p>We grant you a non-transferable, non-exclusive, revocable licence to use the App for personal, non-commercial
+purposes on your own device. The App's code, design, sounds and texts belong to us; they may not be copied, reverse
+engineered, modified or redistributed. Open-source components in the App (the Caissa chess engine, the optional
+Stockfish engine on Android, piece sets) are subject to their own licences, which are provided in the App and with
+its distribution.</p>
+
+<h2>2. Free version and ads</h2>
+
+<ul>
+<li>Game analysis is <strong>free and unlimited</strong>, supported by ads (see the <a href="privacy-en.html">Privacy Policy</a>, section 3).</li>
+<li>In the free version, a video ad shows on every second opening after the Analyse button, and a banner ad shows at
+the top of the screen on the other openings. The analysis, puzzle and bot screens need an internet connection in
+the free version.</li>
+<li>Blocking or bypassing ads, or clicking ads fraudulently, breaks these terms.</li>
+</ul>
+
+<h2>3. Pro subscription</h2>
+
+<ul>
+<li>Pro includes use without ads or an internet connection, the full player report, and fetching and analysing your
+latest games from your Lichess/Chess.com profiles in one tap. If this changes, this page is updated.</li>
+<li>Pro is a <strong>monthly, auto-renewing</strong> subscription. The price is shown in the store in your local
+currency before you buy, taxes included.</li>
+<li>Payment is charged to your Google Play or App Store account. The subscription renews for the same period and
+price unless cancelled at least 24 hours before the period ends. You manage and cancel it on the store's
+subscriptions page; cancellation takes effect at the end of the paid period.</li>
+<li>Refunds follow Google Play's or Apple's refund rules; request them from the store.</li>
+<li>Pro is valid on the store account that bought it. On a new device, use "Restore purchase" to turn it on.</li>
+</ul>
+
+<h2>4. Nature of the analysis</h2>
+
+<p>Evaluations, move labels, accuracy, the player report and bot levels are <strong>estimates</strong> based on a
+chess engine's calculations. Results can vary with the device's speed and the analysis time. Don't rely on them alone
+for tournament, betting or official rating decisions. No rating gain or particular result is guaranteed.</p>
+
+<h2>5. Third-party services</h2>
+
+<ul>
+<li>Games are fetched from Lichess and Chess.com through those sites' public interfaces, only when you ask and with
+the username you enter. The App is not affiliated with, endorsed or sponsored by these sites. Their names and
+trademarks belong to their owners.</li>
+<li>These services have their own terms and may limit or change access; the related feature may then stop working
+for a while.</li>
+<li>You are responsible for using other people's games in line with their rights and the site's rules.</li>
+</ul>
+
+<h2>6. Rules</h2>
+
+<ul>
+<li>Don't use the App for help in ongoing online games (cheating). Most chess sites forbid it.</li>
+<li>Don't modify the App to reach paid features without paying.</li>
+<li>Don't use the App to send bulk or automated requests to Lichess or Chess.com.</li>
+</ul>
+
+<h2>7. Data</h2>
+
+<p>Your games and analyses are stored only on your device. Uninstalling the App, changing devices or clearing app
+data deletes them; we cannot restore them. See the <a href="privacy-en.html">Privacy Policy</a>.</p>
+
+<h2>8. Limitation of liability</h2>
+
+<p>The App is provided "as is". We don't guarantee it will run without interruption or errors. To the extent the law
+allows, we are not liable for indirect damage arising from use of the App. Your statutory consumer rights are not
+affected.</p>
+
+<h2>9. Changes and termination</h2>
+
+<p>We may update these terms; the date at the top shows the version in force. We give advance notice of material
+changes to paid features that work against you. You can end this agreement at any time by uninstalling the App and
+cancelling any subscription.</p>
+
+<h2>10. Governing law</h2>
+
+<p>These terms are governed by the laws of the Republic of Turkey. Consumer arbitration committees and consumer
+courts, and otherwise the courts and enforcement offices of [CITY], have jurisdiction.</p>
+
+<h2>11. Contact</h2>
+
+<p><strong>[DATA CONTROLLER]</strong>, [ADDRESS], [CITY] · Email: <strong>[CONTACT EMAIL]</strong></p>
+
+<footer>
+<p><a href="index.html">← All documents</a> · <a href="privacy-en.html">Privacy Policy</a> ·
+<a href="terms-of-service.html">Türkçe</a></p>
+</footer>
+</div>
+</body>
+</html>

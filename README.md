@@ -165,5 +165,34 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[ŞEHİR]`, `[İLETİŞİM E-POSTASI]`
   alanları doldurulmadı, hukuki inceleme yapılmadı.
 
+- `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser)
+  (telefonda yerel motorla sınırsız maç analizi yapan satranç uygulaması) için
+  Google Play / App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe +
+  İngilizce, karşılıklı dil geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
+    (ücretsiz sürüm ve reklamlar, otomatik yenilenen aylık Pro aboneliği, analizin
+    tahmin niteliği, Lichess/Chess.com ile bağlantı olmadığı)
+  - `index.html` — bu klasörün belge listesi
+
+  Uygulama içinden (Ayarlar ve Pro ekranı) açılan adresler:
+  `https://erkinavcii.github.io/project-configs/ChessAnalyser/privacy.html` ve
+  `.../terms-of-service.html` (İngilizce arayüzde `-en` sürümleri).
+
+  Metin şu veri akışını anlatır: hesap ve sunucu yok; maçlar, analizler, istatistikler
+  ve kullanıcı adları yalnızca cihazda; maç getirme isteği kullanıcının girdiği adla
+  doğrudan lichess.org / api.chess.com'a gider; ücretsiz sürümde Google AdMob (Analiz
+  düğmesinden sonra iki açılışta bir video, diğerlerinde üstte banner, AEA/UK/CH'de UMP
+  onayı) ve analiz ekranları için internet kontrolü (gstatic / captive.apple.com); Pro
+  aboneliği Google Play Billing / StoreKit ile, sunucu doğrulaması yok; motor ağ dosyası
+  GitHub'dan bir kez indirilir; analitik ve çökme raporu yok. Hesap olmadığı için ayrı
+  veri silme sayfası yok (silme: uygulamayı kaldırmak; gizlilik metni Bölüm 8). Uygulama
+  farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu klasördür;
+  chessanalyser reposunda kopyası yok.
+
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[ŞEHİR]`, `[İLETİŞİM E-POSTASI]`
+  alanları doldurulmadı, hukuki inceleme yapılmadı (cayma hakkı istisnası ve yurt dışına
+  aktarım notları sayfalarda).
+
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.

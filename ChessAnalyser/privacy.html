@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası ve KVKK Aydınlatma Metni — Chess Analyser</title>
+<style>
+/* Chess Analyser — hukuki sayfalar
+   Bagimlilik yok: harici font/CDN cagrilmaz, tek dosya. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #2456a6;
+  --card: #f7f7f7;
+  --warn-bg: #fff6e5;
+  --warn-line: #e6a23c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #a3a3a3;
+    --line: #2e2e2e;
+    --accent: #f0c24b;
+    --card: #1c1c1c;
+    --warn-bg: #2a2115;
+    --warn-line: #b9822f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 18px;
+  margin-bottom: 32px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 38px 0 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.langbar { margin: 14px 0 0; font-size: 14px; }
+.langbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.langbar a:hover { text-decoration: underline; }
+.langbar span { color: var(--muted); }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+}
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--card); font-weight: 600; white-space: nowrap; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+code {
+  background: var(--card);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 90%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.callout {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 0 6px 6px 0;
+}
+.callout p { margin: 0; }
+.callout strong { display: block; margin-bottom: 4px; }
+
+.todo {
+  background: var(--card);
+  border: 1px dashed var(--accent);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.draft {
+  background: #fff4d6;
+  border: 1px solid #e0b943;
+  color: #6b4e00;
+  padding: 14px 16px;
+  margin: 18px 0 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  .draft { background: #3a2f10; border-color: #7d6320; color: #f0dda6; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="brand">Chess Analyser</p>
+<h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+<p class="meta">Son güncelleme: <strong>15 Aralık 2026</strong> · Yürürlük: <strong>15 Aralık 2026</strong></p>
+<p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
+</header>
+
+<div class="draft">
+<strong>⚠️ TASLAK — YAYINA HAZIR DEĞİL</strong><br>
+Bu metin henüz nihai değildir. Geliştiricinin yasal unvanı, adresi ve iletişim bilgileri doldurulmamıştır
+ve metin hukuki incelemeden geçmemiştir. Uygulama henüz yayında olmadığı için sayfa yalnızca bilgilendirme
+amacıyla erişime açıktır.
+</div>
+
+<div class="todo">
+<strong>Yayınlamadan önce doldurulacak:</strong> <code>[VERİ SORUMLUSU]</code> (yasal unvan, şirket
+türüyle birlikte), <code>[ADRES]</code>, <code>[ŞEHİR]</code>, <code>[İLETİŞİM E-POSTASI]</code>.
+AdMob hesabı açıldığında Google'ın onay mesajı (UMP) yayınlanmış olmalıdır.
+</div>
+
+<p>Bu metin, <strong>Chess Analyser</strong> mobil uygulamasının ("Uygulama") hangi kişisel verileri işlediğini,
+bunları neden işlediğini, kimlerle paylaştığını ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ile
+AB Genel Veri Koruma Tüzüğü ("GDPR") kapsamındaki haklarınızı açıklar.</p>
+
+<p>Veri sorumlusu: <strong>[VERİ SORUMLUSU]</strong>, [ADRES], [ŞEHİR],
+iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
+
+<h2>1. Kısaca</h2>
+
+<ul>
+<li>Uygulamada <strong>hesap, üyelik veya giriş yok</strong>. Adınızı, e-postanızı veya telefon numaranızı istemiyoruz.</li>
+<li>Maç analizleri telefonunuzdaki satranç motoruyla yapılır. Maçlarınız, analizleriniz, istatistikleriniz ve
+ayarlarınız <strong>yalnızca cihazınızda</strong> saklanır; bizim sunucumuz yoktur ve bu verileri görmeyiz.</li>
+<li>Ücretsiz sürümde <strong>reklam vardır</strong> (Google AdMob) ve analiz ekranları internet bağlantısı ister.
+Reklam verilerini Google doğrudan cihazınızdan toplar.</li>
+<li>Pro aboneliği <strong>Google Play veya App Store üzerinden</strong> alınır; ödeme bilgileriniz bize gelmez.</li>
+<li>Kullanım analizi (analytics) veya çökme raporlama SDK'sı yoktur.</li>
+</ul>
+
+<h2>2. İşlenen veriler</h2>
+
+<table>
+<tr><th>Veri</th><th>Nerede</th><th>Amaç</th></tr>
+<tr>
+<td>Analiz ettiğiniz maçlar (hamleler, oyuncu adları, sonuç, tarih, süre kontrolü), motor değerlendirmeleri,
+hamle etiketleri, bulmacalar, istatistikler ve oyuncu raporu</td>
+<td>Yalnızca cihazınızda. Bize <strong>aktarılmaz</strong>.</td>
+<td>Analizi göstermek, geçmiş maçlardan istatistik ve rapor çıkarmak</td>
+</tr>
+<tr>
+<td>Ayarlar: tahta rengi, taş seti, kendi oyuncu adlarınız, Lichess ve Chess.com kullanıcı adlarınız,
+açılış ve analiz sayaçları (reklam sıklığı için), Pro durumunun cihazdaki kaydı</td>
+<td>Yalnızca cihazınızda.</td>
+<td>Tercihlerinizi hatırlamak, maçlarınızı doğru tarafta göstermek</td>
+</tr>
+<tr>
+<td>Lichess veya Chess.com kullanıcı adınız ve maç bağlantısı (yalnızca siz bir maç getirmek istediğinizde)</td>
+<td>Doğrudan cihazınızdan <strong>lichess.org</strong> veya <strong>api.chess.com</strong>'a gönderilir. Bize gelmez.</td>
+<td>O sitelerin herkese açık arayüzünden maçınızın notasyonunu (PGN) almak</td>
+</tr>
+<tr>
+<td>Paylaş menüsünden uygulamaya gönderdiğiniz metin, bağlantı veya .pgn dosyası</td>
+<td>Yalnızca cihazınızda okunur.</td>
+<td>Paylaştığınız maçı analiz etmek</td>
+</tr>
+<tr>
+<td>Reklam verileri: reklam kimliği (Android Advertising ID; iOS'ta yalnızca izin verirseniz IDFA), IP adresi,
+cihaz ve işletim sistemi bilgisi, uygulama bilgisi, reklam etkileşimleri (gösterim, tıklama), reklam onay tercihiniz</td>
+<td>Google AdMob bunları <strong>doğrudan cihazınızdan</strong> toplar; biz görmeyiz.</td>
+<td>Reklamların gösterilmesi ve ölçülmesi, reklam sahtekârlığının önlenmesi, onay verdiyseniz reklamın
+kişiselleştirilmesi</td>
+</tr>
+<tr>
+<td>Satın alma bilgisi: abonelik durumu, sipariş numarası, ülke ve fiyat</td>
+<td>Google Play veya Apple App Store'da. Uygulama yalnızca "Pro etkin mi" bilgisini cihazda tutar.</td>
+<td>Aboneliğin alınması, yenilenmesi, geri yüklenmesi</td>
+</tr>
+<tr>
+<td>Bağlantı kontrolü ve dosya indirme sırasında IP adresiniz</td>
+<td>Bağlantı kontrolü için Google (<code>www.gstatic.com</code>) ve Apple (<code>captive.apple.com</code>),
+motor ağ dosyasının indirilmesi için GitHub sunucuları isteği görür. İsteğe kişisel veri eklenmez.</td>
+<td>Analiz ekranlarının internet şartını doğrulamak; satranç motorunun değerlendirme dosyasını bir kez indirmek</td>
+</tr>
+</table>
+
+<p>Şunları <strong>toplamıyoruz</strong>: konum, rehber/kişiler, fotoğraflar, kamera veya mikrofon kaydı,
+uygulama dışındaki gezinme geçmişiniz, Lichess veya Chess.com şifreniz (hiç istemiyoruz).</p>
+
+<h2>3. Reklamlar (ücretsiz sürüm)</h2>
+
+<ul>
+<li>Analiz düğmesinden sonra <strong>iki açılışta bir</strong> tam ekran video reklam (geçiş reklamı) gösterilebilir.
+Reklam, analiz ekranı açılmadan önce, doğal bir geçiş anında çıkar; uygulama açılırken çıkmaz.</li>
+<li>Video gösterilmeyen açılışlarda analiz, bulmaca ve bot ekranlarının üstünde bir <strong>banner reklam satırı</strong> bulunur.</li>
+<li>Ücretsiz sürümde analiz, bulmaca ve bot ekranları <strong>internet bağlantısı ister</strong>; analiz yine
+telefonunuzda yapılır, maçınız internete gönderilmez.</li>
+<li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamdan önce <strong>Google'ın onay penceresi</strong>
+çıkar. Kişiselleştirilmiş reklam yalnızca onay verirseniz gösterilir.</li>
+<li>Reklam kimliğinizi Android ayarlarından silebilir veya sıfırlayabilirsiniz; iOS'ta izleme iznini
+Ayarlar → Gizlilik bölümünden kapatabilirsiniz.</li>
+<li>Pro aboneliğinde reklam ve internet şartı yoktur.</li>
+</ul>
+
+<h2>4. İşlemenin hukuki sebebi</h2>
+
+<ul>
+<li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — uygulamanın çalışması, cihazdaki kayıtlar,
+istediğiniz maçın Lichess/Chess.com'dan getirilmesi, Pro aboneliğinin yürütülmesi.</li>
+<li><strong>Açık rıza / onay</strong> (KVKK m.5/1, GDPR m.6/1-a) — AEA, Birleşik Krallık ve İsviçre'de
+kişiselleştirilmiş reklam ve reklam amaçlı cihaz erişimi; iOS'ta izleme izni.</li>
+<li><strong>Meşru menfaat</strong> (KVKK m.5/2-f, GDPR m.6/1-f) — kişiselleştirilmemiş reklam gösterimi,
+reklam sahtekârlığının önlenmesi ve reklam ölçümü.</li>
+</ul>
+
+<h2>5. Uygulamanın istediği izinler</h2>
+
+<table>
+<tr><th>İzin</th><th>Kullanım amacı</th><th>Zorunlu mu?</th></tr>
+<tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Reklamlar, bağlantı kontrolü, maç getirme, motor dosyasının indirilmesi</td><td>Evet</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilirsiniz</td></tr>
+<tr><td><code>com.android.vending.BILLING</code></td><td>Pro aboneliğinin Google Play üzerinden alınması</td><td>Yalnızca abone olursanız kullanılır</td></tr>
+</table>
+
+<p>Ana ekran bileşeni (widget) yalnızca cihazdaki istatistiklerinizi gösterir; ek izin istemez.</p>
+
+<h2>6. Kimlerle paylaşılıyor?</h2>
+
+<p>Kişisel verilerinizi satmıyoruz. Bizim elimize zaten kişisel veri geçmez. Veriler yalnızca aşağıdaki hizmetlere,
+doğrudan cihazınızdan gider:</p>
+
+<table>
+<tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
+<tr>
+<td><strong>Google AdMob</strong> ve Google'ın onay aracı (User Messaging Platform) — Google Ireland Ltd. /
+Google LLC</td>
+<td>Reklam gösterimi, ölçümü ve onay yönetimi. Google bu verileri kendi politikası kapsamında işler:
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+<td>Google altyapısı (ABD dahil)</td>
+</tr>
+<tr>
+<td><strong>Google Play</strong> (Google Commerce Ltd.) ve <strong>Apple App Store</strong> (Apple Distribution International)</td>
+<td>Pro aboneliğinin ödemesi, yenilenmesi ve iptali. Kart bilgileriniz mağazada kalır, bize gelmez.</td>
+<td>Google ve Apple altyapısı</td>
+</tr>
+<tr>
+<td><strong>Lichess</strong> (lichess.org) ve <strong>Chess.com</strong> (api.chess.com)</td>
+<td>Yalnızca siz bir maç veya son maçlarınızı getirmek istediğinizde, girdiğiniz kullanıcı adı ve maç bağlantısı
+gönderilir. Bu siteler isteği kendi gizlilik politikalarına göre işler.</td>
+<td>Bu hizmetlerin altyapısı</td>
+</tr>
+<tr>
+<td><strong>GitHub</strong> (GitHub, Inc.)</td>
+<td>Satranç motorunun değerlendirme dosyasının indirilmesi (IP adresi dışında veri gitmez)</td>
+<td>ABD</td>
+</tr>
+</table>
+
+<h2>7. Yurt dışına aktarım</h2>
+
+<p>Google, Apple, GitHub ve maç getirme hizmetleri verileri Türkiye dışındaki (ABD ve AB dahil) altyapılarında
+işleyebilir. Bu, KVKK m.9 anlamında yurt dışına aktarım sayılabilir. Google ve Apple, AB dışındaki işlemeler için
+Avrupa Komisyonu'nun Standart Sözleşme Maddelerini uygular.</p>
+
+<div class="todo">
+<strong>Hukuki kontrol gerekiyor:</strong> KVKK'nın 2024 değişikliklerinden sonra yurt dışına aktarım
+mekanizması (standart sözleşme bildirimi vb.) bir hukukçuyla doğrulanmalıdır.
+</div>
+
+<h2>8. Saklama ve silme</h2>
+
+<ul>
+<li><strong>Cihazdaki maçlar, analizler ve ayarlar</strong> — siz silene kadar cihazınızda kalır. Uygulamayı
+kaldırdığınızda ya da Android ayarlarından "Verileri temizle" dediğinizde tamamen silinir. Bizde kopyası yoktur.
+Hesap olmadığı için ayrıca hesap silme adımı yoktur.</li>
+<li><strong>Reklam verileri</strong> — Google'ın saklama sürelerine tabidir. Reklam kimliğinizi sıfırlayarak
+ilişkiyi kesebilirsiniz.</li>
+<li><strong>Satın alma kayıtları</strong> — Google Play veya Apple'ın, yasal saklama yükümlülükleri dahil kendi
+sürelerine tabidir.</li>
+</ul>
+
+<h2>9. Haklarınız (KVKK m.11 ve GDPR)</h2>
+
+<ul>
+<li>Kişisel verinizin işlenip işlenmediğini öğrenme ve bilgi talep etme,</li>
+<li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+<li>Aktarıldığı üçüncü kişileri bilme,</li>
+<li>Düzeltilmesini, silinmesini ve bunların üçüncü kişilere bildirilmesini isteme,</li>
+<li>Otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme,</li>
+<li>Zararın giderilmesini talep etme,</li>
+<li>(GDPR) onayınızı geri çekme ve denetim makamına şikâyet etme.</li>
+</ul>
+
+<p>Talepleriniz için <strong>[İLETİŞİM E-POSTASI]</strong> adresine yazın; en geç <strong>30 gün</strong> içinde
+yanıtlanır. Google, Apple, Lichess veya Chess.com'daki veriler için bu hizmetlere de başvurabilirsiniz.</p>
+
+<h2>10. Çocuklar</h2>
+
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamayız. Avrupa Ekonomik Alanı
+ve Birleşik Krallık'ta 16 yaş altı kullanıcılar için ebeveyn/vasi onayı gerekir.</p>
+
+<h2>11. Değişiklikler</h2>
+
+<p>Bu politikayı güncelleyebiliriz. Sayfanın başındaki "son güncelleme" tarihi yürürlükteki sürümü gösterir.
+Yeni bir veri akışı eklenirse (örneğin hesap veya bulut yedeği) metin önceden güncellenir.</p>
+
+<h2>12. İletişim</h2>
+
+<p><strong>[VERİ SORUMLUSU]</strong><br>
+[ADRES], [ŞEHİR]<br>
+E-posta: <strong>[İLETİŞİM E-POSTASI]</strong></p>
+
+<p>Başvurunuzun sonucundan memnun kalmazsanız Kişisel Verileri Koruma Kurumu'na şikâyette bulunma hakkınız saklıdır.</p>
+
+<footer>
+<p><a href="index.html">← Tüm belgeler</a> · <a href="terms-of-service.html">Kullanım Şartları</a> ·
+<a href="privacy-en.html">English</a></p>
+</footer>
+</div>
+</body>
+</html>
