@@ -143,5 +143,27 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[İLETİŞİM E-POSTASI]`, `[ŞEHİR]` ve
   `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
 
+- `DalgaSavunma/` — [TowerDefence](https://github.com/erkinavcii/TowerDefence)
+  (Dalga Savunma / Wave Defense, Unity kule savunma oyunu) için Google Play'in
+  yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce, karşılıklı dil
+  geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
+  - `index.html` — bu klasörün belge listesi
+
+  Play Console'a verilecek gizlilik politikası URL'si:
+  `https://erkinavcii.github.io/project-configs/DalgaSavunma/privacy.html`
+
+  Metin şu veri akışını anlatır: hesap yok, ilerleme yalnızca cihazda (sunucu yok),
+  analitik ve çökme raporu yok; Google AdMob reklamları (oyuncunun seçtiği ödüllü
+  reklam + tur sonunda seyrek geçiş reklamı, AEA/UK/CH'de UMP onayı, oyundan
+  Duraklat → Ad privacy ile değiştirilir); yerel ağda co-op. Uygulama içi satın alma
+  eklenirse metin güncellenmeli. Hesap olmadığı için ayrı veri silme sayfası yok
+  (silme: oyunu kaldırmak; gizlilik metni Bölüm 8). Bu metinlerin tek kaynağı bu
+  klasördür; TowerDefence reposunda kopyası yok.
+
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[ŞEHİR]`, `[İLETİŞİM E-POSTASI]`
+  alanları doldurulmadı, hukuki inceleme yapılmadı.
+
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası ve KVKK Aydınlatma Metni — Dalga Savunma</title>
+<style>
+/* Dalga Savunma — hukuki sayfalar
+   Bagimlilik yok: harici font/CDN cagrilmaz, tek dosya. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #2456a6;
+  --card: #f7f7f7;
+  --warn-bg: #fff6e5;
+  --warn-line: #e6a23c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #a3a3a3;
+    --line: #2e2e2e;
+    --accent: #f0c24b;
+    --card: #1c1c1c;
+    --warn-bg: #2a2115;
+    --warn-line: #b9822f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 18px;
+  margin-bottom: 32px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 38px 0 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.langbar { margin: 14px 0 0; font-size: 14px; }
+.langbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.langbar a:hover { text-decoration: underline; }
+.langbar span { color: var(--muted); }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+}
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--card); font-weight: 600; white-space: nowrap; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+code {
+  background: var(--card);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 90%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.callout {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 0 6px 6px 0;
+}
+.callout p { margin: 0; }
+.callout strong { display: block; margin-bottom: 4px; }
+
+.todo {
+  background: var(--card);
+  border: 1px dashed var(--accent);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.draft {
+  background: #fff4d6;
+  border: 1px solid #e0b943;
+  color: #6b4e00;
+  padding: 14px 16px;
+  margin: 18px 0 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  .draft { background: #3a2f10; border-color: #7d6320; color: #f0dda6; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">Dalga Savunma</p>
+  <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+  <p class="meta">Son güncelleme: <strong>15 Aralık 2026</strong> · Yürürlük: <strong>15 Aralık 2026</strong></p>
+  <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
+</header>
+
+<div class="draft">
+  <strong>⚠️ TASLAK — YAYINA HAZIR DEĞİL</strong><br>
+  Bu metin henüz nihai değildir. Geliştiricinin yasal unvanı, adresi ve iletişim bilgileri doldurulmamıştır
+  ve metin hukuki incelemeden geçmemiştir. Oyun henüz yayında olmadığı için sayfa yalnızca bilgilendirme
+  amacıyla erişime açıktır.
+</div>
+
+<div class="todo">
+  <strong>Yayınlamadan önce doldurulacak:</strong> <code>[VERİ SORUMLUSU]</code> (yasal unvan, şirket
+  türüyle birlikte), <code>[ADRES]</code>, <code>[ŞEHİR]</code>, <code>[İLETİŞİM E-POSTASI]</code>.
+  AdMob hesabı açıldığında Google'ın onay mesajı (UMP) yayınlanmış olmalıdır.
+</div>
+
+<p>Bu metin, <strong>Dalga Savunma</strong> mobil oyununun ("Oyun") hangi kişisel verileri işlediğini, bunları
+neden işlediğini, kimlerle paylaştığını ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ile AB Genel
+Veri Koruma Tüzüğü ("GDPR") kapsamındaki haklarınızı açıklar.</p>
+
+<p>Veri sorumlusu: <strong>[VERİ SORUMLUSU]</strong>, [ADRES], [ŞEHİR],
+iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
+
+<h2>1. Kısaca</h2>
+
+<ul>
+  <li>Oyunda <strong>hesap, üyelik veya giriş yok</strong>. Adınızı, e-postanızı veya telefon numaranızı istemiyoruz.</li>
+  <li>Oyun ilerlemeniz (en iyi skor, parçalar, beceriler, ayarlar) <strong>yalnızca cihazınızda</strong>
+      saklanır; bizim sunucumuz yoktur ve bu verileri görmeyiz.</li>
+  <li>Oyunda <strong>reklam vardır</strong> (Google AdMob). Reklam verilerini Google doğrudan cihazınızdan toplar.</li>
+  <li>Kullanım analizi (analytics) veya çökme raporlama SDK'sı yoktur.</li>
+</ul>
+
+<h2>2. İşlenen veriler</h2>
+
+<table>
+  <tr><th>Veri</th><th>Nerede</th><th>Amaç</th></tr>
+  <tr>
+    <td>Oyun ilerlemesi ve ayarlar: en iyi skor ve dalga, parçalar (shards), açılan beceriler, kahraman ve
+        donanım seçimleri, ses/titreşim/joystick ayarları, "reklamları kaldır" satın alımının durumu</td>
+    <td>Yalnızca cihazınızda. Bize <strong>aktarılmaz</strong>.</td>
+    <td>Oyunu kaldığınız yerden sürdürmeniz</td>
+  </tr>
+  <tr>
+    <td>Reklam verileri: reklam kimliği (Android Advertising ID), IP adresi, cihaz ve işletim sistemi bilgisi,
+        uygulama bilgisi, reklam etkileşimleri (gösterim, tıklama), reklam onay tercihiniz</td>
+    <td>Google AdMob bunları <strong>doğrudan cihazınızdan</strong> toplar; biz görmeyiz.</td>
+    <td>Reklamların gösterilmesi ve ölçülmesi, reklam sahtekârlığının önlenmesi, onay verdiyseniz reklamın
+        kişiselleştirilmesi</td>
+  </tr>
+  <tr>
+    <td>Yerel ağda birlikte oyun (co-op): cihazın yerel ağ adresi ve oyun durumu</td>
+    <td>Yalnızca aynı Wi-Fi ağındaki iki cihaz arasında. İnternete veya bize gitmez.</td>
+    <td>İki oyuncunun aynı oyunu oynaması</td>
+  </tr>
+</table>
+
+<p>Şunları <strong>toplamıyoruz</strong>: konum, rehber/kişiler, fotoğraflar, kamera veya mikrofon kaydı,
+dosyalar, oyun dışındaki gezinme geçmişiniz.</p>
+
+<h2>3. Reklamlar</h2>
+
+<ul>
+  <li><strong>Ödüllü reklam</strong> yalnızca siz düğmeye bastığınızda açılır (tur sonunda parçaları ikiye
+      katlamak ya da kart seçiminde kartları yenilemek için).</li>
+  <li><strong>Geçiş reklamı</strong> yalnızca bir tur bittiğinde, birkaç turda bir gösterilebilir.</li>
+  <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamdan önce <strong>Google'ın onay penceresi</strong>
+      çıkar. Kişiselleştirilmiş reklam yalnızca onay verirseniz gösterilir. Tercihinizi oyunda Duraklat →
+      <em>Ad privacy</em> düğmesiyle her zaman değiştirebilirsiniz.</li>
+  <li>Reklam kimliğinizi Android ayarlarından silebilir veya sıfırlayabilirsiniz.</li>
+  <li>Birlikte (co-op) oyunda reklam gösterilmez.</li>
+</ul>
+
+<h2>4. İşlemenin hukuki sebebi</h2>
+
+<ul>
+  <li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — oyunun çalışması, cihazdaki ilerleme kaydı.</li>
+  <li><strong>Açık rıza / onay</strong> (KVKK m.5/1, GDPR m.6/1-a) — AEA, Birleşik Krallık ve İsviçre'de
+      kişiselleştirilmiş reklam ve reklam amaçlı cihaz erişimi.</li>
+  <li><strong>Meşru menfaat</strong> (KVKK m.5/2-f, GDPR m.6/1-f) — kişiselleştirilmemiş reklam gösterimi,
+      reklam sahtekârlığının önlenmesi ve reklam ölçümü.</li>
+</ul>
+
+<h2>5. Oyunun istediği izinler</h2>
+
+<table>
+  <tr><th>İzin</th><th>Kullanım amacı</th><th>Zorunlu mu?</th></tr>
+  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Reklamların yüklenmesi; yerel ağda birlikte oyun</td><td>Evet (oyun internetsiz de oynanır, yalnız reklam gelmez)</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilirsiniz</td></tr>
+  <tr><td><code>VIBRATE</code></td><td>Dokunma titreşimi (ayarlardan kapatılabilir)</td><td>Hayır</td></tr>
+</table>
+
+<h2>6. Kimlerle paylaşılıyor?</h2>
+
+<p>Kişisel verilerinizi satmıyoruz. Bizim elimize zaten kişisel veri geçmez. Reklam verileri yalnızca:</p>
+
+<table>
+  <tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
+  <tr>
+    <td><strong>Google AdMob</strong> ve Google'ın onay aracı (User Messaging Platform) — Google Ireland Ltd. /
+        Google LLC</td>
+    <td>Reklam gösterimi, ölçümü ve onay yönetimi. Google bu verileri kendi politikası kapsamında işler:
+        <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
+    <td>Google altyapısı (ABD dahil)</td>
+  </tr>
+  <tr>
+    <td><strong>Google Play</strong> (Google Commerce Ltd.) — yalnızca ileride uygulama içi satın alma eklenirse</td>
+    <td>Ödemenin alınması. Kart bilgileriniz Google Play'de kalır, bize gelmez.</td>
+    <td>Google altyapısı</td>
+  </tr>
+</table>
+
+<h2>7. Yurt dışına aktarım</h2>
+
+<p>Google AdMob reklam verilerini ABD dahil küresel altyapısında işler. Bu, KVKK m.9 anlamında yurt dışına
+aktarım sayılabilir. Google, AB dışındaki işlemeler için Avrupa Komisyonu'nun Standart Sözleşme Maddelerini uygular.</p>
+
+<div class="todo">
+  <strong>Hukuki kontrol gerekiyor:</strong> KVKK'nın 2024 değişikliklerinden sonra yurt dışına aktarım
+  mekanizması (standart sözleşme bildirimi vb.) bir hukukçuyla doğrulanmalıdır.
+</div>
+
+<h2>8. Saklama ve silme</h2>
+
+<ul>
+  <li><strong>Cihazdaki ilerleme</strong> — siz silene kadar cihazınızda kalır. Oyunu kaldırdığınızda ya da
+      Android ayarlarından "Verileri temizle" dediğinizde tamamen silinir. Bizde kopyası yoktur.</li>
+  <li><strong>Reklam verileri</strong> — Google'ın saklama sürelerine tabidir. Reklam kimliğinizi sıfırlayarak
+      ilişkiyi kesebilirsiniz.</li>
+</ul>
+
+<h2>9. Haklarınız (KVKK m.11 ve GDPR)</h2>
+
+<ul>
+  <li>Kişisel verinizin işlenip işlenmediğini öğrenme ve bilgi talep etme,</li>
+  <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+  <li>Aktarıldığı üçüncü kişileri bilme,</li>
+  <li>Düzeltilmesini, silinmesini ve bunların üçüncü kişilere bildirilmesini isteme,</li>
+  <li>Otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme,</li>
+  <li>Zararın giderilmesini talep etme,</li>
+  <li>(GDPR) onayınızı geri çekme ve denetim makamına şikâyet etme.</li>
+</ul>
+
+<p>Talepleriniz için <strong>[İLETİŞİM E-POSTASI]</strong> adresine yazın; en geç <strong>30 gün</strong> içinde
+yanıtlanır. Google'ın elindeki reklam verileri için Google'a da başvurabilirsiniz.</p>
+
+<h2>10. Çocuklar</h2>
+
+<p>Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamayız. Avrupa Ekonomik Alanı
+ve Birleşik Krallık'ta 16 yaş altı kullanıcılar için ebeveyn/vasi onayı gerekir.</p>
+
+<h2>11. Değişiklikler</h2>
+
+<p>Bu politikayı güncelleyebiliriz. Sayfanın başındaki "son güncelleme" tarihi yürürlükteki sürümü gösterir.
+Yeni bir veri akışı eklenirse (örneğin uygulama içi satın alma veya çevrimiçi skor tablosu) metin önceden güncellenir.</p>
+
+<h2>12. İletişim</h2>
+
+<p><strong>[VERİ SORUMLUSU]</strong><br>
+[ADRES], [ŞEHİR]<br>
+E-posta: <strong>[İLETİŞİM E-POSTASI]</strong></p>
+
+<p>Başvurunuzun sonucundan memnun kalmazsanız Kişisel Verileri Koruma Kurumu'na şikâyette bulunma hakkınız saklıdır.</p>
+
+<footer>
+  <p><a href="index.html">← Tüm belgeler</a> · <a href="terms-of-service.html">Kullanım Şartları</a> ·
+     <a href="privacy-en.html">English</a></p>
+</footer>
+
+</div>
+</body>
+</html>
