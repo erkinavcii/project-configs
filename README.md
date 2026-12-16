@@ -207,5 +207,30 @@ yapılandırma metinleri.
   alanları doldurulmadı, hukuki inceleme yapılmadı (cayma hakkı istisnası ve yurt dışına
   aktarım notları sayfalarda).
 
+- `SprintTracker/` — [Running_Tracker](https://github.com/erkinavcii/Running_Tracker) (uygulama adı:
+  Sprint Tracker; 100 m sprint ve uzun koşuları telefon cepteyken ölçen Android uygulaması) için
+  Google Play'in yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce, karşılıklı dil
+  geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları (ölçümlerin tahmin
+    niteliği, koşu güvenliği, veriler yalnızca telefonda, OpenStreetMap/ODbL)
+  - `index.html` — bu klasörün belge listesi
+
+  Play Console'a verilecek gizlilik politikası URL'si:
+  `https://erkinavcii.github.io/project-configs/SprintTracker/privacy.html`
+
+  Metin şu veri akışını anlatır (2026-12-16'daki koda göre): hesap ve sunucu yok; koşular,
+  GPS rotaları, notlar ve profil (kilo zorunlu; boy, doğum yılı, cinsiyet isteğe bağlı)
+  yalnızca cihazda (drift/SQLite); konum yalnızca sprint/koşu sırasında, arka planda ön plan
+  servisi ve bildirimle; ivmeölçer yalnızca sprintte bellekte; internete çıkan tek şey
+  `tile.openstreetmap.org` harita karoları (IP + karo koordinatı); GPX paylaşımı kullanıcının
+  seçtiği uygulamaya; sesli bildirim telefonun TTS motoruyla; reklam, analitik ve çökme raporu
+  yok. Hesap olmadığı için ayrı veri silme sayfası yok (gizlilik metni Bölüm 9). Nabız bandı,
+  bulut yedek veya reklam eklenirse metin güncellenmeli. Bu metinlerin tek kaynağı bu
+  klasördür; Running_Tracker reposunda kopyası yok.
+
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` alanları doldurulmadı, hukuki inceleme yapılmadı
+  (kilo/boy verisinin sağlık verisi sayılıp sayılmadığı ve yurt dışına aktarım notları sayfalarda).
+
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.

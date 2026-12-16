@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası ve KVKK Aydınlatma Metni — Sprint Tracker</title>
+<style>
+/* Sprint Tracker — hukuki sayfalar
+   Bagimlilik yok: harici font/CDN cagrilmaz, tek dosya. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #c2441f;
+  --card: #f7f7f7;
+  --warn-bg: #fff6e5;
+  --warn-line: #e6a23c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #a3a3a3;
+    --line: #2e2e2e;
+    --accent: #ff8a5c;
+    --card: #1c1c1c;
+    --warn-bg: #2a2115;
+    --warn-line: #b9822f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 18px;
+  margin-bottom: 32px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 38px 0 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.langbar { margin: 14px 0 0; font-size: 14px; }
+.langbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.langbar a:hover { text-decoration: underline; }
+.langbar span { color: var(--muted); }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+}
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--card); font-weight: 600; white-space: nowrap; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+code {
+  background: var(--card);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 90%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.callout {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 0 6px 6px 0;
+}
+.callout p { margin: 0; }
+.callout strong { display: block; margin-bottom: 4px; }
+
+.todo {
+  background: var(--card);
+  border: 1px dashed var(--accent);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.draft {
+  background: #fff4d6;
+  border: 1px solid #e0b943;
+  color: #6b4e00;
+  padding: 14px 16px;
+  margin: 18px 0 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  .draft { background: #3a2f10; border-color: #7d6320; color: #f0dda6; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">Sprint Tracker</p>
+  <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+  <p class="meta">Son güncelleme: <strong>16 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
+  <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
+</header>
+
+<div class="draft">
+  <strong>⚠️ TASLAK — YAYINA HAZIR DEĞİL</strong><br>
+  Bu metin henüz nihai değildir. İletişim e-postası doldurulmamıştır ve metin hukuki incelemeden geçmemiştir.
+  Uygulama henüz yayında olmadığı için sayfa yalnızca bilgilendirme amacıyla erişime açıktır.
+</div>
+
+<div class="todo">
+  <strong>Yayınlamadan önce doldurulacak:</strong> <code>[İLETİŞİM E-POSTASI]</code>.
+</div>
+
+<p>Bu metin, <strong>Sprint Tracker</strong> mobil uygulamasının ("Uygulama") hangi kişisel verileri işlediğini, bunları
+neden işlediğini, kimlerle paylaştığını ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ile AB Genel
+Veri Koruma Tüzüğü ("GDPR") kapsamındaki haklarınızı açıklar.</p>
+
+<p>Veri sorumlusu: <strong>Ali Erkin Avcı (ARKINTECH)</strong>, Fethiye / Muğla,
+iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
+
+<h2>1. Kısaca</h2>
+
+<ul>
+  <li>Uygulamada <strong>hesap, üyelik veya giriş yok</strong>. Adınızı, e-postanızı veya telefon numaranızı istemiyoruz.</li>
+  <li>Koşularınız, rotalarınız, rekorlarınız ve profiliniz <strong>yalnızca telefonunuzda</strong> saklanır.
+      Bizim sunucumuz yoktur ve bu verileri görmeyiz.</li>
+  <li>Konum yalnızca siz bir sprint ya da koşu başlattığınızda, koşu sürerken alınır. Koşu sürerken bildirim
+      panelinde bir bildirim görünür.</li>
+  <li>Uygulamada <strong>reklam, kullanım analizi (analytics) ve çökme raporlama yoktur</strong>.</li>
+  <li>Uygulamanın internete çıktığı tek yer harita: rota haritası açıldığında harita karoları
+      OpenStreetMap sunucularından indirilir (bkz. Bölüm 4).</li>
+</ul>
+
+<h2>2. İşlenen veriler</h2>
+
+<table>
+  <tr><th>Veri</th><th>Nerede</th><th>Amaç</th></tr>
+  <tr>
+    <td>Koşu kayıtları: başlangıç ve bitiş zamanı, süre, mesafe, hız, tempo, yükseklik kazancı, ara süreler,
+        kalori tahmini, kendi yazdığınız notlar</td>
+    <td>Yalnızca telefonunuzda. Bize <strong>aktarılmaz</strong>.</td>
+    <td>Geçmiş, haftalık toplamlar ve kişisel rekorlar</td>
+  </tr>
+  <tr>
+    <td>Konum verisi: koşu sırasında GPS'ten alınan enlem, boylam, yükseklik, hız ve doğruluk değerleri
+        (yani koşu rotanız)</td>
+    <td>Yalnızca telefonunuzda. Bize <strong>aktarılmaz</strong>.</td>
+    <td>Süre, mesafe ve hızın ölçülmesi; rotanın haritada gösterilmesi</td>
+  </tr>
+  <tr>
+    <td>Hareket sensörü (ivmeölçer) verisi</td>
+    <td>Yalnızca sprint sırasında, bellekte işlenir; ayrıca kaydedilmez.</td>
+    <td>Sprint süresi ve hızının daha doğru hesaplanması</td>
+  </tr>
+  <tr>
+    <td>Profil: kilo (zorunlu); boy, doğum yılı ve cinsiyet (isteğe bağlı); birim, dil, sesli bildirim,
+        otomatik duraklatma ve ekranı açık tutma tercihleri</td>
+    <td>Yalnızca telefonunuzda. Bize <strong>aktarılmaz</strong>.</td>
+    <td>Kalori tahmini ve uygulamanın sizin tercihinize göre çalışması</td>
+  </tr>
+</table>
+
+<p>Kilo, boy gibi bilgiler bazı durumlarda sağlık verisi sayılabilir. Bu bilgiler telefonunuzdan çıkmaz ve bizim
+tarafımızdan görülmez; yalnızca kalori tahmini için telefonda kullanılır.</p>
+
+<p>Şunları <strong>toplamıyoruz</strong>: rehber/kişiler, fotoğraflar, kamera veya mikrofon kaydı, dosyalar,
+reklam kimliği, uygulama dışındaki gezinme geçmişiniz. Uygulama koşu yokken arka planda konum almaz.</p>
+
+<h2>3. İşlemenin hukuki sebebi</h2>
+
+<ul>
+  <li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — koşunun ölçülmesi, kaydedilmesi ve
+      haritada gösterilmesi.</li>
+  <li><strong>İzinleriniz</strong> — konum, bildirim ve pil optimizasyonu izinlerini Android sizden ayrıca ister;
+      vermezseniz ilgili özellik çalışmaz ve izni Android ayarlarından istediğiniz zaman geri alabilirsiniz.</li>
+</ul>
+
+<div class="todo">
+  <strong>Hukuki kontrol gerekiyor:</strong> Kilo, boy ve doğum yılı yalnızca cihazda işlense de bunların KVKK m.6
+  anlamında sağlık verisi sayılıp sayılmadığı ve ayrıca açık rıza gerekip gerekmediği bir hukukçuyla doğrulanmalıdır.
+</div>
+
+<h2>4. Harita ve OpenStreetMap</h2>
+
+<p>Bir koşunun ayrıntısını veya rota haritasını açtığınızda Uygulama, haritanın görünen parçalarını (karolarını)
+<strong>OpenStreetMap Vakfı</strong>'nın sunucularından (<code>tile.openstreetmap.org</code>) indirir. Bu istekle
+birlikte, internetteki her bağlantıda olduğu gibi, <strong>IP adresiniz</strong>, uygulamanın adı ve istenen harita
+parçasının koordinatları OpenStreetMap'e ulaşır. Harita parçalarının koordinatları, koşunuzun yapıldığı bölgeyi
+gösterebilir. Rotanızın kendisi (GPS noktaları) gönderilmez.</p>
+
+<p>OpenStreetMap Vakfı bu verileri kendi gizlilik politikası kapsamında işler:
+<a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org/wiki/Privacy_Policy</a>.
+Haritayı açmazsanız bu istek yapılmaz. Harita verisi © OpenStreetMap katkıda bulunanlar.</p>
+
+<h2>5. Sizin başlattığınız paylaşımlar</h2>
+
+<ul>
+  <li><strong>GPX dışa aktarma:</strong> bir koşuyu GPX dosyası olarak paylaştığınızda dosya, rotanızı ve
+      zamanlarını içerir ve telefonun paylaşım menüsünden <strong>sizin seçtiğiniz</strong> uygulamaya
+      (örneğin Strava, Garmin Connect, e-posta) gider. O uygulama dosyayı kendi gizlilik politikasına göre işler.
+      Biz bu dosyayı görmeyiz.</li>
+  <li><strong>Sesli bildirimler:</strong> süre ve tempo, telefonunuzun metin okuma (text-to-speech) motoruyla
+      seslendirilir. Bu motor telefonunuzun ayarlarında seçili olandır (örneğin Google'ın konuşma hizmetleri) ve
+      kendi şartlarına tabidir.</li>
+  <li><strong>Telefon yedeklemesi:</strong> Android'in cihaz yedeklemesi açıksa, uygulama verileri Android'in kendi
+      yedeğine (Google hesabınıza) dahil edilebilir. Bunu Android ayarlarından siz yönetirsiniz.</li>
+</ul>
+
+<h2>6. Uygulamanın istediği izinler</h2>
+
+<table>
+  <tr><th>İzin</th><th>Kullanım amacı</th><th>Zorunlu mu?</th></tr>
+  <tr><td><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code></td><td>Sprint ve koşu sırasında GPS'ten konum ve hız alınması</td><td>Evet (konum olmadan ölçüm yapılamaz)</td></tr>
+  <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code></td><td>Ekran kapalıyken veya uygulama arka plandayken koşunun takibine devam edilmesi; bu sırada bildirim görünür</td><td>Uzun koşular için evet</td></tr>
+  <tr><td><code>POST_NOTIFICATIONS</code></td><td>Kilit ekranında ve bildirim panelinde koşu bilgisi ile Duraklat / Devam / Bitir düğmeleri</td><td>Hayır, ama önerilir</td></tr>
+  <tr><td><code>WAKE_LOCK</code></td><td>Koşu sırasında telefonun ölçümü durdurmaması</td><td>Evet</td></tr>
+  <tr><td><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td><td>Bazı telefonların (ör. Samsung) arka plandaki koşu takibini durdurmaması için pil kısıtlamasından muafiyet istenmesi</td><td>Hayır</td></tr>
+  <tr><td><code>INTERNET</code></td><td>Harita karolarının indirilmesi</td><td>Hayır (harita olmadan da ölçüm yapılır)</td></tr>
+</table>
+
+<h2>7. Kimlerle paylaşılıyor?</h2>
+
+<p>Kişisel verilerinizi satmıyoruz ve bizim elimize zaten kişisel veri geçmez. Uygulamanın kendisinin bağlandığı
+tek üçüncü taraf:</p>
+
+<table>
+  <tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
+  <tr>
+    <td><strong>OpenStreetMap Vakfı</strong> (OpenStreetMap Foundation)</td>
+    <td>Harita karolarının sunulması (bkz. Bölüm 4)</td>
+    <td>Birleşik Krallık ve vakfın sunucu altyapısı</td>
+  </tr>
+</table>
+
+<p>Sizin seçtiğiniz uygulamalara yaptığınız paylaşımlar (Bölüm 5) sizin kararınızla ve o uygulamaların
+şartlarıyla gerçekleşir.</p>
+
+<h2>8. Yurt dışına aktarım</h2>
+
+<p>Harita isteği sırasında IP adresiniz ve harita parçası koordinatları OpenStreetMap Vakfı'nın Türkiye dışındaki
+sunucularına ulaşır. Bu, KVKK m.9 anlamında yurt dışına aktarım sayılabilir. Haritayı açmayarak bu aktarımı
+önleyebilirsiniz.</p>
+
+<div class="todo">
+  <strong>Hukuki kontrol gerekiyor:</strong> KVKK'nın 2024 değişikliklerinden sonra yurt dışına aktarım
+  mekanizması bir hukukçuyla doğrulanmalıdır.
+</div>
+
+<h2>9. Saklama ve silme</h2>
+
+<ul>
+  <li><strong>Koşular</strong> — siz silene kadar telefonunuzda kalır. Geçmiş ekranında bir koşuyu kaydırarak
+      silebilirsiniz.</li>
+  <li><strong>Profil</strong> — Profil ekranından değiştirebilirsiniz.</li>
+  <li><strong>Tüm veriler</strong> — Uygulamayı kaldırdığınızda ya da Android ayarlarından "Verileri temizle"
+      dediğinizde tamamen silinir. Bizde kopyası yoktur; hesap olmadığı için ayrıca bir silme talebi gerekmez.</li>
+  <li><strong>OpenStreetMap kayıtları</strong> — OpenStreetMap Vakfı'nın saklama sürelerine tabidir.</li>
+</ul>
+
+<h2>10. Haklarınız (KVKK m.11 ve GDPR)</h2>
+
+<ul>
+  <li>Kişisel verinizin işlenip işlenmediğini öğrenme ve bilgi talep etme,</li>
+  <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+  <li>Aktarıldığı üçüncü kişileri bilme,</li>
+  <li>Düzeltilmesini, silinmesini ve bunların üçüncü kişilere bildirilmesini isteme,</li>
+  <li>Otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme,</li>
+  <li>Zararın giderilmesini talep etme,</li>
+  <li>(GDPR) denetim makamına şikâyet etme.</li>
+</ul>
+
+<p>Talepleriniz için <strong>[İLETİŞİM E-POSTASI]</strong> adresine yazın; en geç <strong>30 gün</strong> içinde
+yanıtlanır. Verileriniz telefonunuzda olduğu için çoğu talebi uygulamanın içinden kendiniz yerine getirebilirsiniz.</p>
+
+<h2>11. Çocuklar</h2>
+
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamayız. Avrupa Ekonomik Alanı
+ve Birleşik Krallık'ta 16 yaş altı kullanıcılar için ebeveyn/vasi onayı gerekir.</p>
+
+<h2>12. Değişiklikler</h2>
+
+<p>Bu politikayı güncelleyebiliriz. Sayfanın başındaki "son güncelleme" tarihi yürürlükteki sürümü gösterir.
+Yeni bir veri akışı eklenirse (örneğin hesap, bulut yedekleme, nabız bandı bağlantısı veya reklam) metin
+önceden güncellenir.</p>
+
+<h2>13. İletişim</h2>
+
+<p><strong>Ali Erkin Avcı (ARKINTECH)</strong><br>
+Fethiye / Muğla<br>
+E-posta: <strong>[İLETİŞİM E-POSTASI]</strong></p>
+
+<p>Başvurunuzun sonucundan memnun kalmazsanız Kişisel Verileri Koruma Kurumu'na şikâyette bulunma hakkınız saklıdır.</p>
+
+<footer>
+  <p><a href="index.html">← Tüm belgeler</a> · <a href="terms-of-service.html">Kullanım Şartları</a> ·
+     <a href="privacy-en.html">English</a></p>
+</footer>
+
+</div>
+</body>
+</html>
