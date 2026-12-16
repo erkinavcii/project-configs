@@ -10,12 +10,15 @@ yapabilmek için. Bu repo hiçbir kullanıcı verisi, kimlik bilgisi ya da
 telif hakkıyla korunan içerik taşımaz — yalnızca CSS seçici / uç nokta gibi
 yapılandırma metinleri.
 
-## Adres kuralı (2026-12-16)
+## Yasal unvan ve adres (2026-12-16)
 
-Yasal metinlerde sokak adresi yazılmaz; adres yerine yalnızca **Fethiye / Muğla**
-(İngilizcede *Fethiye / Muğla, Türkiye*), yetkili mahkeme olarak **Fethiye**
-kullanılır. Yasal unvan, ticari unvan kesinleşene kadar köşeli parantezli alan
-olarak kalır; marka adı **Archintech**.
+- **Veri sorumlusu / yasal unvan:** `Ali Erkin Avcı (ARKINTECH)` — vergi levhasındaki
+  ad soyad ve ticaret unvanı. Unvanın yazılışı değişirse tüm metinlerde tek komutla
+  değiştirilir: `grep -rl "(ARKINTECH)" --include=*.html . | xargs sed -i 's/(ARKINTECH)/(YENİ UNVAN)/g'`
+- **Marka:** Archintech (alan adı archintech.com.tr).
+- **Adres:** sokak adresi yazılmaz; yalnızca **Fethiye / Muğla** (İngilizcede
+  *Fethiye / Muğla, Türkiye*), yetkili mahkeme **Fethiye**. TC kimlik ve vergi
+  numarası da yazılmaz.
 
 ## Klasörler
 
@@ -51,7 +54,7 @@ olarak kalır; marka adı **Archintech**.
   - `delete-account.html` / `delete-account-en.html` — Hesap ve Veri Silme Talebi
 
   ⚠️ **Taslak.** Her sayfada bir TASLAK bandı ve köşeli parantezli
-  ([AD SOYAD / ŞİRKET UNVANI], [BURAYA_DESTEK_EPOSTASI] vb.) doldurulmamış
+  ([TARİH], [ANALYTICS SAKLAMA SÜRESİ] vb.) doldurulmamış
   alanlar var; hukuki inceleme yapılmadan gerçek yayın URL'si olarak
   kullanılmamalı.
 
@@ -75,8 +78,7 @@ olarak kalır; marka adı **Archintech**.
   Gizlilik metni, uygulamadaki sağlık verisi açık rıza akışını (kayıtta ayrı kutu,
   ilk girişte onay penceresi, Profil'den geri çekme) anlatıyor.
 
-  ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSUNUN
-  YASAL UNVANI]` alanları doldurulmadı ve hukuki inceleme
+  ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[İLETİŞİM E-POSTASI]` alanı doldurulmadı ve hukuki inceleme
   yapılmadı. Play Console'a girilmeden önce tamamlanmalı. Gizlilik metni,
   uygulamanın kullandığı Firebase Crashlytics çökme raporlarını da anlatıyor
   (2026-12-16). Dosya adlandırması ve "sayfa kendi kendine yeter (ortak
@@ -94,8 +96,7 @@ olarak kalır; marka adı **Archintech**.
     veri silme URL'si alanına bu sayfa verilir.
   - `index.html` — bu klasörün belge listesi
 
-  ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSU]`,
-  `[İLETİŞİM E-POSTASI]` alanları doldurulmadı ve hukuki
+  ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[İLETİŞİM E-POSTASI]` alanları doldurulmadı ve hukuki
   inceleme yapılmadı. Metin, uygulamanın planlanan veri akışını anlatır
   (rastgele cihaz kimliği + bildirim jetonu + eşleştirme tercihleri sunucuda,
   hassas tercihler yalnızca cihazda, AdMob + UMP izni, Cloudflare'de IP'siz
@@ -120,7 +121,7 @@ olarak kalır; marka adı **Archintech**.
   `.../terms-of-service.html`, `.../delete-account.html` (İngilizce/Urduca
   arayüzde `-en` sürümleri).
 
-  ⚠️ **Taslak.** `[YASAL UNVAN]`, `[İLETİŞİM E-POSTASI]`
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]`
   ve `[FIRESTORE BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
   Metin şu veri akışını anlatır: ibadet kayıtları ve özel profil yalnızca sahibine
   açık, diğer kullanıcılar yalnızca `public_profiles` özetini görür, "Yakındakiler"
@@ -152,7 +153,7 @@ olarak kalır; marka adı **Archintech**.
   yok. Site farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu
   klasördür; halfsies reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]` ve
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve
   `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
 
 - `DalgaSavunma/` — [TowerDefence](https://github.com/erkinavcii/TowerDefence)
@@ -174,7 +175,7 @@ olarak kalır; marka adı **Archintech**.
   (silme: oyunu kaldırmak; gizlilik metni Bölüm 8). Bu metinlerin tek kaynağı bu
   klasördür; TowerDefence reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]`
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]`
   alanları doldurulmadı, hukuki inceleme yapılmadı.
 
 - `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser) (uygulama adı: Blunderbook)
@@ -202,7 +203,7 @@ olarak kalır; marka adı **Archintech**.
   farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu klasördür;
   chessanalyser reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]`
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]`
   alanları doldurulmadı, hukuki inceleme yapılmadı (cayma hakkı istisnası ve yurt dışına
   aktarım notları sayfalarda).
 
