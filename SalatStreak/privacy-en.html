@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">SalatStreak · Arkintech</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <strong>15 December 2026</strong> · Effective: <strong>15 December 2026</strong></p>
+  <p class="meta">Last updated: <strong>16 December 2026</strong> · Effective: <strong>16 December 2026</strong></p>
   <p class="langbar"><span>Language:</span> <a href="privacy.html">Türkçe</a> · English</p>
 </header>
 
@@ -186,9 +186,12 @@ contact: <strong>[CONTACT E-MAIL]</strong>.</p>
 <h2>1. Personal data we process</h2>
 
 <p>The App contains <strong>no usage-analytics SDK</strong>. We process only the data the App needs to
-work. Versions that offer optional <strong>rewarded ads</strong> for streak recovery and
-<strong>in-app purchases</strong> also use Google AdMob and Google Play / App Store billing (last two
-rows below and Section 4).</p>
+work. Versions that offer <strong>ads</strong> and <strong>in-app purchases</strong> also use Google AdMob
+and Google Play / App Store billing (last two rows below and Section 4). In those versions a
+<strong>banner ad</strong> is shown at the bottom of the home and Records screens, a <strong>full-screen
+interstitial ad</strong> at most once a day when you open the weekly report, and an optional
+<strong>rewarded ad</strong> for streak recovery. With Pro, the one-time "Remove ads" purchase or ad-free
+time bought with points, no banner or interstitial ads are shown.</p>
 
 <table>
   <tr><th>Category</th><th>Data</th><th>Purpose</th></tr>
@@ -237,24 +240,24 @@ rows below and Section 4).</p>
   </tr>
   <tr>
     <td>On device only</td>
-    <td>Theme choice, onboarding state, last known location, scheduled notifications</td>
+    <td>Theme choice, onboarding state, last known location, scheduled notifications, the day the last interstitial ad was shown</td>
     <td>Stored on your device and <strong>not transferred</strong> to us</td>
   </tr>
   <tr>
-    <td>Advertising (only if you choose to watch an ad)</td>
+    <td>Advertising (in versions that show ads)</td>
     <td>Advertising ID (Android Advertising ID; on iOS the advertising identifier is not requested), IP
         address, device and app information, ad interactions, your ad consent choice. <strong>Google
         AdMob collects these directly from your device</strong>; we do not see them.</td>
-    <td>Showing the rewarded ad you start on the streak recovery screen, preventing ad fraud and, if you
-        consent, personalising ads</td>
+    <td>Showing and measuring banner and interstitial ads and the rewarded ad you start on the streak
+        recovery screen, preventing ad fraud and, if you consent, personalising ads</td>
   </tr>
   <tr>
     <td>Purchases</td>
     <td>The product you bought, the purchase/transaction ID from the store, subscription status and
-        expiry date. Card and payment details stay with Google Play / the App Store and
+        expiry date, your "Remove ads" status and the end date of ad-free time bought with points. Card and payment details stay with Google Play / the App Store and
         <strong>never reach us</strong>.</td>
     <td>Verifying a purchase with the store and crediting it to your account, preventing one purchase
-        from being used twice, tracking your Pro subscription period</td>
+        from being used twice, tracking your Pro subscription and ad-free period</td>
   </tr>
 </table>
 
@@ -299,7 +302,7 @@ recordings, background location, or your browsing history outside the App.</p>
   <tr><td><code>POST_NOTIFICATIONS</code></td><td>Adhan, pre-adhan, qada, Friday, suhoor/iftar and streak-danger reminders</td><td>No</td></tr>
   <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Delivering reminders at the exact prayer minute</td><td>No — if denied, reminders may arrive a few minutes late</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Restoring scheduled reminders after the device restarts</td><td>No</td></tr>
-  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Letting Google AdMob read the advertising ID for rewarded ads</td><td>No — you can delete or reset the advertising ID in Android settings</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Letting Google AdMob read the advertising ID for ads (banner, interstitial and rewarded)</td><td>No — you can delete or reset the advertising ID in Android settings</td></tr>
   <tr><td><code>com.android.vending.BILLING</code></td><td>In-app purchases through Google Play</td><td>No — used only when you buy something</td></tr>
   <tr><td>Motion and compass sensors (iOS: <em>Motion &amp; Fitness</em>)</td><td>Pointing the Qibla compass. Sensor data never leaves the device.</td><td>No — used only on the Qibla screen</td></tr>
 </table>
@@ -341,9 +344,9 @@ necessary:</p>
 <table>
   <tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr>
   <tr>
-    <td><strong>Google AdMob</strong> — Google Ireland Ltd. / Google LLC (only if you choose to watch an
-        ad)</td>
-    <td>Serving and measuring the rewarded ad; personalisation according to your consent. Google
+    <td><strong>Google AdMob</strong> — Google Ireland Ltd. / Google LLC (in versions that show
+        ads)</td>
+    <td>Serving and measuring banner, interstitial and rewarded ads; personalisation according to your consent. Google
         processes this data under its own policy:
         <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
     <td>Google infrastructure (incl. USA)</td>

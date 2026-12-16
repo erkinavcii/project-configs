@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">SalatStreak · Arkintech</p>
   <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-  <p class="meta">Son güncelleme: <strong>15 Aralık 2026</strong> · Yürürlük: <strong>15 Aralık 2026</strong></p>
+  <p class="meta">Son güncelleme: <strong>16 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
   <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
 </header>
 
@@ -186,9 +186,13 @@ iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
 <h2>1. İşlenen kişisel veriler</h2>
 
 <p>Uygulamada <strong>kullanım analizi (analytics) SDK'sı bulunmuyor</strong>. Yalnızca Uygulamanın
-çalışması için gereken verileri işliyoruz. Seri kurtarma için isteğe bağlı <strong>ödüllü reklam</strong>
-ve <strong>uygulama içi satın alma</strong> sunan sürümlerde bunlara ek olarak Google AdMob ve
-Google Play / App Store ödeme altyapısı kullanılır (aşağıdaki son iki satır ve Bölüm 4).</p>
+çalışması için gereken verileri işliyoruz. <strong>Reklam</strong> ve <strong>uygulama içi satın alma</strong>
+sunan sürümlerde bunlara ek olarak Google AdMob ve Google Play / App Store ödeme altyapısı kullanılır
+(aşağıdaki son iki satır ve Bölüm 4). Bu sürümlerde ana ekranın ve Rekorlar ekranının altında
+<strong>banner reklam</strong>, günde en fazla bir kez haftalık rapora girerken <strong>tam ekran geçiş
+reklamı</strong> ve seri kurtarma için isteğe bağlı <strong>ödüllü reklam</strong> gösterilir. Pro üyelikte,
+tek seferlik "Reklamları kaldır" satın alımında veya puanla alınan reklamsız sürede banner ve geçiş
+reklamı gösterilmez.</p>
 
 <table>
   <tr><th>Veri kategorisi</th><th>İşlenen veriler</th><th>İşlenme amacı</th></tr>
@@ -240,24 +244,24 @@ Google Play / App Store ödeme altyapısı kullanılır (aşağıdaki son iki sa
   </tr>
   <tr>
     <td>Yalnızca cihazda</td>
-    <td>Tema seçimi, tanıtım ekranı durumu, son bilinen konum, planlanmış bildirimler</td>
+    <td>Tema seçimi, tanıtım ekranı durumu, son bilinen konum, planlanmış bildirimler, son geçiş reklamının gösterildiği gün</td>
     <td>Cihazınızda saklanır, tarafımıza <strong>aktarılmaz</strong></td>
   </tr>
   <tr>
-    <td>Reklam (yalnızca reklam izlemeyi seçerseniz)</td>
+    <td>Reklam (reklam gösterilen sürümlerde)</td>
     <td>Reklam kimliği (Android Advertising ID; iOS'ta reklam kimliği istenmez), IP adresi, cihaz ve
         uygulama bilgisi, reklam etkileşimi, reklam onay tercihiniz. Bu verileri <strong>Google AdMob
         doğrudan cihazınızdan</strong> toplar; biz görmeyiz.</td>
-    <td>Seri kurtarma ekranında sizin başlattığınız ödüllü reklamın gösterilmesi, reklam sahtekârlığının
-        önlenmesi, onay verdiyseniz reklamın kişiselleştirilmesi</td>
+    <td>Banner ve geçiş reklamlarının ve seri kurtarma ekranında sizin başlattığınız ödüllü reklamın
+        gösterilip ölçülmesi, reklam sahtekârlığının önlenmesi, onay verdiyseniz reklamın kişiselleştirilmesi</td>
   </tr>
   <tr>
     <td>Satın alma</td>
     <td>Satın aldığınız ürün, mağazanın verdiği satın alma/işlem kimliği, abonelik bitiş tarihi ve
-        durumu. Kart veya ödeme bilgileriniz Google Play / App Store'da kalır, tarafımıza
+        durumu, "Reklamları kaldır" durumu ve puanla alınan reklamsız sürenin bitiş tarihi. Kart veya ödeme bilgileriniz Google Play / App Store'da kalır, tarafımıza
         <strong>gelmez</strong>.</td>
     <td>Satın alımın mağazayla doğrulanıp hesabınıza tanımlanması, aynı satın alımın iki kez
-        kullanılmasının önlenmesi, Pro aboneliğinin süresinin takibi</td>
+        kullanılmasının önlenmesi, Pro aboneliğinin ve reklamsız sürenin takibi</td>
   </tr>
 </table>
 
@@ -303,7 +307,7 @@ mikrofon kaydı, arka planda konum, Uygulama dışındaki gezinme geçmişiniz.<
   <tr><td><code>POST_NOTIFICATIONS</code></td><td>Ezan, ön hatırlatma, kaza, Cuma, sahur/iftar ve seri tehlike bildirimleri</td><td>Hayır</td></tr>
   <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Bildirimlerin vakit girdiği dakikada gelmesi</td><td>Hayır — reddederseniz bildirimler birkaç dakika gecikebilir</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Cihaz yeniden başladıktan sonra planlı bildirimlerin geri yüklenmesi</td><td>Hayır</td></tr>
-  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un ödüllü reklam için reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilir veya sıfırlayabilirsiniz</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un reklamlar (banner, geçiş ve ödüllü reklam) için reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilir veya sıfırlayabilirsiniz</td></tr>
   <tr><td><code>com.android.vending.BILLING</code></td><td>Google Play üzerinden uygulama içi satın alma</td><td>Hayır — yalnızca satın alma yaparken kullanılır</td></tr>
   <tr><td>Hareket ve pusula sensörleri (iOS: <em>Hareket ve Fitness</em>)</td><td>Kıble pusulasının yönü göstermesi. Sensör verisi cihazdan çıkmaz.</td><td>Hayır — yalnızca Kıble ekranında kullanılır</td></tr>
 </table>
@@ -344,9 +348,9 @@ paylaşılır:</p>
 <table>
   <tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
   <tr>
-    <td><strong>Google AdMob</strong> — Google Ireland Ltd. / Google LLC (yalnızca reklam izlemeyi
-        seçerseniz)</td>
-    <td>Ödüllü reklamın gösterilmesi ve ölçülmesi; onayınıza göre kişiselleştirme. Google bu verileri
+    <td><strong>Google AdMob</strong> — Google Ireland Ltd. / Google LLC (reklam gösterilen
+        sürümlerde)</td>
+    <td>Banner, geçiş ve ödüllü reklamların gösterilmesi ve ölçülmesi; onayınıza göre kişiselleştirme. Google bu verileri
         kendi politikası kapsamında işler: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></td>
     <td>Google altyapısı (ABD dahil)</td>
   </tr>
