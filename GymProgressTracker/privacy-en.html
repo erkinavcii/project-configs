@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Gym Progress Tracker</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <strong>30 July 2026</strong> · Effective: <strong>30 July 2026</strong></p>
+  <p class="meta">Last updated: <strong>16 December 2026</strong> · Effective: <strong>16 December 2026</strong></p>
   <p class="langbar"><span>Language:</span> English · <a href="privacy.html">Türkçe</a></p>
 </header>
 
@@ -184,8 +184,8 @@ at <strong>[CONTACT E-MAIL]</strong>.</p>
 
 <h2>1. Data we collect</h2>
 
-<p>We only collect data you enter yourself. The App has no advertising, no analytics SDK, and no
-tracking for marketing purposes.</p>
+<p>We only collect data you enter yourself, plus technical error reports when the App crashes. The
+App has no advertising, no usage-analytics SDK, and no tracking for marketing purposes.</p>
 
 <table>
   <tr><th>Category</th><th>Specific data</th><th>Why</th></tr>
@@ -214,6 +214,12 @@ tracking for marketing purposes.</p>
     <td>Technical</td>
     <td>Firebase authentication identifier (UID), account creation and last sign-in timestamps</td>
     <td>Authentication and abuse prevention</td>
+  </tr>
+  <tr>
+    <td>Crash reports</td>
+    <td>Crash and error details, device model, operating system and app version, Firebase's app
+        installation ID</td>
+    <td>Finding and fixing bugs (Firebase Crashlytics); not used for advertising or profiling</td>
   </tr>
   <tr>
     <td>On-device only</td>
@@ -297,6 +303,11 @@ only with the following processors and only to the extent necessary to run the A
     <td>European Union (Firestore region <code>eur3</code>: Belgium and the Netherlands)</td>
   </tr>
   <tr>
+    <td><strong>Firebase Crashlytics</strong> — Google LLC</td>
+    <td>A technical error report when the App crashes or hits an error</td>
+    <td>Google infrastructure (including the US)</td>
+  </tr>
+  <tr>
     <td><strong>YouTube</strong> (Google)</td>
     <td>Only if you play an embedded exercise video. YouTube then receives your IP address and may
         set cookies under its own policy.</td>
@@ -325,6 +336,7 @@ users in Türkiye, storage in the EU constitutes a transfer abroad under KVKK; s
       immediate and is initiated from within the App (Profile → Delete Account).</li>
   <li><strong>Backups</strong> — residual copies may persist in our provider's backups for a short
       period before being overwritten.</li>
+  <li><strong>Crash reports</strong> — kept by Firebase Crashlytics for 90 days.</li>
 </ul>
 
 <h2>7. Your rights</h2>

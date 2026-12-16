@@ -57,9 +57,10 @@
 <table>
   <tr><th>Veri</th><th>Ne zaman toplanır</th><th>Neden</th></tr>
   <tr><td>Ad, e-posta</td><td>Kayıt sırasında</td><td>Hesap oluşturma ve giriş</td></tr>
-  <tr><td>Yaş, kilo, cinsiyet</td><td>Kayıt sırasında</td><td>Çok yakında gelecek sağlık takibinde nabız eşiği hesabı için saklanır. <strong>Bu sürümde işlenmiyor.</strong></td></tr>
+  <tr><td>Yaş, kilo, cinsiyet</td><td>Kayıt sırasında veya profil düzenlemede (isteğe bağlı)</td><td>Çok yakında gelecek sağlık takibinde nabız eşiği hesabı için saklanır. <strong>Bu sürümde işlenmiyor.</strong></td></tr>
   <tr><td>Konum</td><td>Konum paylaşımı açıkken, uygulama kapalıyken dahil</td><td>Ailenin haritada görmesi, güvenli bölge bildirimleri</td></tr>
   <tr><td>Pil seviyesi, zil modu</td><td>Konum güncellemeleriyle birlikte</td><td>Ailenin ulaşılabilirliği görmesi, uzaktan ses açma</td></tr>
+  <tr><td>Cihaz ayar durumu</td><td>Uygulama açılışında ve arka plan kontrollerinde, yalnızca bir ayar değiştiğinde</td><td>Konum gelmediğinde aile üyelerinin nedenini görebilmesi (konum izni, kesin konum, GPS servisi, pil optimizasyonu muafiyeti, bildirim izni ve uygulama sürüm numarası)</td></tr>
   <tr><td>Nabız (sağlık verisi)</td><td><strong>Toplanmıyor.</strong> Sağlık takibi bu sürümde kapalıdır.</td><td>—</td></tr>
   <tr>
     <td>Uygulama içi olay kayıtları (log)</td>
@@ -81,12 +82,20 @@
       (örneğin hesap kimliği) içerebilir.
     </td>
   </tr>
+  <tr>
+    <td>Abonelik bilgisi</td>
+    <td>Premium satın alındığında ve ödeyen uygulamayı açtığında</td>
+    <td>
+      Ailenin Premium durumunu sürdürmek: kimin ödediği ve Premium'un bitiş tarihi aile
+      kaydında tutulur. Ödeme ve kart bilgileri Google Play'de işlenir, uygulamaya ulaşmaz.
+    </td>
+  </tr>
 </table>
 
 <h2>3. Verilerin paylaşıldığı taraflar</h2>
 <ul>
   <li><strong>Aile grubunuzdaki üyeler:</strong> konumunuz, pil ve zil durumunuz, oluşan uyarılar.</li>
-  <li><strong>Google (Firebase):</strong> veriler Google Firebase altyapısında saklanır ve işlenir (kimlik doğrulama, veritabanı, Firebase Crashlytics ile çökme raporlama).</li>
+  <li><strong>Google (Firebase):</strong> veriler Google Firebase altyapısında saklanır ve işlenir (kimlik doğrulama, veritabanı, Firebase Crashlytics ile çökme raporlama, Google Analytics for Firebase ile kullanım istatistikleri).</li>
   <li>
     <strong>OpenStreetMap (harita görüntüleri):</strong> Haritalar OpenStreetMap Foundation'ın
     sunucularından çekilir. Harita açıldığında, görüntülenen bölgenin karo (tile) koordinatları ile
@@ -122,11 +131,13 @@
     ağlarıyla paylaşılmayacaktır.</strong>
   </li>
   <li>
-    <strong>Analiz ve çökme raporlama:</strong> Uygulama, çökme raporları için Google'ın
-    Firebase Crashlytics hizmetini kullanır (bkz. Madde 2). Bu raporlar yalnızca hataları bulup
-    düzeltmek için kullanılır; reklam veya profil çıkarma amacıyla kullanılmaz ve satılmaz.
-    Mevcut sürümde uygulamada kullanım analizi (analytics) SDK'sı bulunmamaktadır; bu durum
-    değişirse politika güncellenecektir.
+    <strong>Kullanım istatistikleri ve hata raporları (Google Analytics for Firebase ve Firebase
+    Crashlytics):</strong> hangi ekranların kullanıldığı, uygulama içi adımlar (ör. Premium
+    sayfasının açılması), cihaz modeli, işletim sistemi ve uygulama sürümü, çökme ve hata
+    ayrıntıları, Firebase'in uygulama kurulum kimliği. Konumunuz, adınız, e-posta adresiniz ve aile
+    bilgileriniz gönderilmez; reklam kimliği toplanmaz ve veriler reklam veya profil çıkarma
+    amacıyla kullanılmaz, satılmaz. İkisini de Profil &gt; Veri paylaşımı bölümünden istediğiniz
+    zaman kapatabilirsiniz.
   </li>
 </ul>
 
@@ -163,7 +174,8 @@
 <ul>
   <li><strong>Konum geçmişi:</strong> 14 gün sonra otomatik silinir.</li>
   <li><strong>Anlık konum:</strong> yalnızca en son değer tutulur, yenisiyle değiştirilir.</li>
-  <li><strong>Haftalık raporlar ve uyarılar:</strong> hesap silinene kadar.</li>
+  <li><strong>Uyarılar (SOS, güvenli bölge, paylaşım başladı/durdu, aileden ayrılma):</strong> 30 gün sonra otomatik silinir.</li>
+  <li><strong>Haftalık raporlar:</strong> hesap silinene kadar.</li>
   <li><strong>Hesap bilgileri:</strong> hesap silinene kadar.</li>
   <li>
     <strong>Uygulama içi olay kayıtları (cihazda):</strong> 14 günden eski kayıtlar otomatik
@@ -176,6 +188,10 @@
   <li>
     <strong>Çökme raporları:</strong> Firebase Crashlytics tarafından 90 gün saklanır; bu sürenin
     sonunda Google sistemlerinden silinme süreci başlar.
+  </li>
+  <li>
+    <strong>Kullanım istatistikleri:</strong> Google Analytics'te [ANALYTICS SAKLAMA SÜRESİ] süreyle
+    saklanır, sonra otomatik silinir.
   </li>
 </ul>
 
@@ -191,10 +207,11 @@
 </ul>
 
 <h2>7. Çocukların verileri</h2>
-<div class="box draft">
-  <strong>[HUKUKÇU TARAFINDAN DOLDURULACAK]</strong> — Uygulama aile takibi amacıyla çocukların
-  konumunu işleyebilmektedir. Veli onayı mekanizması ve yaş sınırı bu bölümde tanımlanmalıdır.
-</div>
+<p>
+  FamilyPulse 18 yaş ve üzeri kullanıcılar (yetişkin aile bireyleri) için tasarlanmıştır ve
+  13 yaşın altındaki çocuklara yönelik değildir. 18 yaşından küçük bir aile bireyinin aile
+  grubuna katılması ve konumunu paylaşması, velisinin sorumluluğunda ve onayıyla olmalıdır.
+</p>
 
 <h2>8. Tıbbi feragatname</h2>
 <p>

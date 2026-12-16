@@ -58,9 +58,10 @@
 <table>
   <tr><th>Data</th><th>When it's collected</th><th>Why</th></tr>
   <tr><td>Name, email</td><td>At registration</td><td>Creating and signing in to your account</td></tr>
-  <tr><td>Age, weight, gender</td><td>At registration</td><td>Stored for the heart-rate threshold calculation of an upcoming health-tracking feature. <strong>Not processed in this version.</strong></td></tr>
+  <tr><td>Age, weight, gender</td><td>At registration or when editing profile (optional)</td><td>Stored for the heart-rate threshold calculation of an upcoming health-tracking feature. <strong>Not processed in this version.</strong></td></tr>
   <tr><td>Location</td><td>Whenever location sharing is on, including while the app is closed</td><td>Letting your family see you on the map, safe-zone notifications</td></tr>
   <tr><td>Battery level, ringer mode</td><td>Together with location updates</td><td>Letting your family see your reachability, remote audio unmute</td></tr>
+  <tr><td>Device settings status</td><td>On app open and background checks, only when a setting changes</td><td>Letting family members see why a phone cannot share location (location permission, precise location, GPS service, battery optimisation exemption, notifications permission, and app build number)</td></tr>
   <tr><td>Heart rate (health data)</td><td><strong>Not collected.</strong> Health tracking is disabled in this version.</td><td>—</td></tr>
   <tr>
     <td>In-app event logs</td>
@@ -82,12 +83,20 @@
       technical identifiers only (for example, an account ID).
     </td>
   </tr>
+  <tr>
+    <td>Subscription information</td>
+    <td>When Premium is bought, and when the payer opens the app</td>
+    <td>
+      To keep the family's Premium status: who paid and when Premium ends are stored on the
+      family record. Payment and card details are handled by Google Play and never reach the app.
+    </td>
+  </tr>
 </table>
 
 <h2>3. Who We Share Data With</h2>
 <ul>
   <li><strong>Members of your family group:</strong> your location, battery and ringer status, and any alerts generated.</li>
-  <li><strong>Google (Firebase):</strong> data is stored and processed on Google Firebase infrastructure (authentication, database, and crash reporting through Firebase Crashlytics).</li>
+  <li><strong>Google (Firebase):</strong> data is stored and processed on Google Firebase infrastructure (authentication, database, crash reporting through Firebase Crashlytics, and usage statistics through Google Analytics for Firebase).</li>
   <li>
     <strong>OpenStreetMap (map imagery):</strong> maps are fetched from the OpenStreetMap
     Foundation's servers. When a map is displayed, the tile coordinates of the area being viewed
@@ -122,10 +131,12 @@
     shared with ad networks unless you give separate, explicit consent.</strong>
   </li>
   <li>
-    <strong>Analytics and crash reporting:</strong> the app uses Google's Firebase Crashlytics
-    for crash reports (see Section 2). These reports are used only to find and fix bugs; they are
-    not used for advertising or profiling, and they are not sold. The current version contains no
-    usage-analytics SDK; this policy will be updated if that changes.
+    <strong>Usage statistics and error reports (Google Analytics for Firebase and Firebase
+    Crashlytics):</strong> which screens are used, in-app steps (e.g. opening the Premium page),
+    device model, operating system and app version, crash and error details, and Firebase's app
+    installation ID. Your location, name, e-mail address and family details are not sent; no
+    advertising ID is collected and the data is not used for advertising or profiling, and it is
+    not sold. You can turn either off at any time under Profile &gt; Data sharing.
   </li>
 </ul>
 
@@ -162,7 +173,8 @@
 <ul>
   <li><strong>Location history:</strong> automatically deleted after 14 days.</li>
   <li><strong>Live location:</strong> only the latest value is kept; each update replaces the previous one.</li>
-  <li><strong>Weekly reports and alerts:</strong> retained until your account is deleted.</li>
+  <li><strong>Alerts (SOS, safe zone, sharing started/stopped, member left):</strong> deleted automatically after 30 days.</li>
+  <li><strong>Weekly reports:</strong> retained until your account is deleted.</li>
   <li><strong>Account information:</strong> retained until your account is deleted.</li>
   <li>
     <strong>In-app event logs (on device):</strong> entries older than 14 days are deleted
@@ -176,6 +188,10 @@
   <li>
     <strong>Crash reports:</strong> kept by Firebase Crashlytics for 90 days, after which Google
     begins removing them from its systems.
+  </li>
+  <li>
+    <strong>Usage statistics:</strong> kept in Google Analytics for [ANALYTICS RETENTION PERIOD],
+    then deleted automatically.
   </li>
 </ul>
 
@@ -194,11 +210,12 @@
 </ul>
 
 <h2>7. Children's Data</h2>
-<div class="box draft">
-  <strong>[TO BE COMPLETED BY LEGAL COUNSEL]</strong> — The app can process the location of
-  children for family-tracking purposes. The parental/guardian consent mechanism and the
-  applicable age threshold must be defined in this section.
-</div>
+<p>
+  FamilyPulse is designed for users aged 18 and over (adult family members) and is not
+  directed at children under 13. A family member under 18 should join a family group and
+  share their location only under the responsibility and with the consent of their parent or
+  guardian.
+</p>
 
 <h2>8. Medical Disclaimer</h2>
 <p>

@@ -46,8 +46,13 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** Her sayfada bir TASLAK bandı ve köşeli parantezli
   ([AD SOYAD / ŞİRKET UNVANI], [BURAYA_DESTEK_EPOSTASI] vb.) doldurulmamış
   alanlar var; hukuki inceleme yapılmadan gerçek yayın URL'si olarak
-  kullanılmamalı. Kaynak, güncellenirken FamilyPulse reposundaki `docs/`
-  klasörüdür — değişiklik oradan yapılıp buraya yeniden kopyalanmalı.
+  kullanılmamalı.
+
+  **Kaynak burası (2026-12-16'dan beri).** Gizlilik metni, uygulamadaki Google
+  Analytics for Firebase'i (6 Aralık'ta eklendi, bkz. FamilyPulse `docs/ANALITIK.md`)
+  ve Crashlytics'i anlatıyor; Profil > Veri paylaşımı'ndan ikisi de kapatılabiliyor.
+  `[ANALYTICS SAKLAMA SÜRESİ]` alanı, Firebase konsolundaki Analytics saklama
+  ayarına göre doldurulmalı. FamilyPulse reposundaki `docs/` yalnızca eski kopya.
 
 - `GymProgressTracker/` — [gym_progress_tracker](https://github.com/erkinavcii/gym_progress_tracker)
   (antrenman ve streak takip uygulaması) için Google Play'in yayın öncesi
@@ -65,11 +70,11 @@ yapılandırma metinleri.
 
   ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSUNUN
   YASAL UNVANI]`, `[ADRES]`, `[ŞEHİR]` alanları doldurulmadı ve hukuki inceleme
-  yapılmadı. Play Console'a girilmeden önce tamamlanmalı. Kaynak, güncellenirken
-  gym_progress_tracker reposundaki `docs/site/` klasörüdür — değişiklik oradan
-  yapılıp buraya yeniden kopyalanmalı. Dosya adlandırması ve "sayfa kendi
-  kendine yeter (ortak `style.css` yok)" kuralı kaynakta da aynen uygulanıyor,
-  böylece kopyalama birebir; arada dönüştürme adımı yok.
+  yapılmadı. Play Console'a girilmeden önce tamamlanmalı. Gizlilik metni,
+  uygulamanın kullandığı Firebase Crashlytics çökme raporlarını da anlatıyor
+  (2026-12-16). Dosya adlandırması ve "sayfa kendi kendine yeter (ortak
+  `style.css` yok)" kuralı uygulama reposundaki kopyada da aynı, böylece
+  kopyalama birebir; arada dönüştürme adımı yok.
 
 - `AtamaRadari/` — Atama Radarı (kamu personeli ve akademik kadro ilanlarını
   bölüme/şehre göre bildiren uygulama) için Google Play / App Store'un yayın

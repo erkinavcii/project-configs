@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Gym Progress Tracker</p>
   <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-  <p class="meta">Son güncelleme: <strong>30 Temmuz 2026</strong> · Yürürlük: <strong>30 Temmuz 2026</strong></p>
+  <p class="meta">Son güncelleme: <strong>16 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
   <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
 </header>
 
@@ -184,8 +184,9 @@ iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
 
 <h2>1. İşlenen kişisel veriler</h2>
 
-<p>Yalnızca sizin girdiğiniz verileri topluyoruz. Uygulamada reklam, analitik SDK'sı veya pazarlama
-amaçlı izleme <strong>bulunmuyor</strong>.</p>
+<p>Yalnızca sizin girdiğiniz verileri ve uygulama çöktüğünde oluşan teknik hata raporlarını
+topluyoruz. Uygulamada reklam, kullanım analizi (analytics) SDK'sı veya pazarlama amaçlı izleme
+<strong>bulunmuyor</strong>.</p>
 
 <table>
   <tr><th>Veri kategorisi</th><th>İşlenen veriler</th><th>İşlenme amacı</th></tr>
@@ -214,6 +215,12 @@ amaçlı izleme <strong>bulunmuyor</strong>.</p>
     <td>Teknik</td>
     <td>Firebase kimlik doğrulama kimliği (UID), hesap oluşturma ve son giriş zamanları</td>
     <td>Kimlik doğrulama ve kötüye kullanımın önlenmesi</td>
+  </tr>
+  <tr>
+    <td>Çökme raporları</td>
+    <td>Çökme ve hata ayrıntıları, cihaz modeli, işletim sistemi ve uygulama sürümü, Firebase'in
+        uygulama kurulum kimliği</td>
+    <td>Hataları bulup düzeltmek (Firebase Crashlytics); reklam veya profil çıkarma için kullanılmaz</td>
   </tr>
   <tr>
     <td>Yalnızca cihazda</td>
@@ -297,6 +304,11 @@ hizmet sağlayıcılarla ve yalnızca Uygulamanın çalışması için gereken �
     <td>Avrupa Birliği (Firestore bölgesi <code>eur3</code>: Belçika ve Hollanda)</td>
   </tr>
   <tr>
+    <td><strong>Firebase Crashlytics</strong> — Google LLC</td>
+    <td>Uygulama çöktüğünde veya hata oluştuğunda teknik hata raporu</td>
+    <td>Google altyapısı (ABD dahil)</td>
+  </tr>
+  <tr>
     <td><strong>YouTube</strong> (Google)</td>
     <td>Yalnızca gömülü bir hareket videosunu oynattığınızda. Bu durumda YouTube IP adresinizi alır
         ve kendi politikası uyarınca çerez yerleştirebilir.</td>
@@ -334,6 +346,7 @@ için Avrupa Komisyonu'nun Standart Sözleşme Maddelerini uygular.</p>
       (Profil → Hesabı Sil).</li>
   <li><strong>Yedekler</strong> — hizmet sağlayıcımızın yedeklerinde kısa bir süre artık kopyalar
       kalabilir; bunlar rotasyonla üzerine yazılır.</li>
+  <li><strong>Çökme raporları</strong> — Firebase Crashlytics tarafından 90 gün saklanır.</li>
 </ul>
 
 <h2>7. KVKK m.11 kapsamındaki haklarınız</h2>
