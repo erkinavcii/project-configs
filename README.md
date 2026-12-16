@@ -10,6 +10,13 @@ yapabilmek için. Bu repo hiçbir kullanıcı verisi, kimlik bilgisi ya da
 telif hakkıyla korunan içerik taşımaz — yalnızca CSS seçici / uç nokta gibi
 yapılandırma metinleri.
 
+## Adres kuralı (2026-12-16)
+
+Yasal metinlerde sokak adresi yazılmaz; adres yerine yalnızca **Fethiye / Muğla**
+(İngilizcede *Fethiye / Muğla, Türkiye*), yetkili mahkeme olarak **Fethiye**
+kullanılır. Yasal unvan, ticari unvan kesinleşene kadar köşeli parantezli alan
+olarak kalır; marka adı **Archintech**.
+
 ## Klasörler
 
 - `Eksim/selectors.json` — [Eksim](https://github.com/erkinavcii/Eksim)
@@ -69,7 +76,7 @@ yapılandırma metinleri.
   ilk girişte onay penceresi, Profil'den geri çekme) anlatıyor.
 
   ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSUNUN
-  YASAL UNVANI]`, `[ADRES]`, `[ŞEHİR]` alanları doldurulmadı ve hukuki inceleme
+  YASAL UNVANI]` alanları doldurulmadı ve hukuki inceleme
   yapılmadı. Play Console'a girilmeden önce tamamlanmalı. Gizlilik metni,
   uygulamanın kullandığı Firebase Crashlytics çökme raporlarını da anlatıyor
   (2026-12-16). Dosya adlandırması ve "sayfa kendi kendine yeter (ortak
@@ -88,7 +95,7 @@ yapılandırma metinleri.
   - `index.html` — bu klasörün belge listesi
 
   ⚠️ **Taslak.** Her sayfanın başında TASLAK bandı var; `[VERİ SORUMLUSU]`,
-  `[İLETİŞİM E-POSTASI]`, `[ADRES]`, `[ŞEHİR]` alanları doldurulmadı ve hukuki
+  `[İLETİŞİM E-POSTASI]` alanları doldurulmadı ve hukuki
   inceleme yapılmadı. Metin, uygulamanın planlanan veri akışını anlatır
   (rastgele cihaz kimliği + bildirim jetonu + eşleştirme tercihleri sunucuda,
   hassas tercihler yalnızca cihazda, AdMob + UMP izni, Cloudflare'de IP'siz
@@ -113,7 +120,7 @@ yapılandırma metinleri.
   `.../terms-of-service.html`, `.../delete-account.html` (İngilizce/Urduca
   arayüzde `-en` sürümleri).
 
-  ⚠️ **Taslak.** `[YASAL UNVAN]`, `[ADRES]`, `[İLETİŞİM E-POSTASI]`, `[ŞEHİR]`
+  ⚠️ **Taslak.** `[YASAL UNVAN]`, `[İLETİŞİM E-POSTASI]`
   ve `[FIRESTORE BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
   Metin şu veri akışını anlatır: ibadet kayıtları ve özel profil yalnızca sahibine
   açık, diğer kullanıcılar yalnızca `public_profiles` özetini görür, "Yakındakiler"
@@ -145,7 +152,7 @@ yapılandırma metinleri.
   yok. Site farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu
   klasördür; halfsies reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[İLETİŞİM E-POSTASI]`, `[ŞEHİR]` ve
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]` ve
   `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
 
 - `DalgaSavunma/` — [TowerDefence](https://github.com/erkinavcii/TowerDefence)
@@ -167,7 +174,7 @@ yapılandırma metinleri.
   (silme: oyunu kaldırmak; gizlilik metni Bölüm 8). Bu metinlerin tek kaynağı bu
   klasördür; TowerDefence reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[ŞEHİR]`, `[İLETİŞİM E-POSTASI]`
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]`
   alanları doldurulmadı, hukuki inceleme yapılmadı.
 
 - `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser) (uygulama adı: Blunderbook)
@@ -195,7 +202,7 @@ yapılandırma metinleri.
   farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu klasördür;
   chessanalyser reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[ŞEHİR]`, `[İLETİŞİM E-POSTASI]`
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]`
   alanları doldurulmadı, hukuki inceleme yapılmadı (cayma hakkı istisnası ve yurt dışına
   aktarım notları sayfalarda).
 
