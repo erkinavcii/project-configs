@@ -15,7 +15,7 @@ yapılandırma metinleri.
 - **Veri sorumlusu / yasal unvan:** `Ali Erkin Avcı (ARKINTECH)` — vergi levhasındaki
   ad soyad ve ticaret unvanı. Unvanın yazılışı değişirse tüm metinlerde tek komutla
   değiştirilir: `grep -rl "(ARKINTECH)" --include=*.html . | xargs sed -i 's/(ARKINTECH)/(YENİ UNVAN)/g'`
-- **Marka:** Arkintech (alan adı archintech.com.tr).
+- **Marka:** Arkintech (alan adı arkintech.com.tr; archintech.com.tr oraya yönlenir).
 - **Adres:** sokak adresi yazılmaz; yalnızca **Fethiye / Muğla** (İngilizcede
   *Fethiye / Muğla, Türkiye*), yetkili mahkeme **Fethiye**. TC kimlik ve vergi
   numarası da yazılmaz.
