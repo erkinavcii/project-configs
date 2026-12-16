@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Dalga Savunma</p>
   <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-  <p class="meta">Son güncelleme: <strong>15 Aralık 2026</strong> · Yürürlük: <strong>15 Aralık 2026</strong></p>
+  <p class="meta">Son güncelleme: <strong>16 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
   <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
 </header>
 
@@ -170,7 +170,7 @@ footer {
 </div>
 
 <div class="todo">
-  <strong>Yayınlamadan önce doldurulacak:</strong> <code>[İLETİŞİM E-POSTASI]</code>.
+  <strong>Yayınlamadan önce doldurulacak:</strong> <code>[İLETİŞİM E-POSTASI]</code>, <code>[ANALYTICS SAKLAMA SÜRESİ]</code>.
   AdMob hesabı açıldığında Google'ın onay mesajı (UMP) yayınlanmış olmalıdır.
 </div>
 
@@ -188,7 +188,10 @@ iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
   <li>Oyun ilerlemeniz (en iyi skor, parçalar, beceriler, ayarlar) <strong>yalnızca cihazınızda</strong>
       saklanır; bizim sunucumuz yoktur ve bu verileri görmeyiz.</li>
   <li>Oyunda <strong>reklam vardır</strong> (Google AdMob). Reklam verilerini Google doğrudan cihazınızdan toplar.</li>
-  <li>Kullanım analizi (analytics) veya çökme raporlama SDK'sı yoktur.</li>
+  <li>İlk açılışta size sorarız: <strong>izin verirseniz</strong> oyunun nerede zorlaştığını görmek için oynanış
+      istatistiği (Unity Analytics) gönderilir. İzin vermezseniz hiçbir istatistik gönderilmez. Kararınızı
+      Duraklat → <em>Stats</em> ile değiştirebilirsiniz.</li>
+  <li>Çökme raporlama SDK'sı yoktur.</li>
 </ul>
 
 <h2>2. İşlenen veriler</h2>
@@ -207,6 +210,15 @@ iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
     <td>Google AdMob bunları <strong>doğrudan cihazınızdan</strong> toplar; biz görmeyiz.</td>
     <td>Reklamların gösterilmesi ve ölçülmesi, reklam sahtekârlığının önlenmesi, onay verdiyseniz reklamın
         kişiselleştirilmesi</td>
+  </tr>
+  <tr>
+    <td>Oynanış istatistiği (yalnızca izin verirseniz): oturum süresi, açık olan ekran, ulaşılan dalga ve
+        ilerleme adımları, tur sonucu (dalga, skor, süre), reklamın açılıp kapanması ve reklamdan sonra oyunun
+        ne zaman kapatıldığı; Unity'nin oluşturduğu rastgele kurulum kimliği, cihaz modeli, işletim sistemi,
+        dil, oyun sürümü ve IP adresinden çıkarılan ülke</td>
+    <td>Unity Analytics'e gönderilir. Biz Unity panelinde <strong>rastgele kimliklerle ve toplu olarak</strong>
+        görürüz; adınız veya iletişim bilginiz yoktur.</td>
+    <td>Oyuncuların nerede takıldığını ve neden bıraktığını görüp oyunu iyileştirmek</td>
   </tr>
   <tr>
     <td>Yerel ağda birlikte oyun (co-op): cihazın yerel ağ adresi ve oyun durumu</td>
@@ -231,28 +243,39 @@ dosyalar, oyun dışındaki gezinme geçmişiniz.</p>
   <li>Birlikte (co-op) oyunda reklam gösterilmez.</li>
 </ul>
 
-<h2>4. İşlemenin hukuki sebebi</h2>
+<h2>4. Oynanış istatistiği</h2>
+
+<ul>
+  <li>Oyun ilk açıldığında <strong>"Help us improve the game"</strong> penceresi çıkar. "Allow" derseniz
+      istatistik gönderilir; "No thanks" derseniz hiçbir şey gönderilmez ve o ana kadar cihazda bekleyen
+      olaylar silinir.</li>
+  <li>Kararınızı oyunda Duraklat → <em>Stats</em> düğmesiyle her zaman değiştirebilirsiniz. İzni kapattığınızda
+      gönderim durur ve Unity'den bu cihaza ait istatistiklerin silinmesi istenir.</li>
+  <li>İstatistik reklam kişiselleştirmesi için kullanılmaz ve satılmaz.</li>
+</ul>
+
+<h2>5. İşlemenin hukuki sebebi</h2>
 
 <ul>
   <li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — oyunun çalışması, cihazdaki ilerleme kaydı.</li>
   <li><strong>Açık rıza / onay</strong> (KVKK m.5/1, GDPR m.6/1-a) — AEA, Birleşik Krallık ve İsviçre'de
-      kişiselleştirilmiş reklam ve reklam amaçlı cihaz erişimi.</li>
+      kişiselleştirilmiş reklam ve reklam amaçlı cihaz erişimi; her ülkede oynanış istatistiği.</li>
   <li><strong>Meşru menfaat</strong> (KVKK m.5/2-f, GDPR m.6/1-f) — kişiselleştirilmemiş reklam gösterimi,
       reklam sahtekârlığının önlenmesi ve reklam ölçümü.</li>
 </ul>
 
-<h2>5. Oyunun istediği izinler</h2>
+<h2>6. Oyunun istediği izinler</h2>
 
 <table>
   <tr><th>İzin</th><th>Kullanım amacı</th><th>Zorunlu mu?</th></tr>
-  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Reklamların yüklenmesi; yerel ağda birlikte oyun</td><td>Evet (oyun internetsiz de oynanır, yalnız reklam gelmez)</td></tr>
+  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Reklamların yüklenmesi; izin verdiyseniz oynanış istatistiğinin gönderilmesi; yerel ağda birlikte oyun</td><td>Evet (oyun internetsiz de oynanır, yalnız reklam gelmez)</td></tr>
   <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilirsiniz</td></tr>
   <tr><td><code>VIBRATE</code></td><td>Dokunma titreşimi (ayarlardan kapatılabilir)</td><td>Hayır</td></tr>
 </table>
 
-<h2>6. Kimlerle paylaşılıyor?</h2>
+<h2>7. Kimlerle paylaşılıyor?</h2>
 
-<p>Kişisel verilerinizi satmıyoruz. Bizim elimize zaten kişisel veri geçmez. Reklam verileri yalnızca:</p>
+<p>Kişisel verilerinizi satmıyoruz. Veriler yalnızca şu alıcılara gider:</p>
 
 <table>
   <tr><th>Alıcı</th><th>Amaç</th><th>Konum</th></tr>
@@ -264,32 +287,42 @@ dosyalar, oyun dışındaki gezinme geçmişiniz.</p>
     <td>Google altyapısı (ABD dahil)</td>
   </tr>
   <tr>
+    <td><strong>Unity Analytics</strong> (Unity Gaming Services) — Unity Technologies</td>
+    <td>Yalnızca izin verdiyseniz oynanış istatistiğinin toplanması ve bize panelde gösterilmesi. Unity bu verileri
+        kendi politikası kapsamında işler:
+        <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></td>
+    <td>Unity altyapısı (ABD dahil)</td>
+  </tr>
+  <tr>
     <td><strong>Google Play</strong> (Google Commerce Ltd.) — yalnızca ileride uygulama içi satın alma eklenirse</td>
     <td>Ödemenin alınması. Kart bilgileriniz Google Play'de kalır, bize gelmez.</td>
     <td>Google altyapısı</td>
   </tr>
 </table>
 
-<h2>7. Yurt dışına aktarım</h2>
+<h2>8. Yurt dışına aktarım</h2>
 
-<p>Google AdMob reklam verilerini ABD dahil küresel altyapısında işler. Bu, KVKK m.9 anlamında yurt dışına
-aktarım sayılabilir. Google, AB dışındaki işlemeler için Avrupa Komisyonu'nun Standart Sözleşme Maddelerini uygular.</p>
+<p>Google AdMob reklam verilerini, Unity Analytics de (izin verdiyseniz) oynanış istatistiğini ABD dahil küresel
+altyapısında işler. Bu, KVKK m.9 anlamında yurt dışına aktarım sayılabilir. Her iki şirket de AB dışındaki
+işlemeler için Avrupa Komisyonu'nun Standart Sözleşme Maddelerini uygular.</p>
 
 <div class="todo">
   <strong>Hukuki kontrol gerekiyor:</strong> KVKK'nın 2024 değişikliklerinden sonra yurt dışına aktarım
   mekanizması (standart sözleşme bildirimi vb.) bir hukukçuyla doğrulanmalıdır.
 </div>
 
-<h2>8. Saklama ve silme</h2>
+<h2>9. Saklama ve silme</h2>
 
 <ul>
   <li><strong>Cihazdaki ilerleme</strong> — siz silene kadar cihazınızda kalır. Oyunu kaldırdığınızda ya da
       Android ayarlarından "Verileri temizle" dediğinizde tamamen silinir. Bizde kopyası yoktur.</li>
   <li><strong>Reklam verileri</strong> — Google'ın saklama sürelerine tabidir. Reklam kimliğinizi sıfırlayarak
       ilişkiyi kesebilirsiniz.</li>
+  <li><strong>Oynanış istatistiği</strong> — Unity'de <strong>[ANALYTICS SAKLAMA SÜRESİ]</strong> saklanır.
+      Duraklat → <em>Stats</em> ile izni kapattığınızda Unity'den bu cihaza ait verilerin silinmesi istenir.</li>
 </ul>
 
-<h2>9. Haklarınız (KVKK m.11 ve GDPR)</h2>
+<h2>10. Haklarınız (KVKK m.11 ve GDPR)</h2>
 
 <ul>
   <li>Kişisel verinizin işlenip işlenmediğini öğrenme ve bilgi talep etme,</li>
@@ -298,23 +331,23 @@ aktarım sayılabilir. Google, AB dışındaki işlemeler için Avrupa Komisyonu
   <li>Düzeltilmesini, silinmesini ve bunların üçüncü kişilere bildirilmesini isteme,</li>
   <li>Otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme,</li>
   <li>Zararın giderilmesini talep etme,</li>
-  <li>(GDPR) onayınızı geri çekme ve denetim makamına şikâyet etme.</li>
+  <li>(GDPR) onayınızı geri çekme (reklam: Duraklat → <em>Ad privacy</em>, istatistik: Duraklat → <em>Stats</em>) ve denetim makamına şikâyet etme.</li>
 </ul>
 
 <p>Talepleriniz için <strong>[İLETİŞİM E-POSTASI]</strong> adresine yazın; en geç <strong>30 gün</strong> içinde
 yanıtlanır. Google'ın elindeki reklam verileri için Google'a da başvurabilirsiniz.</p>
 
-<h2>10. Çocuklar</h2>
+<h2>11. Çocuklar</h2>
 
 <p>Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamayız. Avrupa Ekonomik Alanı
 ve Birleşik Krallık'ta 16 yaş altı kullanıcılar için ebeveyn/vasi onayı gerekir.</p>
 
-<h2>11. Değişiklikler</h2>
+<h2>12. Değişiklikler</h2>
 
 <p>Bu politikayı güncelleyebiliriz. Sayfanın başındaki "son güncelleme" tarihi yürürlükteki sürümü gösterir.
 Yeni bir veri akışı eklenirse (örneğin uygulama içi satın alma veya çevrimiçi skor tablosu) metin önceden güncellenir.</p>
 
-<h2>12. İletişim</h2>
+<h2>13. İletişim</h2>
 
 <p><strong>Ali Erkin Avcı (ARKINTECH)</strong><br>
 Fethiye / Muğla<br>

@@ -168,15 +168,16 @@ yapılandırma metinleri.
   `https://erkinavcii.github.io/project-configs/DalgaSavunma/privacy.html`
 
   Metin şu veri akışını anlatır: hesap yok, ilerleme yalnızca cihazda (sunucu yok),
-  analitik ve çökme raporu yok; Google AdMob reklamları (oyuncunun seçtiği ödüllü
+  çökme raporu yok; oyuncu ilk açılışta izin verirse Unity Analytics'e oynanış istatistiği
+  (izin Duraklat → Stats ile kapanır, kapatınca Unity'den silme istenir; Bölüm 4); Google AdMob reklamları (oyuncunun seçtiği ödüllü
   reklam + tur sonunda seyrek geçiş reklamı, AEA/UK/CH'de UMP onayı, oyundan
   Duraklat → Ad privacy ile değiştirilir); yerel ağda co-op. Uygulama içi satın alma
   eklenirse metin güncellenmeli. Hesap olmadığı için ayrı veri silme sayfası yok
-  (silme: oyunu kaldırmak; gizlilik metni Bölüm 8). Bu metinlerin tek kaynağı bu
+  (silme: oyunu kaldırmak; gizlilik metni Bölüm 9). Bu metinlerin tek kaynağı bu
   klasördür; TowerDefence reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]`
-  alanları doldurulmadı, hukuki inceleme yapılmadı.
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve `[ANALYTICS SAKLAMA SÜRESİ]` (Unity panelindeki
+  saklama ayarına göre) alanları doldurulmadı, hukuki inceleme yapılmadı.
 
 - `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser) (uygulama adı: Blunderbook)
   (telefonda yerel motorla sınırsız maç analizi yapan satranç uygulaması) için

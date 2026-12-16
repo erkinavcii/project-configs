@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Wave Defense (Dalga Savunma)</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <strong>December 15, 2026</strong> · Effective: <strong>December 15, 2026</strong></p>
+  <p class="meta">Last updated: <strong>December 16, 2026</strong> · Effective: <strong>December 16, 2026</strong></p>
   <p class="langbar"><span>Language:</span> <a href="privacy.html">Türkçe</a> · English</p>
 </header>
 
@@ -170,7 +170,7 @@ footer {
 </div>
 
 <div class="todo">
-  <strong>To fill in before publishing:</strong> <code>[CONTACT EMAIL]</code>.
+  <strong>To fill in before publishing:</strong> <code>[CONTACT EMAIL]</code>, <code>[ANALYTICS RETENTION PERIOD]</code>.
 </div>
 
 <p>This policy explains what personal data the <strong>Wave Defense (Dalga Savunma)</strong> mobile game ("Game")
@@ -187,7 +187,10 @@ contact: <strong>[CONTACT EMAIL]</strong>.</p>
   <li>Your progress (best score, shards, skills, settings) is stored <strong>only on your device</strong>. We have no
       server and never see it.</li>
   <li>The Game <strong>shows ads</strong> (Google AdMob). Google collects ad data directly from your device.</li>
-  <li>There is no analytics or crash-reporting SDK.</li>
+  <li>We ask you on first launch: <strong>if you allow it</strong>, gameplay statistics (Unity Analytics) are sent
+      so we can see where the Game gets too hard. If you don't, no statistics are sent. You can change your
+      choice via Pause → <em>Stats</em>.</li>
+  <li>There is no crash-reporting SDK.</li>
 </ul>
 
 <h2>2. Data processed</h2>
@@ -205,6 +208,15 @@ contact: <strong>[CONTACT EMAIL]</strong>.</p>
         ad interactions (impressions, clicks), your ad consent choice</td>
     <td>Collected by Google AdMob <strong>directly from your device</strong>; we don't see it.</td>
     <td>Serving and measuring ads, preventing ad fraud, personalising ads if you consent</td>
+  </tr>
+  <tr>
+    <td>Gameplay statistics (only if you allow them): session length, the screen that was open, waves reached
+        and progress steps, run results (wave, score, length), ads opening and closing and when the Game was
+        closed after an ad; a random installation ID created by Unity, device model, operating system,
+        language, game version and the country derived from your IP address</td>
+    <td>Sent to Unity Analytics. We see it in Unity's dashboard <strong>under random IDs and in aggregate</strong>;
+        it contains no name or contact details.</td>
+    <td>Seeing where players get stuck or stop, so we can improve the Game</td>
   </tr>
   <tr>
     <td>Local co-op: the device's local network address and game state</td>
@@ -229,26 +241,36 @@ browsing history outside the Game.</p>
   <li>No ads are shown in co-op games.</li>
 </ul>
 
-<h2>4. Legal basis</h2>
+<h2>4. Gameplay statistics</h2>
+
+<ul>
+  <li>On first launch the Game shows a <strong>"Help us improve the game"</strong> window. "Allow" turns
+      statistics on; "No thanks" sends nothing and deletes any events waiting on the device.</li>
+  <li>You can change your choice any time in the Game via Pause → <em>Stats</em>. Turning it off stops sending
+      and asks Unity to delete the statistics for this device.</li>
+  <li>Statistics are not used to personalise ads and are never sold.</li>
+</ul>
+
+<h2>5. Legal basis</h2>
 
 <ul>
   <li><strong>Performance of a contract</strong> (GDPR Art. 6(1)(b), KVKK Art. 5(2)(c)) — running the Game and storing progress on your device.</li>
-  <li><strong>Consent</strong> (GDPR Art. 6(1)(a), KVKK Art. 5(1)) — personalised ads and device access for advertising in the EEA, UK and Switzerland.</li>
+  <li><strong>Consent</strong> (GDPR Art. 6(1)(a), KVKK Art. 5(1)) — personalised ads and device access for advertising in the EEA, UK and Switzerland; gameplay statistics in every country.</li>
   <li><strong>Legitimate interests</strong> (GDPR Art. 6(1)(f), KVKK Art. 5(2)(f)) — non-personalised ads, ad-fraud prevention and ad measurement.</li>
 </ul>
 
-<h2>5. Permissions</h2>
+<h2>6. Permissions</h2>
 
 <table>
   <tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr>
-  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Loading ads; local co-op</td><td>Yes (the Game plays offline too, just without ads)</td></tr>
+  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Loading ads; sending gameplay statistics if you allowed them; local co-op</td><td>Yes (the Game plays offline too, just without ads)</td></tr>
   <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Letting Google AdMob read the advertising ID</td><td>No — you can delete the advertising ID in Android settings</td></tr>
   <tr><td><code>VIBRATE</code></td><td>Haptic feedback (can be turned off in settings)</td><td>No</td></tr>
 </table>
 
-<h2>6. Who data is shared with</h2>
+<h2>7. Who data is shared with</h2>
 
-<p>We don't sell personal data, and no personal data reaches us in the first place. Ad data goes only to:</p>
+<p>We don't sell personal data. Data goes only to:</p>
 
 <table>
   <tr><th>Recipient</th><th>Purpose</th><th>Location</th></tr>
@@ -259,43 +281,53 @@ browsing history outside the Game.</p>
     <td>Google infrastructure (including the US)</td>
   </tr>
   <tr>
+    <td><strong>Unity Analytics</strong> (Unity Gaming Services) — Unity Technologies</td>
+    <td>Collecting gameplay statistics, only if you allowed them, and showing them to us in a dashboard. Unity
+        processes this data under its own policy:
+        <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></td>
+    <td>Unity infrastructure (including the US)</td>
+  </tr>
+  <tr>
     <td><strong>Google Play</strong> (Google Commerce Ltd.) — only if in-app purchases are added later</td>
     <td>Taking payment. Your card details stay with Google Play and never reach us.</td>
     <td>Google infrastructure</td>
   </tr>
 </table>
 
-<h2>7. International transfers</h2>
+<h2>8. International transfers</h2>
 
-<p>Google AdMob processes ad data on its global infrastructure, including in the US. Google applies the European
-Commission's Standard Contractual Clauses for processing outside the EU.</p>
+<p>Google AdMob processes ad data, and Unity Analytics processes gameplay statistics (if you allowed them), on their
+global infrastructure, including in the US. Both apply the European Commission's Standard Contractual Clauses for
+processing outside the EU.</p>
 
-<h2>8. Retention and deletion</h2>
+<h2>9. Retention and deletion</h2>
 
 <ul>
   <li><strong>Progress on your device</strong> — stays until you remove it. Uninstalling the Game or using
       "Clear data" in Android settings deletes it completely. We hold no copy.</li>
   <li><strong>Ad data</strong> — subject to Google's retention periods. Resetting your advertising ID breaks the link.</li>
+  <li><strong>Gameplay statistics</strong> — kept by Unity for <strong>[ANALYTICS RETENTION PERIOD]</strong>. Turning
+      them off via Pause → <em>Stats</em> asks Unity to delete the data for this device.</li>
 </ul>
 
-<h2>9. Your rights</h2>
+<h2>10. Your rights</h2>
 
 <p>You have the right to access, rectify and erase your data, to object, to withdraw consent at any time
-(Pause → <em>Ad privacy</em>), and to complain to a supervisory authority (in Turkey, the Personal Data Protection
+(ads: Pause → <em>Ad privacy</em>, statistics: Pause → <em>Stats</em>), and to complain to a supervisory authority (in Turkey, the Personal Data Protection
 Authority). Write to <strong>[CONTACT EMAIL]</strong>; we reply within <strong>30 days</strong>. For ad data held by
 Google you can also contact Google.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 
 <p>The Game is not directed at children under 13 and we do not knowingly collect their data. In the EEA and the UK,
 users under 16 need a parent's or guardian's consent.</p>
 
-<h2>11. Changes</h2>
+<h2>12. Changes</h2>
 
 <p>We may update this policy; the "last updated" date shows the version in force. If a new data flow is added
 (for example in-app purchases or an online leaderboard) this text will be updated beforehand.</p>
 
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 
 <p><strong>Ali Erkin Avcı (ARKINTECH)</strong><br>
 Fethiye / Muğla, Türkiye<br>
