@@ -179,6 +179,24 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve `[ANALYTICS SAKLAMA SÜRESİ]` (Unity panelindeki
   saklama ayarına göre) alanları doldurulmadı, hukuki inceleme yapılmadı.
 
+- `FishermanShop/` — [fishermanshop](https://github.com/erkinavcii/fishermanshop)
+  (Fisherman Shop, dikey ekran Unity balıkçı dükkânı oyunu) için gizlilik metni. Türkçe +
+  İngilizce, karşılıklı dil geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `index.html` — bu klasörün belge listesi
+
+  Play Console'a verilecek gizlilik politikası URL'si:
+  `https://erkinavcii.github.io/project-configs/FishermanShop/privacy.html`
+
+  Metin şu veri akışını anlatır: hesap yok, ilerleme yalnızca cihazda, reklam ve satın alma
+  henüz yok; oyuncu ilk açılışta izin verirse Unity Analytics'e oynanış istatistiği (menüdeki
+  "İstatistik" düğmesiyle kapanır, kapatınca Unity'den silme istenir); Google Play'in uygulama
+  içi değerlendirme penceresi. Reklam veya satın alma eklenince metin güncellenmeli.
+  Kullanım şartları henüz yok.
+
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve `[ANALYTICS SAKLAMA SÜRESİ]` alanları doldurulmadı,
+  hukuki inceleme yapılmadı.
+
 - `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser) (uygulama adı: Blunderbook)
   (telefonda yerel motorla sınırsız maç analizi yapan satranç uygulaması) için
   Google Play / App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe +
