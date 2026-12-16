@@ -15,7 +15,7 @@ yapılandırma metinleri.
 - **Veri sorumlusu / yasal unvan:** `Ali Erkin Avcı (ARKINTECH)` — vergi levhasındaki
   ad soyad ve ticaret unvanı. Unvanın yazılışı değişirse tüm metinlerde tek komutla
   değiştirilir: `grep -rl "(ARKINTECH)" --include=*.html . | xargs sed -i 's/(ARKINTECH)/(YENİ UNVAN)/g'`
-- **Marka:** Archintech (alan adı archintech.com.tr).
+- **Marka:** Arkintech (alan adı archintech.com.tr).
 - **Adres:** sokak adresi yazılmaz; yalnızca **Fethiye / Muğla** (İngilizcede
   *Fethiye / Muğla, Türkiye*), yetkili mahkeme **Fethiye**. TC kimlik ve vergi
   numarası da yazılmaz.
@@ -104,7 +104,7 @@ yapılandırma metinleri.
   Bu metinlerin tek kaynağı bu klasördür; AtamaRadari reposunda kopyası yok.
 
 - `SalatStreak/` — [Salat_streak](https://github.com/erkinavcii/Salat_streak)
-  (namaz takip ve seri uygulaması, geliştirici: **Archintech**) için Google Play /
+  (namaz takip ve seri uygulaması, geliştirici: **Arkintech**) için Google Play /
   App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce:
   - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni.
     Uygulamanın istediği tüm izinler (konum, bildirim, tam zamanlı alarm, açılışta
