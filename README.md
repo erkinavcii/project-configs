@@ -165,7 +165,7 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[ADRES]`, `[ŞEHİR]`, `[İLETİŞİM E-POSTASI]`
   alanları doldurulmadı, hukuki inceleme yapılmadı.
 
-- `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser)
+- `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser) (uygulama adı: Blunderbook)
   (telefonda yerel motorla sınırsız maç analizi yapan satranç uygulaması) için
   Google Play / App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe +
   İngilizce, karşılıklı dil geçiş linkleriyle:
