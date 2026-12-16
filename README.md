@@ -231,6 +231,9 @@ yapılandırma metinleri.
 
   ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` alanları doldurulmadı, hukuki inceleme yapılmadı
   (kilo/boy verisinin sağlık verisi sayılıp sayılmadığı ve yurt dışına aktarım notları sayfalarda).
+  Uygulamada yayından önce düzeltilecek iki şey var (Running_Tracker `known_issues.md` #2 ve #3):
+  release manifestinde `INTERNET` izni yok, paket adı hâlâ `com.example.sprint_tracker`. Paket adı
+  değişince metinlerde değişecek bir şey yok; `INTERNET` izni gizlilik metninde zaten listeli.
 
 İleride başka projeler eklenirse aynı desen: `<ProjeAdı>/` altında o
 projenin okuduğu dosyalar.
