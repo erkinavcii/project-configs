@@ -36,7 +36,7 @@
 <body>
 
 <h1>FamilyPulse — Privacy and Data Use</h1>
-<p class="sub">Last updated: [DATE]</p>
+<p class="sub">Last updated: December 19, 2026</p>
 <p class="nav-links"><a href="./privacy.html">Türkçe sürüm</a> · <a href="./terms-of-service-en.html">Terms of Service</a> · <a href="./delete-account-en.html">Delete Account</a></p>
 
 <div class="box draft">
@@ -57,9 +57,29 @@
 <h2>2. Data We Collect</h2>
 <table>
   <tr><th>Data</th><th>When it's collected</th><th>Why</th></tr>
-  <tr><td>Name, email</td><td>At registration</td><td>Creating and signing in to your account</td></tr>
+  <tr>
+    <td>Name, email</td>
+    <td>
+      At registration. If you <strong>sign in with Google</strong>, the name and email address of
+      your Google account; on iPhone, if you <strong>sign in with Apple</strong>, the name and email
+      address Apple shares (Apple's relay address if you choose "Hide My Email").
+    </td>
+    <td>
+      Creating and signing in to your account. With Google or Apple sign-in your password never
+      reaches the app, and nothing beyond your name and email address is requested from them.
+    </td>
+  </tr>
   <tr><td>Age, weight, gender</td><td>At registration or when editing profile (optional)</td><td>Stored for the heart-rate threshold calculation of an upcoming health-tracking feature. <strong>Not processed in this version.</strong></td></tr>
   <tr><td>Location</td><td>Whenever location sharing is on, including while the app is closed</td><td>Letting your family see you on the map, safe-zone notifications</td></tr>
+  <tr>
+    <td>Safe zones and family name</td>
+    <td>When you or someone in your family group adds a zone (for example "Home", suggested while setting up a family), and when a family is created</td>
+    <td>
+      The zone's name, its centre on the map and its radius are stored on the family's record:
+      shown on the family map, and for Premium families used for entry and exit notifications.
+      The family name and invite code are shown to the family's members.
+    </td>
+  </tr>
   <tr><td>Battery level, ringer mode</td><td>Together with location updates</td><td>Letting your family see your reachability, remote audio unmute</td></tr>
   <tr><td>Device settings status</td><td>On app open and background checks, only when a setting changes</td><td>Letting family members see why a phone cannot share location (location permission, precise location, GPS service, battery optimisation exemption, notifications permission, and app build number)</td></tr>
   <tr><td>Heart rate (health data)</td><td><strong>Not collected.</strong> Health tracking is disabled in this version.</td><td>—</td></tr>
@@ -80,7 +100,31 @@
       the device model, the operating system and app version, free memory and disk space, the
       time of the error, and randomly generated installation identifiers. The app does not add
       your name, email address, or location records to these reports; error messages may contain
-      technical identifiers only (for example, an account ID).
+      technical identifiers only (for example, an account ID). Some errors that do not close the
+      app (for example a failed purchase or location update) are reported the same way. Can be
+      turned off under Profile &gt; Data sharing.
+    </td>
+  </tr>
+  <tr>
+    <td>Problem report email</td>
+    <td>When you email us from the app with "Report a problem"</td>
+    <td>
+      The phone model, operating system and app version are added to the email, together with a
+      <strong>support code</strong> that lets us match your report to the related error report.
+      Nothing is sent until you tap send; you can see and change the email first.
+    </td>
+  </tr>
+  <tr>
+    <td>Anonymous usage counts</td>
+    <td>While the app is used; collected on the phone and sent once a day as totals</td>
+    <td>
+      To understand how setup steps and features are used (for example how many times a day the
+      Premium page is opened and from which screen, or the <strong>optional</strong> reason picked
+      when deleting an account) and how regularly location arrives on each phone model. The counts
+      contain no name, email address, location, or account, family or device identifier; only
+      daily totals are kept. Setup and feature counts can be turned off under Profile &gt; Data
+      sharing &gt; "Share usage statistics"; the per-model location regularity statistic is always
+      sent, so that background problems can be found.
     </td>
   </tr>
   <tr>
@@ -97,6 +141,7 @@
 <ul>
   <li><strong>Members of your family group:</strong> your location, battery and ringer status, and any alerts generated.</li>
   <li><strong>Google (Firebase):</strong> data is stored and processed on Google Firebase infrastructure (authentication, database, crash reporting through Firebase Crashlytics, and usage statistics through Google Analytics for Firebase).</li>
+  <li><strong>Sign in with Google and Apple:</strong> if you choose one of these, Google or Apple verifies your identity; the app receives only your name and email address. If you signed in with Apple, deleting your account also revokes the app's access to your Apple account.</li>
   <li>
     <strong>OpenStreetMap (map imagery):</strong> maps are fetched from the OpenStreetMap
     Foundation's servers. When a map is displayed, the tile coordinates of the area being viewed
@@ -143,7 +188,7 @@
 <h2>4. International Data Transfers</h2>
 <p>For the service to function, the following data is transferred to servers outside Türkiye:</p>
 <ul>
-  <li><strong>To Google Firebase:</strong> your account details, location data, device status (battery/ringer), alerts, weekly reports, and crash reports.</li>
+  <li><strong>To Google Firebase:</strong> your account details, location data, safe zones, device status (battery/ringer), alerts, weekly reports, crash reports and usage statistics.</li>
   <li><strong>To OpenStreetMap:</strong> your device's IP address and the tile coordinates of the area being viewed, whenever map imagery is requested (see Section 3).</li>
 </ul>
 <div class="box draft">
@@ -174,6 +219,7 @@
   <li><strong>Location history:</strong> automatically deleted after 14 days.</li>
   <li><strong>Live location:</strong> only the latest value is kept; each update replaces the previous one.</li>
   <li><strong>Alerts (SOS, safe zone, sharing started/stopped, member left):</strong> deleted automatically after 30 days.</li>
+  <li><strong>Safe zones:</strong> retained until deleted, or until the family group is deleted (zones go when the last member leaves).</li>
   <li><strong>Weekly reports:</strong> retained until your account is deleted.</li>
   <li><strong>Account information:</strong> retained until your account is deleted.</li>
   <li>
@@ -190,8 +236,8 @@
     begins removing them from its systems.
   </li>
   <li>
-    <strong>Usage statistics:</strong> kept in Google Analytics for [ANALYTICS RETENTION PERIOD],
-    then deleted automatically.
+    <strong>Usage statistics:</strong> kept in Google Analytics for 14 months, then deleted
+    automatically.
   </li>
 </ul>
 
