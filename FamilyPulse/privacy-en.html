@@ -132,7 +132,7 @@
     <td>When Premium is bought, and when the payer opens the app</td>
     <td>
       To keep the family's Premium status: who paid and when Premium ends are stored on the
-      family record. Payment and card details are handled by Google Play and never reach the app.
+      family record. Payment and card details are handled by Google Play / the App Store and never reach the app.
     </td>
   </tr>
 </table>
@@ -140,6 +140,7 @@
 <h2>3. Who We Share Data With</h2>
 <ul>
   <li><strong>Members of your family group:</strong> your location, battery and ringer status, and any alerts generated.</li>
+  <li><strong>RevenueCat (RevenueCat, Inc.):</strong> when Premium is bought, your account ID (Firebase UID), the product bought, the store's transaction ID, price, currency and country are sent to RevenueCat to verify the purchase with Google Play / the App Store and to track renewals, cancellations and refunds. Card details are not sent.</li>
   <li><strong>Google (Firebase):</strong> data is stored and processed on Google Firebase infrastructure (authentication, database, crash reporting through Firebase Crashlytics, and usage statistics through Google Analytics for Firebase).</li>
   <li><strong>Sign in with Google and Apple:</strong> if you choose one of these, Google or Apple verifies your identity; the app receives only your name and email address. If you signed in with Apple, deleting your account also revokes the app's access to your Apple account.</li>
   <li>
@@ -188,6 +189,7 @@
 <h2>4. International Data Transfers</h2>
 <p>For the service to function, the following data is transferred to servers outside Türkiye:</p>
 <ul>
+  <li><strong>To RevenueCat (USA):</strong> your purchase data, if you bought Premium (see Section 3).</li>
   <li><strong>To Google Firebase:</strong> your account details, location data, safe zones, device status (battery/ringer), alerts, weekly reports, crash reports and usage statistics.</li>
   <li><strong>To OpenStreetMap:</strong> your device's IP address and the tile coordinates of the area being viewed, whenever map imagery is requested (see Section 3).</li>
 </ul>

@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">SalatStreak · Arkintech</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <strong>16 December 2026</strong> · Effective: <strong>16 December 2026</strong></p>
+  <p class="meta">Last updated: <strong>19 December 2026</strong> · Effective: <strong>19 December 2026</strong></p>
   <p class="langbar"><span>Language:</span> <a href="privacy.html">Türkçe</a> · English</p>
 </header>
 
@@ -354,9 +354,16 @@ necessary:</p>
   <tr>
     <td><strong>Google Play</strong> (Google Commerce Ltd.) / <strong>App Store</strong> (Apple
         Distribution International Ltd.)</td>
-    <td>Taking payment; our server asks the store to verify each purchase (Google Play Developer API /
-        App Store Server API)</td>
+    <td>Taking payment</td>
     <td>Google / Apple infrastructure</td>
+  </tr>
+  <tr>
+    <td><strong>RevenueCat</strong> — RevenueCat, Inc. (in versions with in-app purchases)</td>
+    <td>Verifying each purchase with Google Play / the App Store; tracking renewals, cancellations and
+        refunds and reporting them to our server. Shared: your account ID (Firebase UID), the product
+        bought, the store's transaction ID, price, currency and country, app/device version. Card
+        details are not shared.</td>
+    <td>RevenueCat infrastructure (USA)</td>
   </tr>
 </table>
 
@@ -376,7 +383,8 @@ prayers you performed are <strong>never</strong> shown to other users.</p>
 
 <p>Your data is stored on Google Firebase infrastructure in the [FIRESTORE REGION] region; crash reports
 may be processed on Google's global infrastructure, including the USA. Transfers outside the EEA rely on
-the European Commission's Standard Contractual Clauses applied by Google.</p>
+the European Commission's Standard Contractual Clauses applied by Google. If you make a purchase, the
+purchase data is also processed by RevenueCat, Inc. in the USA.</p>
 
 <h2>6. Retention</h2>
 
