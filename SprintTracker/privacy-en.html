@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Sprint Tracker</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: <strong>17 December 2026</strong> · Effective: <strong>16 December 2026</strong></p>
+  <p class="meta">Last updated: <strong>20 December 2026</strong> · Effective: <strong>16 December 2026</strong></p>
   <p class="langbar"><span>Language:</span> <a href="privacy.html">Türkçe</a> · English</p>
 </header>
 
@@ -231,9 +231,9 @@ your browsing outside the App. The App does not use your location in the backgro
 <ul>
   <li><strong>Performance of a contract</strong> (KVKK art. 5/2-c, GDPR art. 6/1-b) — measuring, saving and
       mapping your runs.</li>
-  <li><strong>Your permissions</strong> — Android asks you separately for location, notification and battery
-      optimisation permissions; without them the related feature does not work, and you can withdraw them in
-      Android settings at any time.</li>
+  <li><strong>Your permissions</strong> — your phone (Android or iOS) asks you separately for location,
+      notification and battery optimisation permissions; without them the related feature does not work, and you
+      can withdraw them in your phone's settings at any time.</li>
 </ul>
 
 <h2>4. Maps and OpenStreetMap</h2>
@@ -256,7 +256,8 @@ If you don't open the map, no such request is made. Map data © OpenStreetMap co
   <li><strong>Voice cues:</strong> time and pace are spoken by your phone's text-to-speech engine, the one selected
       in your phone's settings (for example Google's speech services), under that engine's own terms.</li>
   <li><strong>Phone backup:</strong> if Android device backup is on, the App's data may be included in Android's own
-      backup (your Google account). You manage this in Android settings.</li>
+      backup (your Google account). On iPhone, if iCloud Backup is on, the data may be included in Apple's backup
+      (your iCloud account). You manage this in your phone's settings.</li>
 </ul>
 
 <h2>6. Permissions the App asks for</h2>
@@ -270,6 +271,16 @@ If you don't open the map, no such request is made. Map data © OpenStreetMap co
   <tr><td><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td><td>Ask to be exempt from battery restrictions so some phones (e.g. Samsung) don't stop background tracking</td><td>No</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Comes with the plugin that tracks runs in the background. The App does not use it: it does not start by itself when the phone boots</td><td>No</td></tr>
   <tr><td><code>INTERNET</code></td><td>Downloading map tiles</td><td>No (measurement works without the map)</td></tr>
+</table>
+
+<p>The table above lists Android permissions. On iPhone the App asks for:</p>
+
+<table>
+  <tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr>
+  <tr><td>Location (While Using the App)</td><td>Getting position and speed from GPS during sprints and runs. iPhone does not provide raw satellite data; the App uses Apple's location service</td><td>Yes (no measurement without location)</td></tr>
+  <tr><td>Background location updates</td><td>Keeping a run tracked while the screen is locked or the App is in the background; iPhone shows its location indicator at the top of the screen meanwhile. It only runs when you start a run</td><td>Yes for long runs</td></tr>
+  <tr><td>Notifications</td><td>Showing run information as a notification</td><td>No, but recommended</td></tr>
+  <tr><td>Background audio</td><td>Reading out time and pace announcements while the screen is locked</td><td>No</td></tr>
 </table>
 
 <h2>7. Who data is shared with</h2>
@@ -300,7 +311,7 @@ the map.</p>
   <li><strong>Runs</strong> — stay on your phone until you delete them. Swipe a run on the History screen to delete it.</li>
   <li><strong>Profile</strong> — change it on the Profile screen.</li>
   <li><strong>All data</strong> — deleted completely when you uninstall the App or use "Clear data" in Android
-      settings. We keep no copy; as there are no accounts, no separate deletion request is needed.</li>
+      settings (on iPhone, deleting the App is enough). We keep no copy; as there are no accounts, no separate deletion request is needed.</li>
   <li><strong>OpenStreetMap logs</strong> — subject to the OpenStreetMap Foundation's retention periods.</li>
 </ul>
 

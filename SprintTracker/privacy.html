@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Sprint Tracker</p>
   <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-  <p class="meta">Son güncelleme: <strong>17 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
+  <p class="meta">Son güncelleme: <strong>20 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
   <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
 </header>
 
@@ -232,8 +232,9 @@ reklam kimliği, uygulama dışındaki gezinme geçmişiniz. Uygulama koşu yokk
 <ul>
   <li><strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b) — koşunun ölçülmesi, kaydedilmesi ve
       haritada gösterilmesi.</li>
-  <li><strong>İzinleriniz</strong> — konum, bildirim ve pil optimizasyonu izinlerini Android sizden ayrıca ister;
-      vermezseniz ilgili özellik çalışmaz ve izni Android ayarlarından istediğiniz zaman geri alabilirsiniz.</li>
+  <li><strong>İzinleriniz</strong> — konum, bildirim ve pil optimizasyonu izinlerini telefonunuz (Android
+      veya iOS) sizden ayrıca ister; vermezseniz ilgili özellik çalışmaz ve izni telefonunuzun ayarlarından istediğiniz
+      zaman geri alabilirsiniz.</li>
 </ul>
 
 <div class="todo">
@@ -264,7 +265,8 @@ Haritayı açmazsanız bu istek yapılmaz. Harita verisi © OpenStreetMap katkı
       seslendirilir. Bu motor telefonunuzun ayarlarında seçili olandır (örneğin Google'ın konuşma hizmetleri) ve
       kendi şartlarına tabidir.</li>
   <li><strong>Telefon yedeklemesi:</strong> Android'in cihaz yedeklemesi açıksa, uygulama verileri Android'in kendi
-      yedeğine (Google hesabınıza) dahil edilebilir. Bunu Android ayarlarından siz yönetirsiniz.</li>
+      yedeğine (Google hesabınıza) dahil edilebilir. iPhone'da iCloud Yedekleme açıksa veriler Apple'ın yedeğine
+      (iCloud hesabınıza) dahil edilebilir. Bunu telefonunuzun ayarlarından siz yönetirsiniz.</li>
 </ul>
 
 <h2>6. Uygulamanın istediği izinler</h2>
@@ -278,6 +280,16 @@ Haritayı açmazsanız bu istek yapılmaz. Harita verisi © OpenStreetMap katkı
   <tr><td><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td><td>Bazı telefonların (ör. Samsung) arka plandaki koşu takibini durdurmaması için pil kısıtlamasından muafiyet istenmesi</td><td>Hayır</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Koşu takibini sağlayan eklentiyle birlikte gelir. Uygulama bunu kullanmaz: telefon açıldığında kendiliğinden başlamaz</td><td>Hayır</td></tr>
   <tr><td><code>INTERNET</code></td><td>Harita karolarının indirilmesi</td><td>Hayır (harita olmadan da ölçüm yapılır)</td></tr>
+</table>
+
+<p>Yukarıdaki tablo Android izinleridir. iPhone'da uygulama şunları ister:</p>
+
+<table>
+  <tr><th>İzin</th><th>Kullanım amacı</th><th>Zorunlu mu?</th></tr>
+  <tr><td>Konum (Uygulamayı Kullanırken)</td><td>Sprint ve koşu sırasında GPS'ten konum ve hız alınması. iPhone ham uydu verisi vermez; uygulama Apple'ın konum hizmetini kullanır</td><td>Evet (konum olmadan ölçüm yapılamaz)</td></tr>
+  <tr><td>Arka planda konum güncellemesi</td><td>Ekran kilitliyken veya uygulama arka plandayken koşunun takibine devam edilmesi; bu sırada iPhone ekranın üstünde konum göstergesini gösterir. Yalnızca siz bir koşu başlattığınızda çalışır</td><td>Uzun koşular için evet</td></tr>
+  <tr><td>Bildirimler</td><td>Koşu bilgisinin bildirim olarak gösterilmesi</td><td>Hayır, ama önerilir</td></tr>
+  <tr><td>Arka planda ses</td><td>Ekran kilitliyken sesli süre ve tempo bildirimlerinin okunması</td><td>Hayır</td></tr>
 </table>
 
 <h2>7. Kimlerle paylaşılıyor?</h2>
@@ -315,7 +327,7 @@ sunucularına ulaşır. Bu, KVKK m.9 anlamında yurt dışına aktarım sayılab
       silebilirsiniz.</li>
   <li><strong>Profil</strong> — Profil ekranından değiştirebilirsiniz.</li>
   <li><strong>Tüm veriler</strong> — Uygulamayı kaldırdığınızda ya da Android ayarlarından "Verileri temizle"
-      dediğinizde tamamen silinir. Bizde kopyası yoktur; hesap olmadığı için ayrıca bir silme talebi gerekmez.</li>
+      dediğinizde tamamen silinir (iPhone'da uygulamayı silmeniz yeterlidir). Bizde kopyası yoktur; hesap olmadığı için ayrıca bir silme talebi gerekmez.</li>
   <li><strong>OpenStreetMap kayıtları</strong> — OpenStreetMap Vakfı'nın saklama sürelerine tabidir.</li>
 </ul>
 
