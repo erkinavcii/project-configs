@@ -158,7 +158,7 @@ footer {
 <header>
   <p class="brand">Dalga Savunma</p>
   <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-  <p class="meta">Son güncelleme: <strong>16 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
+  <p class="meta">Son güncelleme: <strong>21 Aralık 2026</strong> · Yürürlük: <strong>16 Aralık 2026</strong></p>
   <p class="langbar"><span>Dil:</span> Türkçe · <a href="privacy-en.html">English</a></p>
 </header>
 
@@ -205,7 +205,7 @@ iletişim: <strong>[İLETİŞİM E-POSTASI]</strong>.</p>
     <td>Oyunu kaldığınız yerden sürdürmeniz</td>
   </tr>
   <tr>
-    <td>Reklam verileri: reklam kimliği (Android Advertising ID), IP adresi, cihaz ve işletim sistemi bilgisi,
+    <td>Reklam verileri: reklam kimliği (Android Advertising ID; iPhone'da yalnız izin verirseniz IDFA), IP adresi, cihaz ve işletim sistemi bilgisi,
         uygulama bilgisi, reklam etkileşimleri (gösterim, tıklama), reklam onay tercihiniz</td>
     <td>Google AdMob bunları <strong>doğrudan cihazınızdan</strong> toplar; biz görmeyiz.</td>
     <td>Reklamların gösterilmesi ve ölçülmesi, reklam sahtekârlığının önlenmesi, onay verdiyseniz reklamın
@@ -239,7 +239,8 @@ dosyalar, oyun dışındaki gezinme geçmişiniz.</p>
   <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamdan önce <strong>Google'ın onay penceresi</strong>
       çıkar. Kişiselleştirilmiş reklam yalnızca onay verirseniz gösterilir. Tercihinizi oyunda Duraklat →
       <em>Ad privacy</em> düğmesiyle her zaman değiştirebilirsiniz.</li>
-  <li>Reklam kimliğinizi Android ayarlarından silebilir veya sıfırlayabilirsiniz.</li>
+  <li>Reklam kimliğinizi Android ayarlarından silebilir veya sıfırlayabilirsiniz. iPhone'da reklam kimliği yalnız
+      izin verirseniz okunur; izni Ayarlar → Gizlilik ve Güvenlik → İzleme'den geri alabilirsiniz.</li>
   <li>Birlikte (co-op) oyunda reklam gösterilmez.</li>
 </ul>
 
@@ -271,6 +272,14 @@ dosyalar, oyun dışındaki gezinme geçmişiniz.</p>
   <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Reklamların yüklenmesi; izin verdiyseniz oynanış istatistiğinin gönderilmesi; yerel ağda birlikte oyun</td><td>Evet (oyun internetsiz de oynanır, yalnız reklam gelmez)</td></tr>
   <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Google AdMob'un reklam kimliğini okuyabilmesi</td><td>Hayır — Android ayarlarından reklam kimliğini silebilirsiniz</td></tr>
   <tr><td><code>VIBRATE</code></td><td>Dokunma titreşimi (ayarlardan kapatılabilir)</td><td>Hayır</td></tr>
+</table>
+
+<p>Yukarıdaki tablo Android izinleridir. iPhone'da oyun şunları ister:</p>
+
+<table>
+  <tr><th>İzin</th><th>Kullanım amacı</th><th>Zorunlu mu?</th></tr>
+  <tr><td>Uygulamaların izlemesine izin (App Tracking Transparency)</td><td>İzin verirseniz Google AdMob'un iPhone reklam kimliğini (IDFA) okuyup reklamı kişiselleştirebilmesi</td><td>Hayır — vermezseniz reklamlar kimlik olmadan gösterilir; Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsiniz</td></tr>
+  <tr><td>Yerel ağ</td><td>Aynı Wi-Fi ağındaki oyuncuyla birlikte (co-op) oyun için oda bulma</td><td>Hayır — yalnız birlikte oyun için gerekir</td></tr>
 </table>
 
 <h2>7. Kimlerle paylaşılıyor?</h2>
@@ -315,7 +324,7 @@ işlemeler için Avrupa Komisyonu'nun Standart Sözleşme Maddelerini uygular.</
 
 <ul>
   <li><strong>Cihazdaki ilerleme</strong> — siz silene kadar cihazınızda kalır. Oyunu kaldırdığınızda ya da
-      Android ayarlarından "Verileri temizle" dediğinizde tamamen silinir. Bizde kopyası yoktur.</li>
+      Android ayarlarından "Verileri temizle" dediğinizde (iPhone'da oyunu sildiğinizde) tamamen silinir. Bizde kopyası yoktur.</li>
   <li><strong>Reklam verileri</strong> — Google'ın saklama sürelerine tabidir. Reklam kimliğinizi sıfırlayarak
       ilişkiyi kesebilirsiniz.</li>
   <li><strong>Oynanış istatistiği</strong> — Unity'de <strong>[ANALYTICS SAKLAMA SÜRESİ]</strong> saklanır.
