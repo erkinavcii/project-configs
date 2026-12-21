@@ -197,6 +197,25 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve `[ANALYTICS SAKLAMA SÜRESİ]` alanları doldurulmadı,
   hukuki inceleme yapılmadı.
 
+- `Topla/` — [topla-otomatiklestir-ol](https://github.com/erkinavcii/topla-otomatiklestir-ol)
+  (Topla, Otomatikleştir, Öl / Gather, Automate, Die; Unity zombi savunmalı toplama oyunu) için gizlilik metni.
+  Türkçe + İngilizce, karşılıklı dil geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `index.html` — bu klasörün belge listesi
+
+  Play Console ve App Store Connect'e verilecek gizlilik politikası URL'si:
+  `https://erkinavcii.github.io/project-configs/Topla/privacy.html`
+
+  Metin şu veri akışını anlatır (2026-12-21'deki koda göre): hesap ve sunucu yok; koşu, Altın Tohum, kalıcı
+  bonuslar, dil seçimi ve değerlendirme zamanı yalnızca cihazda; reklam ağı, uygulama içi ödeme, analitik ve
+  çökme raporu yok (oyundaki reklam ve "Reklamları kaldır" ekranları henüz SDK'ya bağlı değil); özel izin ve
+  iPhone izleme izni (ATT) yok; Google Play ve Apple'ın değerlendirme pencereleri. AdMob, satın alma, analitik
+  veya ATT eklenince metin **önceden** güncellenmeli. Hesap olmadığı için ayrı veri silme sayfası yok (gizlilik
+  metni Bölüm 7). Kullanım şartları henüz yok; ücretli ürün eklenince yazılmalı. Bu metinlerin tek kaynağı bu
+  klasördür; Topla reposunda kopyası yok.
+
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` alanları doldurulmadı, hukuki inceleme yapılmadı.
+
 - `ChessAnalyser/` — [chessanalyser](https://github.com/erkinavcii/chessanalyser) (uygulama adı: Blunderbook)
   (telefonda yerel motorla sınırsız maç analizi yapan satranç uygulaması) için
   Google Play / App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe +
