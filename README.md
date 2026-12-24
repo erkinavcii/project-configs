@@ -103,6 +103,10 @@ yapılandırma metinleri.
   tıklama sayımı). Uygulama farklı veri toplarsa metin de güncellenmeli.
   Bu metinlerin tek kaynağı bu klasördür; AtamaRadari reposunda kopyası yok.
 
+- `IRACTimer/` — [IR-AC-Timer](https://github.com/erkinavcii/IR-AC-Timer) (klima kapatma zamanlayıcısı, yalnızca Android) için
+  gizlilik politikası, Türkçe ve İngilizce. Taslak: `[İLETİŞİM E-POSTASI]` doldurulmadı. Uygulamanın internet izni yok;
+  bu değişirse metin de güncellenmeli.
+
 - `SalatStreak/` — [Salat_streak](https://github.com/erkinavcii/Salat_streak)
   (namaz takip ve seri uygulaması, geliştirici: **Arkintech**) için Google Play /
   App Store'un yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce:
