@@ -157,8 +157,11 @@ yapılandırma metinleri.
   yok. Site farklı veri toplarsa metin de güncellenmeli. Bu metinlerin tek kaynağı bu
   klasördür; halfsies reposunda kopyası yok.
 
-  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve
-  `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
+  Metinler depolama bölgesini **Frankfurt, Almanya** diye yazar: Vercel'de Blob
+  deposu açılırken bölge `fra1` seçilmeli, sonradan değiştirilemez. Başka bölge
+  seçilirse metin de değişmeli.
+
+  ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` alanı doldurulmadı, hukuki inceleme yapılmadı.
 
 - `RezervasyonAsistani/` — [Ai-Reservation-Assistant](https://github.com/erkinavcii/Ai-Reservation-Assistant)
   (konaklama tesisleri için WhatsApp ve web yapay zekâ rezervasyon asistanı) için gizlilik ve
