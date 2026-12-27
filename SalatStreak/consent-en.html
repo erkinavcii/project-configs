@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consent Text: Worship Records — SalatStreak</title>
+<style>
+/* SalatStreak — hukuki sayfalar
+   Bagimlilik yok: harici font/CDN cagrilmaz, tek dosya. */
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #17704f;
+  --card: #f7f7f7;
+  --warn-bg: #fff6e5;
+  --warn-line: #e6a23c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #a3a3a3;
+    --line: #2e2e2e;
+    --accent: #e5a93b;
+    --card: #1c1c1c;
+    --warn-bg: #2a2115;
+    --warn-line: #b9822f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 18px;
+  margin-bottom: 32px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .02em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 38px 0 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.langbar { margin: 14px 0 0; font-size: 14px; }
+.langbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.langbar a:hover { text-decoration: underline; }
+.langbar span { color: var(--muted); }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+}
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--card); font-weight: 600; white-space: nowrap; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+code {
+  background: var(--card);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 90%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.callout {
+  background: var(--warn-bg);
+  border-left: 4px solid var(--warn-line);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 0 6px 6px 0;
+}
+.callout p { margin: 0; }
+.callout strong { display: block; margin-bottom: 4px; }
+
+.todo {
+  background: var(--card);
+  border: 1px dashed var(--accent);
+  padding: 14px 16px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 24px 0; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 4px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.draft {
+  background: #fff4d6;
+  border: 1px solid #e0b943;
+  color: #6b4e00;
+  padding: 14px 16px;
+  margin: 18px 0 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  .draft { background: #3a2f10; border-color: #7d6320; color: #f0dda6; }
+}
+/* Riza beyani kutusu */
+.statement {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+.statement p { margin: 0 0 8px; }
+.statement ul { margin: 0 0 8px; }
+.statement p:last-child, .statement ul:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">SalatStreak · Arkintech</p>
+  <h1>Consent Text: Worship Records</h1>
+  <p class="meta">Last updated: <strong>27 December 2026</strong> · Text version: <strong>1</strong></p>
+  <p class="langbar"><span>Language:</span> <a href="consent.html">Türkçe</a> · <strong>English</strong></p>
+</header>
+
+<div class="draft">
+  <strong>⚠️ DRAFT — NOT READY FOR PUBLICATION</strong><br>
+  The contact address is not filled in and the text has not undergone legal review. The app is not yet
+  published. Two points to raise in that review: showing the summary to other users under the same consent,
+  and the basis for international transfers (Privacy Policy, Section 5).
+</div>
+
+<p>This is the full version of the <strong>separate consent box</strong> you see when you open an account or
+sign in to SalatStreak for the first time. The box starts unticked and is asked apart from the Terms of
+Service. How your data is processed is explained in a document of its own:
+<a href="privacy-en.html">Privacy Policy</a>.</p>
+
+<h2>1. Why do we ask separately?</h2>
+
+<p>Prayer, fasting, Quran, missed-prayer (qada) and dhikr records show your religious belief. They are a
+special category of personal data under GDPR Art. 9 and KVKK Art. 6. We process them only with your explicit
+consent (GDPR Art. 9(2)(a), KVKK Art. 6(3)(a)).</p>
+
+<h2>2. Statement of consent</h2>
+
+<div class="statement">
+<p>I give my <strong>explicit consent</strong>, freely and having been informed, to the
+data controller Ali Erkin Avcı (ARKINTECH):</p>
+<ul>
+  <li>processing <strong>the prayers I mark, the congregation flag, my fasting, Quran, khatm, dhikr and qada
+      records, my streaks, badges and worship preferences</strong> (madhab, tracked prayers and worship modules)
+      for tracking, streaks, statistics and reminders, and keeping them while my account exists,</li>
+  <li>showing <strong>a summary</strong> of these records to other users: to signed-in users my streak counts,
+      total logged prayers, full days, badges, which prayers I track and the last day I logged; to my friends, in addition, how many prayers I marked on each
+      of the last 7 days.</li>
+</ul>
+</div>
+
+<h2>3. What this consent does not cover</h2>
+
+<ul>
+  <li><strong>Advertising:</strong> your worship records are not shared with ad networks.</li>
+  <li><strong>Nearby:</strong> sharing your approximate location is not part of this consent. That feature is off
+      by default and works only if you turn it on.</li>
+  <li><strong>Excused days:</strong> the reason is never asked, and these days stay on your phone only.</li>
+</ul>
+
+<h2>4. If you do not consent</h2>
+
+<p>Keeping these records is what the App does. Without consent no account is opened and none of your worship
+records are kept. If you signed in with Google or Apple, the sign-in record that was created is deleted too.</p>
+
+<h2>5. Withdrawing your consent</h2>
+
+<p>You can withdraw your consent at any time, without giving a reason: <strong>Profile → Privacy → Your consent
+for worship records → Withdraw my consent</strong>. As the App cannot work without it, your account and all your
+records are deleted for good. You can first save a copy with <strong>Download my data</strong> in the same
+section. Withdrawal does not affect processing that took place before it. Details:
+<a href="delete-account.html">Account &amp; Data Deletion</a>.</p>
+
+<h2>6. Record of your consent</h2>
+
+<p>To be able to prove the consent, your account stores the version of this text, the language you read it in
+and the time you gave it. If this text changes in substance, the App asks you again.</p>
+
+<p>Questions: <strong>[CONTACT E-MAIL]</strong></p>
+
+<footer>
+  <p><a href="index.html">← All documents</a> · <a href="privacy-en.html">Privacy Policy</a> ·
+     <a href="terms-of-service-en.html">Terms of Service</a> · <a href="consent.html">Türkçe</a></p>
+</footer>
+
+</div>
+</body>
+</html>

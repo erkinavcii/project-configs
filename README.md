@@ -110,6 +110,10 @@ yapılandırma metinleri.
     Uygulamanın istediği tüm izinler (konum, bildirim, tam zamanlı alarm, açılışta
     başlatma, hareket/pusula, reklam kimliği, Google Play ödeme) ve neden
     istendikleri tablo hâlinde burada.
+  - `consent.html` / `consent-en.html` — Açık Rıza Metni: İbadet Kayıtları. Uygulamadaki
+    ayrı onay kutusu buraya bağlanır (2026-12-27). Metin esaslı değişirse sayfadaki
+    "Metin sürümü" ile uygulamadaki `WorshipConsent.version` birlikte artırılır; uygulama
+    o zaman herkese yeniden sorar.
   - `terms-of-service.html` / `terms-of-service-en.html` — Kullanım Şartları
     (vakit hesabı / kıble uyarısı, sosyal özellik kuralları; ücretlendirmede
     paketler, otomatik yenilenen Pro aboneliği ve ödüllü reklam)
@@ -118,8 +122,8 @@ yapılandırma metinleri.
 
   Uygulama içinden açılan adresler:
   `https://erkinavcii.github.io/project-configs/SalatStreak/privacy.html`,
-  `.../terms-of-service.html`, `.../delete-account.html` (İngilizce/Urduca
-  arayüzde `-en` sürümleri).
+  `.../consent.html`, `.../terms-of-service.html`, `.../delete-account.html` (Türkçe dışındaki
+  dillerde `-en` sürümleri).
 
   ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]`
   ve `[FIRESTORE BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
