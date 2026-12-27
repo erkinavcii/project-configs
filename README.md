@@ -156,6 +156,23 @@ yapılandırma metinleri.
   ⚠️ **Taslak.** `[İLETİŞİM E-POSTASI]` ve
   `[DEPOLAMA BÖLGESİ]` alanları doldurulmadı, hukuki inceleme yapılmadı.
 
+- `RezervasyonAsistani/` — [Ai-Reservation-Assistant](https://github.com/erkinavcii/Ai-Reservation-Assistant)
+  (konaklama tesisleri için WhatsApp ve web yapay zekâ rezervasyon asistanı) için gizlilik ve
+  aydınlatma metni. Türkçe + İngilizce, karşılıklı dil geçiş linkleriyle:
+  - `privacy.html` / `privacy-en.html` — Gizlilik Politikası ve KVKK Aydınlatma Metni
+  - `index.html` — bu klasörün belge listesi
+
+  Asistanın ilk cevabına eklenecek adres (`tesis/property.json` içindeki `privacy_url`):
+  `https://erkinavcii.github.io/project-configs/RezervasyonAsistani/privacy.html`
+
+  Metin şu veri akışını anlatır: mesaj metni sunucuda ve DeepSeek'te işlenir; numara yalnızca cevap ve
+  geri dönüş için tutulur; konuşma 30, talep 180 gün sonra silinir. Süreler veya sağlayıcı değişirse
+  metin de güncellenmeli. Bu metinlerin tek kaynağı bu klasördür.
+
+  ⚠️ **Taslak.** `[VERİ SORUMLUSU]`, `[İLETİŞİM E-POSTASI]`, `[SUNUCU BÖLGESİ]` ve `[AKTARIM DAYANAĞI]`
+  alanları doldurulmadı, hukuki inceleme yapılmadı. DeepSeek'e aktarım için dayanak belirlenmeden asistan
+  gerçek misafire açılmamalı.
+
 - `DalgaSavunma/` — [TowerDefence](https://github.com/erkinavcii/TowerDefence)
   (Dalga Savunma / Wave Defense, Unity kule savunma oyunu) için Google Play'in
   yayın öncesi zorunlu tuttuğu yasal metinler. Türkçe + İngilizce, karşılıklı dil
